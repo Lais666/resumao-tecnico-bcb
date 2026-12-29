@@ -1,0 +1,636 @@
+{
+ "id": "t5",
+ "n": "Noções de Direito Constitucional e Administrativo",
+ "q": [
+  {
+   "n": "D1",
+   "cap": 1,
+   "s": "Lideranças políticas do Estado Alfa, insatisfeitas com a repartição das receitas tributárias, articulam a aprovação de lei estadual que convoca consulta popular para que o Estado se separe da República Federativa do Brasil e forme um país independente.<br>À luz dos princípios fundamentais da Constituição de 1988, a pretensão é:",
+   "o": [
+    "legítima, pois todo o poder emana do povo, que pode exercê-lo diretamente por meio de plebiscito;",
+    "ilegítima, pois a República Federativa do Brasil é formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, sendo a forma federativa de Estado cláusula pétrea;",
+    "legítima, desde que precedida de emenda constitucional aprovada em dois turnos, em cada Casa do Congresso Nacional, por três quintos dos votos;",
+    "legítima, pois os Estados-membros são dotados de soberania, o que lhes assegura o direito de secessão;",
+    "ilegítima apenas se o Senado Federal, como representante dos Estados, não autorizar a realização da consulta."
+   ],
+   "a": 1,
+   "e": "O Brasil é uma Federação em que Estados, Municípios e Distrito Federal estão unidos de forma que não podem se separar. Os Estados têm autonomia (governam a si mesmos), mas não têm soberania. Além disso, a forma federativa é cláusula pétrea, ou seja, nem emenda constitucional pode aboli-la. Por isso nenhuma lei ou consulta popular estadual pode autorizar a separação.",
+   "x": [
+    "Errada: o povo só exerce o poder direto nos termos da Constituição, e um plebiscito não pode romper a união indissolúvel.",
+    "Correta: o art. 1º afirma que a união é indissolúvel e o art. 60, § 4º, I, protege a forma federativa contra abolição.",
+    "Errada: nem emenda constitucional pode autorizar a secessão, porque a forma federativa é cláusula pétrea.",
+    "Errada: Estados-membros têm apenas autonomia; soberana é a República Federativa do Brasil. Não existe direito de secessão.",
+    "Errada: a autorização do Senado não muda nada, pois a secessão é proibida em qualquer caso."
+   ]
+  },
+  {
+   "n": "D2",
+   "cap": 1,
+   "s": "Considere as seguintes situações:<br>I. O Senado Federal processa e julga o Presidente da República nos crimes de responsabilidade.<br>II. O Presidente da República edita medida provisória.<br>III. Um Tribunal de Justiça elabora o seu regimento interno.<br>IV. A Câmara dos Deputados realiza licitação para contratar serviços de limpeza.<br>Configuram exercício de função atípica pelo respectivo Poder as situações:",
+   "o": [
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III, apenas.",
+    "I, II, III e IV.",
+    "IV, apenas."
+   ],
+   "a": 3,
+   "e": "Função típica é a principal de cada Poder: o Legislativo faz leis e fiscaliza, o Executivo administra e o Judiciário julga. Função atípica é quando um Poder faz algo que se parece com a tarefa principal de outro. Julgar (no Senado), legislar (medida provisória e regimento interno de tribunal) e administrar (licitação na Câmara) fora do Poder próprio são atípicas. Portanto, as quatro situações são atípicas.",
+   "x": [
+    "Errada: deixa de fora o regimento interno (função normativa do Judiciário) e a licitação (função administrativa do Legislativo).",
+    "Errada: omite o julgamento pelo Senado e a licitação da Câmara, que também são funções atípicas.",
+    "Errada: faltou a situação IV, pois licitar é administrar, função atípica para o Legislativo.",
+    "Correta: o Senado julga, o Presidente legisla, o Tribunal cria norma interna e a Câmara administra, todas funções atípicas.",
+    "Errada: a licitação é atípica, mas não é a única; I, II e III também são."
+   ]
+  },
+  {
+   "n": "D3",
+   "cap": 1,
+   "s": "Após a aprovação de lei federal que proíbe a comercialização de determinado produto, o Congresso Nacional submete a vigência da norma à manifestação dos eleitores, que poderão ratificá-la ou rejeitá-la.<br>O instrumento de exercício direto da soberania popular descrito é o(a):",
+   "o": [
+    "plebiscito, convocado pelo Congresso Nacional;",
+    "iniciativa popular, subscrita por, no mínimo, 1% do eleitorado nacional;",
+    "referendo, autorizado pelo Congresso Nacional;",
+    "ação popular, proposta por qualquer cidadão;",
+    "veto popular, previsto no art. 14 da Constituição."
+   ],
+   "a": 2,
+   "e": "Plebiscito e referendo são consultas ao povo, e a diferença está no momento. No plebiscito, o povo é ouvido antes da decisão; no referendo, depois, para confirmar ou rejeitar. Como a lei já foi aprovada, trata-se de referendo. Pelo art. 49, XV, o Congresso autoriza referendo e convoca plebiscito.",
+   "x": [
+    "Errada: plebiscito é consulta feita antes da edição do ato, e aqui a lei já foi aprovada.",
+    "Errada: iniciativa popular serve para o povo apresentar um projeto de lei, não para ratificar lei pronta.",
+    "Correta: a consulta é posterior à lei, para o povo ratificar ou rejeitar, e o referendo é autorizado pelo Congresso.",
+    "Errada: ação popular é processo judicial para anular ato lesivo, não uma consulta aos eleitores.",
+    "Errada: a Constituição não prevê veto popular; o art. 14 traz plebiscito, referendo e iniciativa popular."
+   ]
+  },
+  {
+   "n": "D4",
+   "cap": 1,
+   "s": "Após a edição da Lei Complementar nº 179/2021, um servidor afirmou, em reunião, que o Banco Central do Brasil teria se tornado um quarto Poder da República.<br>Sobre o tema, é correto afirmar que:",
+   "o": [
+    "o Banco Central passou a integrar o rol dos Poderes da União, ao lado do Legislativo, do Executivo e do Judiciário;",
+    "a autonomia conferida ao Banco Central não o transforma em Poder, pois o art. 2º da Constituição enumera três Poderes da União, e a entidade é autarquia de natureza especial;",
+    "o Banco Central é soberano na condução de suas atribuições, não se sujeitando a qualquer controle externo;",
+    "a separação dos Poderes, por ser cláusula pétrea, impede que a lei confira autonomia a qualquer entidade da Administração Pública;",
+    "a criação de um novo Poder da União pode ser feita por lei complementar, desde que aprovada por maioria absoluta."
+   ],
+   "a": 1,
+   "e": "O art. 2º da Constituição diz que os Poderes da União são três: Legislativo, Executivo e Judiciário. A autonomia dada pela LC 179/2021 ao Banco Central é uma proteção para que ele atue com independência técnica. Isso não o transforma em Poder: ele é uma autarquia de natureza especial. E continua sujeito a controles, como o do Congresso e o do Tribunal de Contas.",
+   "x": [
+    "Errada: o rol de Poderes do art. 2º não inclui o Banco Central.",
+    "Correta: são apenas três Poderes, e a autonomia não muda a natureza do Banco Central, que é autarquia especial.",
+    "Errada: soberania é da República; o Banco Central tem autonomia e está sujeito a controle.",
+    "Errada: a lei pode dar autonomia a entidades da Administração sem ferir a separação dos Poderes.",
+    "Errada: lei complementar não pode criar um novo Poder, pois a estrutura dos Poderes está na Constituição."
+   ]
+  },
+  {
+   "n": "D5",
+   "cap": 2,
+   "s": "João, considerado suspeito de ter comercializado drogas ilícitas em festa realizada há duas semanas em praia do Município Delta, teve seu endereço localizado após investigação policial. Os policiais dirigem-se ao local e, lá chegando, às 22h, mesmo sem permissão do morador e sem mandado judicial, entram na casa de João e realizam busca por provas e evidências, sem que houvesse qualquer situação de flagrante, desastre ou necessidade de socorro.<br>Segundo o sistema jurídico-constitucional brasileiro, a ação policial",
+   "o": [
+    "respeitou o direito à inviolabilidade domiciliar, já que a Constituição dispensa o mandado judicial quando estiver em questão a obtenção de provas para investigação criminal em curso.",
+    "desrespeitou o direito à inviolabilidade domiciliar, já que a Constituição não prevê explicitamente qualquer exceção a esse direito, de modo que o ingresso em casa alheia, contra a vontade do morador, sempre exige ordem judicial.",
+    "respeitou o direito à inviolabilidade domiciliar, já que a plena fruição desse direito somente pode ser relativizada nas situações em que o seu exercício venha a conceder proteção a alguma ação criminosa.",
+    "desrespeitou o direito à inviolabilidade domiciliar, já que, embora esse direito não seja absoluto e possua restrições expressas no próprio texto constitucional, a atuação dos agentes estatais não se deu no âmbito dessas exceções.",
+    "respeitou o direito à inviolabilidade domiciliar, já que, havendo investigação policial formalmente instaurada, a autoridade policial pode determinar o ingresso no domicílio em qualquer horário."
+   ],
+   "a": 3,
+   "e": "A casa é inviolável: só se entra sem o consentimento do morador em casos previstos no art. 5º, XI. São eles: flagrante delito, desastre, prestar socorro ou, somente durante o dia, ordem judicial. No caso, eram 22h e não havia flagrante, desastre, socorro nem mandado. Assim, a entrada dos policiais foi ilegal.",
+   "x": [
+    "Errada: investigar um crime não dispensa o mandado judicial.",
+    "Errada: a Constituição prevê exceções expressas, como flagrante, desastre e socorro, que dispensam ordem judicial.",
+    "Errada: não existe essa limitação genérica; só valem as exceções do art. 5º, XI.",
+    "Correta: o direito tem exceções na própria Constituição, mas nenhuma delas estava presente.",
+    "Errada: a polícia não pode determinar sozinha o ingresso, e à noite nem o mandado judicial autoriza a entrada."
+   ]
+  },
+  {
+   "n": "D6",
+   "cap": 2,
+   "s": "A associação dos servidores de uma autarquia federal sediada em Brasília pretende realizar ato público pacífico, sem armas, na praça em frente ao edifício-sede da entidade, para debater a valorização da carreira. A administração regional informou que o ato somente poderia ocorrer mediante autorização prévia, que seria analisada segundo critérios de conveniência e oportunidade.<br>À luz da Constituição Federal, é correto afirmar que",
+   "o": [
+    "a autorização é necessária, porque a praça é bem público e cabe à Administração decidir sobre a conveniência de seu uso.",
+    "é suficiente o prévio aviso à autoridade competente, desde que o ato não frustre outra reunião anteriormente convocada para o mesmo local, e eventual impedimento ilegal pode ser combatido por mandado de segurança.",
+    "a reunião dispensa autorização e aviso, podendo ser realizada ainda que já exista outra reunião anteriormente convocada para o mesmo local e horário.",
+    "por envolver servidores públicos, a reunião somente pode ocorrer em local fechado, fora do horário de expediente.",
+    "a autoridade pode condicionar a realização do ato ao pagamento prévio de taxa pelo uso do espaço público, por se tratar de bem de uso comum do povo."
+   ],
+   "a": 1,
+   "e": "O direito de reunião (art. 5º, XVI) não depende de autorização. Basta que seja pacífica, sem armas, em local aberto ao público, sem frustrar outra reunião já marcada e com aviso prévio à autoridade. Se o poder público impedir ilegalmente, o remédio é o mandado de segurança. Atenção: não é habeas corpus, porque o direito violado é o de reunião.",
+   "x": [
+    "Errada: a Constituição diz expressamente que a reunião independe de autorização.",
+    "Correta: exige-se apenas aviso prévio e respeito à reunião marcada antes, e o impedimento ilegal é combatido por mandado de segurança.",
+    "Errada: o aviso prévio é necessário e não se pode frustrar reunião convocada antes para o mesmo local.",
+    "Errada: servidores também podem se reunir em locais abertos ao público.",
+    "Errada: o exercício do direito de reunião não pode ser condicionado ao pagamento de taxa."
+   ]
+  },
+  {
+   "n": "D7",
+   "cap": 2,
+   "s": "O Ministério Público ajuizou ação contra a Associação Beta, alegando que ela vinha desenvolvendo atividades ilícitas. O juiz de primeiro grau, em decisão ainda sujeita a recurso, determinou a suspensão das atividades da entidade e, na sentença, também ainda recorrível, decretou sua dissolução compulsória.<br>À luz da Constituição Federal, assinale a afirmativa correta.",
+   "o": [
+    "A suspensão das atividades e a dissolução da associação poderiam ter sido determinadas diretamente por ato administrativo do Ministério da Justiça, independentemente de decisão judicial.",
+    "A suspensão das atividades exige trânsito em julgado, mas a dissolução compulsória pode ser imediatamente executada após a sentença de primeiro grau.",
+    "Tanto a suspensão das atividades quanto a dissolução compulsória somente produzem efeitos após o trânsito em julgado da decisão judicial.",
+    "As associações, uma vez constituídas, não podem ser dissolvidas compulsoriamente, mas apenas por deliberação de seus próprios associados.",
+    "A suspensão das atividades pode ser determinada por decisão judicial ainda não definitiva, mas a dissolução compulsória exige decisão judicial transitada em julgado."
+   ],
+   "a": 4,
+   "e": "O art. 5º, XIX, separa duas situações. Para suspender as atividades de uma associação, basta decisão judicial, mesmo que ainda caiba recurso. Para dissolvê-la à força, que é medida definitiva, a decisão judicial precisa ter transitado em julgado. Nenhuma das duas pode ser feita por ato apenas administrativo.",
+   "x": [
+    "Errada: só o Judiciário pode suspender ou dissolver compulsoriamente uma associação.",
+    "Errada: está invertido; a dissolução é que exige trânsito em julgado.",
+    "Errada: a suspensão não exige trânsito em julgado.",
+    "Errada: a dissolução compulsória é possível, por decisão judicial definitiva.",
+    "Correta: a suspensão vale com decisão judicial ainda recorrível, mas a dissolução só com trânsito em julgado."
+   ]
+  },
+  {
+   "n": "D8",
+   "cap": 2,
+   "s": "Joana, servidora de uma autarquia federal, requereu ao setor de pessoal certidão de tempo de serviço, necessária para defender seu direito à averbação desse tempo em outro órgão. O setor exigiu o pagamento de taxa de expedição e, diante da recusa de Joana em pagá-la, negou-se a fornecer a certidão.<br>À luz da Constituição Federal, a medida judicial adequada e o fundamento correto são, respectivamente,",
+   "o": [
+    "mandado de segurança, pois a obtenção de certidões em repartições públicas, para defesa de direitos, é assegurada independentemente do pagamento de taxas.",
+    "habeas corpus, pois a recusa impede o exercício da liberdade profissional da servidora.",
+    "ação popular, pois a cobrança indevida de taxa lesa a moralidade administrativa.",
+    "habeas data, pois a certidão contém informações relativas à pessoa da impetrante, constantes de registros de entidade governamental.",
+    "mandado de injunção, pois a gratuidade das certidões depende de norma regulamentadora ainda não editada."
+   ],
+   "a": 0,
+   "e": "Todos têm direito de obter certidões em repartições públicas para defender direitos, sem pagar taxa (art. 5º, XXXIV, b). Quando a certidão é negada, o caminho é o mandado de segurança, pois há direito líquido e certo violado. O habeas data é usado para conhecer ou corrigir dados pessoais, não para obter certidão. Essa é uma pegadinha muito comum da FGV.",
+   "x": [
+    "Correta: a certidão para defesa de direitos é garantida sem taxa, e a recusa é corrigida por mandado de segurança.",
+    "Errada: o habeas corpus protege apenas a liberdade de locomoção.",
+    "Errada: a ação popular é proposta por cidadão para anular ato lesivo à coletividade, não para proteger direito individual a certidão.",
+    "Errada: o habeas data serve para acessar ou retificar informações em bancos de dados, não para obter certidão negada.",
+    "Errada: não falta norma regulamentadora; o direito pode ser exercido desde já."
+   ]
+  },
+  {
+   "n": "D9",
+   "cap": 2,
+   "s": "Comissão Parlamentar de Inquérito instaurada na Câmara dos Deputados para apurar desvios de recursos públicos aprovou requerimentos para: (i) quebra do sigilo bancário de um investigado; (ii) acesso aos registros de suas ligações telefônicas; e (iii) interceptação de suas comunicações telefônicas.<br>À luz da Constituição Federal e da jurisprudência do Supremo Tribunal Federal, é correto afirmar que a CPI",
+   "o": [
+    "pode determinar as três medidas, pois possui poderes de investigação próprios das autoridades judiciais.",
+    "não pode determinar nenhuma das medidas, pois a quebra de qualquer sigilo é matéria sujeita a reserva absoluta de jurisdição.",
+    "pode determinar apenas a interceptação telefônica, por ser medida menos invasiva que a quebra de sigilo bancário.",
+    "pode determinar as três medidas, desde que a interceptação se destine à instrução de processo civil de ressarcimento ao erário.",
+    "pode determinar a quebra do sigilo bancário e o acesso aos registros telefônicos, mas não a interceptação telefônica, que depende de ordem judicial para fins de investigação criminal ou instrução processual penal."
+   ],
+   "a": 4,
+   "e": "A CPI tem poderes de investigação próprios das autoridades judiciais, mas não todos. Ela pode quebrar sigilo bancário, fiscal e de dados telefônicos (registro das ligações), com decisão fundamentada. Já a interceptação (escutar as conversas) só pode ser autorizada por juiz, para investigação criminal ou processo penal. Isso é a chamada reserva de jurisdição.",
+   "x": [
+    "Errada: a CPI não pode determinar interceptação telefônica.",
+    "Errada: a CPI pode quebrar o sigilo bancário e o de registros telefônicos.",
+    "Errada: é o contrário; a interceptação é a medida mais invasiva e a única das três vedada à CPI.",
+    "Errada: a interceptação não é admitida para processo civil, e a CPI não pode determiná-la.",
+    "Correta: a CPI alcança os dados bancários e os registros de chamadas, mas não a escuta das conversas."
+   ]
+  },
+  {
+   "n": "D10",
+   "cap": 3,
+   "s": "Pedro, auditor do Tribunal de Contas do Estado Alfa, por descuido, divulgou em sua rede social dados sensíveis de beneficiários de política pública que estavam sob análise do órgão. Maria, uma das beneficiárias, sentindo-se lesada, pretende ajuizar ação indenizatória por danos materiais e morais. À luz da Constituição da República de 1988 e da jurisprudência do Supremo Tribunal Federal, Maria deve ajuizar a ação em face:",
+   "o": [
+    "apenas de Pedro, com base na responsabilidade civil objetiva;",
+    "apenas do Tribunal de Contas do Estado Alfa, com base na responsabilidade civil objetiva;",
+    "apenas do Estado Alfa, com base na responsabilidade civil objetiva, assegurado o direito de regresso contra Pedro nos casos de dolo ou culpa;",
+    "do Estado Alfa e do Tribunal de Contas, em litisconsórcio, com base na responsabilidade civil subjetiva;",
+    "do Estado Alfa, diretamente, e de Pedro, subsidiariamente, ambos com base na responsabilidade civil objetiva."
+   ],
+   "a": 2,
+   "e": "O Estado responde de forma objetiva, sem necessidade de provar culpa, pelos danos causados por seus agentes (art. 37, § 6º). O Tribunal de Contas é um órgão, sem personalidade jurídica, e por isso quem responde é o Estado. Segundo o STF, a vítima processa a pessoa jurídica, e não diretamente o agente. Depois, o Estado pode cobrar do servidor, se ele agiu com dolo ou culpa.",
+   "x": [
+    "Errada: o STF entende que o agente não responde diretamente à vítima, e a responsabilidade dele é subjetiva.",
+    "Errada: o Tribunal de Contas é órgão sem personalidade jurídica; a ação é contra o Estado.",
+    "Correta: o Estado responde objetivamente e tem direito de regresso contra Pedro em caso de dolo ou culpa.",
+    "Errada: não há litisconsórcio com o órgão, e a responsabilidade do Estado é objetiva.",
+    "Errada: a vítima não aciona o servidor, nem de forma subsidiária, e ele nunca responde objetivamente."
+   ]
+  },
+  {
+   "n": "D11",
+   "cap": 3,
+   "s": "João, motorista de sociedade empresária concessionária do serviço público de transporte coletivo do Município Beta, após discussão de trânsito, lançou dolosamente o ônibus que conduzia, em serviço, contra um automóvel, ferindo seus ocupantes, que não eram usuários do serviço. Nesse cenário, os ocupantes do automóvel:",
+   "o": [
+    "somente podem demandar João, pois a conduta dolosa do motorista rompe o vínculo com a concessionária;",
+    "podem demandar a concessionária, que responde objetivamente também perante terceiros não usuários do serviço público;",
+    "podem demandar a concessionária, mas deverão comprovar a culpa na prestação do serviço, por não serem usuários;",
+    "não podem demandar a concessionária antes da condenação criminal de João, transitada em julgado;",
+    "não têm direito à indenização pela concessionária, pois o agente agiu de forma arbitrária e alheia às finalidades do serviço."
+   ],
+   "a": 1,
+   "e": "Empresas privadas que prestam serviço público, como as concessionárias de ônibus, respondem objetivamente pelos danos causados por seus agentes. O STF entende que isso vale para usuários e também para quem não usa o serviço. O fato de o motorista ter agido de propósito não livra a empresa, pois ele estava em serviço. A empresa paga e depois pode cobrar o motorista.",
+   "x": [
+    "Errada: a conduta dolosa em serviço não rompe o vínculo com a concessionária.",
+    "Correta: a responsabilidade objetiva do art. 37, § 6º, protege também terceiros não usuários.",
+    "Errada: não é preciso provar culpa do serviço, mesmo para quem não é usuário.",
+    "Errada: a indenização civil não depende de condenação criminal.",
+    "Errada: o abuso cometido por agente em serviço não afasta o dever de indenizar."
+   ]
+  },
+  {
+   "n": "D12",
+   "cap": 3,
+   "s": "Lei do Município Delta criou quarenta cargos em comissão de \"assistente de digitação e arquivo\", cujas atribuições consistem em digitar documentos, organizar arquivos e atender ao público no balcão da Prefeitura. À luz da Constituição da República e da jurisprudência do Supremo Tribunal Federal, a referida lei é:",
+   "o": [
+    "válida, pois os cargos em comissão são de livre nomeação e exoneração, cabendo ao legislador definir livremente suas atribuições;",
+    "inconstitucional, pois os cargos em comissão destinam-se apenas às atribuições de direção, chefia e assessoramento, não se prestando ao desempenho de atividades burocráticas ou operacionais;",
+    "válida, desde que metade dos cargos seja ocupada por servidores efetivos;",
+    "inconstitucional, pois os Municípios não podem criar cargos em comissão;",
+    "válida, desde que os ocupantes sejam selecionados por processo seletivo simplificado."
+   ],
+   "a": 1,
+   "e": "Cargo em comissão é de livre nomeação e exoneração, mas não serve para qualquer atividade. O art. 37, V, limita esses cargos a direção, chefia e assessoramento. Digitar, arquivar e atender no balcão são tarefas burocráticas, que exigem cargo efetivo preenchido por concurso. O STF considera inconstitucional a lei que cria comissionados para esse tipo de serviço.",
+   "x": [
+    "Errada: o legislador não é livre; as atribuições devem ser de direção, chefia ou assessoramento.",
+    "Correta: tarefas técnicas ou operacionais não podem ser exercidas por cargos em comissão.",
+    "Errada: reservar vagas a efetivos não corrige o defeito das atribuições burocráticas.",
+    "Errada: os Municípios podem criar cargos em comissão, respeitados os limites constitucionais.",
+    "Errada: processo seletivo simplificado não torna válidos cargos comissionados para funções burocráticas."
+   ]
+  },
+  {
+   "n": "D13",
+   "cap": 3,
+   "s": "Ana, ocupante de cargo efetivo de Técnico do Banco Central do Brasil, foi eleita vereadora no município em que reside. As sessões da Câmara Municipal ocorrem no período noturno, havendo compatibilidade de horários com o seu expediente. Nos termos do art. 38 da Constituição da República, Ana:",
+   "o": [
+    "será afastada do cargo, sendo-lhe facultado optar pela sua remuneração;",
+    "deverá exonerar-se do cargo efetivo para tomar posse no mandato;",
+    "perceberá as vantagens de seu cargo, sem prejuízo da remuneração do cargo eletivo;",
+    "será afastada do cargo e receberá exclusivamente o subsídio de vereadora;",
+    "poderá exercer ambos, mas o tempo de exercício do mandato não será contado para fins de aposentadoria."
+   ],
+   "a": 2,
+   "e": "O art. 38 trata do servidor que assume mandato eletivo. Para vereador, há uma regra especial: havendo compatibilidade de horários, ele acumula o cargo e o mandato, recebendo pelos dois. Sem compatibilidade, é afastado e pode escolher a remuneração. Como as sessões são à noite, Ana pode acumular.",
+   "x": [
+    "Errada: o afastamento com opção só ocorre para vereador quando não há compatibilidade de horários.",
+    "Errada: não é preciso pedir exoneração para exercer mandato eletivo.",
+    "Correta: com horários compatíveis, Ana recebe as vantagens do cargo e também a remuneração de vereadora.",
+    "Errada: ela não precisa se afastar nem fica limitada ao subsídio de vereadora.",
+    "Errada: ela pode exercer ambos, e não há regra que descarte o tempo para a aposentadoria."
+   ]
+  },
+  {
+   "n": "D14",
+   "cap": 3,
+   "s": "Marta foi nomeada, após aprovação em concurso público, para cargo de provimento efetivo em uma autarquia federal. Sobre a estabilidade, analise as afirmativas a seguir.<br>I. Marta adquirirá estabilidade após três anos de efetivo exercício, sendo obrigatória, como condição, a avaliação especial de desempenho por comissão instituída para essa finalidade.<br>II. Depois de estável, Marta somente poderá perder o cargo em virtude de sentença judicial transitada em julgado.<br>III. Se, depois de estável, o seu cargo for extinto, Marta ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo.<br>Está correto o que se afirma em:",
+   "o": [
+    "I e III, apenas;",
+    "II, apenas;",
+    "I e II, apenas;",
+    "I, apenas;",
+    "I, II e III."
+   ],
+   "a": 0,
+   "e": "Quem é aprovado em concurso para cargo efetivo adquire estabilidade após três anos de efetivo exercício, com avaliação especial de desempenho obrigatória (art. 41). O estável pode perder o cargo por sentença transitada em julgado, por processo administrativo, por avaliação periódica de desempenho (na forma de lei complementar) e, em situação excepcional, por excesso de despesa. Se o cargo é extinto, fica em disponibilidade com remuneração proporcional. Assim, apenas I e III estão corretas.",
+   "x": [
+    "Correta: I e III reproduzem o art. 41; a II erra ao usar a palavra 'somente'.",
+    "Errada: a II está incorreta, pois a sentença judicial não é a única forma de perda do cargo.",
+    "Errada: a II é falsa, porque há outras hipóteses, como o processo administrativo com ampla defesa.",
+    "Errada: a afirmativa I está certa, mas a III também está.",
+    "Errada: a afirmativa II torna esta opção incorreta."
+   ]
+  },
+  {
+   "n": "D15",
+   "cap": 4,
+   "s": "João, chefe de um setor de autarquia federal, determinou a remoção de ofício (por iniciativa da própria Administração, sem pedido dela) da servidora Maria para outra cidade com o único propósito de puni-la por tê-lo criticado em reunião. A remoção de ofício está prevista em lei, e João detinha competência para praticá-la.<br>À luz da teoria dos elementos do ato administrativo, o ato praticado por João apresenta vício de",
+   "o": [
+    "competência, caracterizando excesso de poder.",
+    "forma, em razão da ausência de processo administrativo disciplinar prévio.",
+    "finalidade, caracterizando desvio de poder.",
+    "objeto, por ser materialmente impossível.",
+    "motivo, passível de convalidação pela autoridade superior."
+   ],
+   "a": 2,
+   "e": "Todo ato administrativo deve buscar o interesse público. Quando o agente tem competência, mas usa o ato para outro objetivo, como punir ou perseguir alguém, há desvio de poder (ou de finalidade). A remoção não é penalidade e não pode ser usada como castigo. O ato é nulo e não pode ser consertado.",
+   "x": [
+    "Errada: João era competente; excesso de poder é quando o agente ultrapassa sua competência.",
+    "Errada: o problema não é a forma, e um processo disciplinar não tornaria lícito usar a remoção como punição.",
+    "Correta: o ato foi usado com objetivo de punir, diferente da finalidade prevista em lei, o que é desvio de poder.",
+    "Errada: remover um servidor é materialmente possível; o vício está na finalidade.",
+    "Errada: o vício central é de finalidade, que não admite convalidação."
+   ]
+  },
+  {
+   "n": "D16",
+   "cap": 4,
+   "s": "O Diretor de um órgão federal exonerou Pedro, ocupante de cargo em comissão, fazendo constar expressamente da portaria que o fazia em razão de faltas reiteradas ao serviço. Pedro comprovou, com os registros oficiais de frequência, que jamais faltou.<br>Nesse caso, o ato de exoneração é",
+   "o": [
+    "inválido, pois os motivos declarados, ainda que a motivação fosse dispensável, vinculam a validade do ato e, sendo inexistentes, o viciam.",
+    "válido, pois a exoneração de cargo em comissão dispensa motivação, o que torna irrelevantes os motivos declarados.",
+    "válido, mas deve ser revogado, com efeitos retroativos à data da exoneração.",
+    "inexistente, por caracterizar usurpação de função.",
+    "viciado apenas quanto à forma, devendo ser obrigatoriamente convalidado."
+   ],
+   "a": 0,
+   "e": "A exoneração de cargo em comissão não precisa de justificativa. Porém, se a autoridade declara um motivo, o ato fica preso a ele: é a teoria dos motivos determinantes. Se o motivo declarado é falso ou não existe, o ato é inválido. Aqui Pedro provou que nunca faltou.",
+   "x": [
+    "Correta: o motivo declarado vincula o ato, e a sua inexistência o torna inválido.",
+    "Errada: a dispensa de motivação não torna irrelevante um motivo que foi efetivamente declarado.",
+    "Errada: ato com vício é anulado, não revogado; revogação atinge ato válido e não retroage.",
+    "Errada: usurpação de função é quando alguém sem vínculo ou investidura pratica ato público, o que não ocorreu.",
+    "Errada: o vício é de motivo, não de forma, e não há dever de convalidar."
+   ]
+  },
+  {
+   "n": "D17",
+   "cap": 4,
+   "s": "Uma autarquia federal concedeu, há sete anos, vantagem pecuniária mensal a um servidor, com base em interpretação equivocada da lei pela própria área de pessoal. O servidor agiu de boa-fé e recebe a vantagem desde então. Não há situação de flagrante inconstitucionalidade.<br>Nos termos da Lei nº 9.784/1999, o direito de a Administração anular a concessão",
+   "o": [
+    "não se sujeita a prazo, pois de atos ilegais não se originam direitos.",
+    "prescreve em dez anos, contados do último pagamento.",
+    "decai em cinco anos, contados do último pagamento, razão pela qual ainda pode ser exercido.",
+    "pode ser substituído pela revogação do ato, que não se sujeita a prazo.",
+    "decaiu, pois o prazo de cinco anos se conta da percepção do primeiro pagamento."
+   ],
+   "a": 4,
+   "e": "A Administração pode anular atos ilegais, mas há prazo de cinco anos quando o ato favorece o particular de boa-fé (art. 54 da Lei 9.784/1999). Em pagamentos que se repetem todo mês, o prazo começa na primeira parcela recebida. Como já se passaram sete anos, o direito de anular acabou. Isso protege a segurança jurídica.",
+   "x": [
+    "Errada: há prazo decadencial de cinco anos para atos favoráveis, salvo má-fé.",
+    "Errada: o prazo é de cinco anos, é decadencial e não se conta do último pagamento.",
+    "Errada: em efeitos patrimoniais contínuos, o prazo conta do primeiro pagamento.",
+    "Errada: revogação é para ato válido e inconveniente; não serve para contornar a decadência de ato ilegal.",
+    "Correta: passados mais de cinco anos do primeiro pagamento, com boa-fé, a Administração não pode mais anular."
+   ]
+  },
+  {
+   "n": "D18",
+   "cap": 4,
+   "s": "Uma associação de moradores requereu à Prefeitura o uso de uma praça pública para realizar uma feira em um único fim de semana. A Administração, após avaliar a conveniência e a oportunidade do pedido, deferiu-o, ressalvando que poderia retirá-lo a qualquer tempo, sem direito a indenização.<br>O ato praticado pela Prefeitura é",
+   "o": [
+    "licença, ato negocial vinculado e, em regra, definitivo.",
+    "admissão, ato vinculado que faculta ao particular a fruição de serviço público.",
+    "homologação, ato de controle de legalidade posterior.",
+    "autorização, ato negocial discricionário e precário.",
+    "concessão de serviço público, contrato precedido de licitação."
+   ],
+   "a": 3,
+   "e": "Autorização é o ato pelo qual a Administração permite algo de interesse do particular, como usar uma praça para uma feira. Ela é discricionária, pois a Administração decide se é conveniente. Também é precária, pois pode ser retirada a qualquer momento, em regra sem indenização. Já a licença é vinculada: cumpridos os requisitos, tem que ser concedida.",
+   "x": [
+    "Errada: a licença é vinculada e tende a ser definitiva; aqui houve juízo de conveniência e possibilidade de retirada.",
+    "Errada: admissão é ato vinculado para usar um serviço público, como a matrícula em escola pública.",
+    "Errada: homologação é o controle de um ato já praticado, e não uma permissão ao particular.",
+    "Correta: o ato é discricionário e precário, características típicas da autorização.",
+    "Errada: concessão de serviço público é contrato precedido de licitação, sem relação com uma feira de fim de semana."
+   ]
+  },
+  {
+   "n": "D19",
+   "cap": 5,
+   "s": "Cláudia é servidora pública federal de carreira, devidamente aprovada em concurso público para cargo de nível médio, que galgou a estabilidade há alguns anos. Recentemente, Cláudia foi aprovada em concurso de nível superior do Estado Ômega, com remuneração bastante superior e que é inacumulável com a anterior; foi convocada para a nomeação, mas está receosa de eventualmente não ser habilitada no estágio probatório relativo ao novo cargo.<br>À luz da Lei nº 8.112/1990, é correto afirmar que Cláudia",
+   "o": [
+    "pode pedir a declaração de vacância do cargo de origem, com a viabilidade de recondução caso seja inabilitada no estágio probatório no novo cargo.",
+    "deve pedir a exoneração do cargo que ocupa, inexistindo previsão que viabilize o seu retorno caso não seja habilitada.",
+    "não pode pedir a exoneração com viabilidade de retorno, na medida em que o novo cargo não é federal.",
+    "já está estabilizada no serviço público, de modo que não pode ser inabilitada no estágio probatório no novo cargo.",
+    "deve solicitar a disponibilidade, com a possibilidade de ser aproveitada no cargo anteriormente ocupado."
+   ],
+   "a": 0,
+   "e": "Quando o servidor estável assume outro cargo inacumulável, ele pode pedir a declaração de vacância em vez de exoneração. Assim mantém o vínculo com o cargo antigo. Se não for aprovado no estágio probatório do novo cargo, volta ao anterior por recondução. A jurisprudência admite isso mesmo quando o novo cargo é de outro ente, para o servidor federal regido pela Lei 8.112.",
+   "x": [
+    "Correta: a vacância permite que Cláudia seja reconduzida ao cargo de origem caso não seja habilitada.",
+    "Errada: ela não precisa se exonerar; a vacância por posse em cargo inacumulável preserva o retorno.",
+    "Errada: ela não precisa pedir exoneração, e o fato de o novo cargo ser estadual não impede a vacância com recondução.",
+    "Errada: a estabilidade não dispensa o estágio probatório do novo cargo.",
+    "Errada: disponibilidade é para cargo extinto ou declarado desnecessário, não para quem assume outro cargo."
+   ]
+  },
+  {
+   "n": "D20",
+   "cap": 5,
+   "s": "Marina foi aprovada no concurso público para o cargo de Técnico do Banco Central do Brasil e teve sua nomeação publicada no Diário Oficial da União. Não se encontrando em licença nem afastada de outro cargo público, Marina deixou transcorrer o prazo legal sem tomar posse.<br>Nos termos da Lei nº 8.112/1990, é correto afirmar que",
+   "o": [
+    "o ato de provimento será tornado sem efeito.",
+    "Marina será exonerada de ofício.",
+    "Marina será demitida, após o devido processo administrativo disciplinar.",
+    "o prazo para a posse será automaticamente prorrogado por mais 15 dias.",
+    "Marina será posta em disponibilidade até manifestar interesse na posse."
+   ],
+   "a": 0,
+   "e": "Antes da posse, a pessoa nomeada ainda não é servidora. Por isso, se não toma posse no prazo de 30 dias, o ato de nomeação simplesmente é tornado sem efeito (art. 13, § 6º). Não há exoneração nem demissão. A exoneração aparece quando a pessoa toma posse, mas não entra em exercício.",
+   "x": [
+    "Correta: sem posse no prazo, o ato de provimento é tornado sem efeito.",
+    "Errada: só se exonera quem já é servidor; a exoneração de ofício cabe a quem tomou posse e não entrou em exercício.",
+    "Errada: demissão é penalidade aplicada a servidor, e Marina nem chegou a tomar posse.",
+    "Errada: não há prorrogação automática do prazo de posse.",
+    "Errada: disponibilidade só alcança servidor estável cujo cargo foi extinto ou declarado desnecessário."
+   ]
+  },
+  {
+   "n": "D21",
+   "cap": 5,
+   "s": "Rafael, servidor ocupante de cargo efetivo, sofreu limitação em sua capacidade física, verificada em inspeção médica, sem que tenha sido considerado incapaz para o serviço público. No órgão, não há cargo vago de atribuições afins compatível com a limitação.<br>Segundo a Lei nº 8.112/1990, Rafael",
+   "o": [
+    "será aposentado por incapacidade permanente.",
+    "ficará em disponibilidade, com remuneração proporcional, até o surgimento de vaga.",
+    "será reconduzido ao cargo anteriormente ocupado.",
+    "será readaptado e exercerá suas atribuições como excedente, até a ocorrência de vaga.",
+    "será revertido para cargo de nível inferior, com redução de vencimentos."
+   ],
+   "a": 3,
+   "e": "Readaptação é colocar o servidor que teve uma limitação física ou mental em cargo compatível com sua nova condição. A aposentadoria só ocorre se ele for considerado incapaz para o serviço público. Se não houver cargo vago compatível, ele trabalha como excedente até surgir vaga (art. 24, § 2º). Excedente é quem exerce o cargo além do número de vagas.",
+   "x": [
+    "Errada: a aposentadoria só cabe se o servidor for julgado incapaz para o serviço público.",
+    "Errada: a falta de vaga na readaptação não gera disponibilidade.",
+    "Errada: recondução é o retorno ao cargo anterior por reprovação em estágio ou reintegração de outro servidor.",
+    "Correta: ele é readaptado e fica como excedente até haver vaga.",
+    "Errada: reversão é o retorno do aposentado, e não há redução de vencimentos na readaptação."
+   ]
+  },
+  {
+   "n": "D22",
+   "cap": 5,
+   "s": "Carlos aposentou-se voluntariamente há três anos, quando já era servidor estável. Agora, com 66 anos de idade, solicitou o retorno à atividade. Há cargo vago no órgão.<br>Segundo a Lei nº 8.112/1990, a hipótese é de",
+   "o": [
+    "reintegração, cuja concessão é obrigatória para a Administração.",
+    "aproveitamento, por existir cargo vago.",
+    "reversão no interesse da Administração, desde que atendidos os requisitos legais, inclusive o limite de idade.",
+    "readmissão, mediante submissão a novo estágio probatório.",
+    "recondução, uma vez que Carlos era estável."
+   ],
+   "a": 2,
+   "e": "Reversão é a volta do aposentado à atividade. Na aposentadoria voluntária, ela pode acontecer no interesse da Administração. Exige pedido do aposentado, estabilidade quando na ativa, aposentadoria nos cinco anos anteriores, cargo vago e idade inferior a 70 anos. Carlos se enquadra nesses requisitos.",
+   "x": [
+    "Errada: reintegração é o retorno de quem teve a demissão anulada.",
+    "Errada: aproveitamento é o retorno do servidor que estava em disponibilidade.",
+    "Correta: trata-se de reversão no interesse da Administração, atendidos os requisitos da lei.",
+    "Errada: não existe readmissão na Lei 8.112 como forma de retorno do aposentado.",
+    "Errada: recondução é o retorno do estável ao cargo anterior, não do aposentado à ativa."
+   ]
+  },
+  {
+   "n": "D23",
+   "cap": 6,
+   "s": "Vicente, servidor público federal estável, praticou conduta tipificada como crime contra a administração pública, que também configura infração disciplinar punível com demissão. Instaurado processo administrativo disciplinar, o Ministério Público ofereceu denúncia, recebida pelo juízo criminal.<br>À luz da Lei nº 8.112/1990, assinale a afirmativa correta.",
+   "o": [
+    "O recebimento da denúncia suspende obrigatoriamente o processo administrativo disciplinar até o julgamento definitivo da ação penal.",
+    "A Administração somente poderá aplicar a demissão após o trânsito em julgado de sentença penal condenatória.",
+    "Caso Vicente venha a ser absolvido por insuficiência de provas, a demissão eventualmente aplicada deverá ser necessariamente anulada.",
+    "Por se tratar de infração também capitulada como crime, o prazo de prescrição da ação disciplinar será sempre de cinco anos, contado da data do fato.",
+    "As sanções civis, penais e administrativas podem cumular-se, sendo independentes entre si, e a responsabilidade administrativa será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria."
+   ],
+   "a": 4,
+   "e": "A mesma conduta pode gerar três tipos de responsabilidade: civil (indenizar), penal (crime) e administrativa (punição disciplinar). Em regra, elas são independentes e uma não precisa esperar a outra. A exceção é quando o juiz criminal decide que o fato não existiu ou que o servidor não foi o autor. Nesse caso, a responsabilidade administrativa é afastada (art. 126).",
+   "x": [
+    "Errada: o processo disciplinar não precisa ser suspenso por causa da ação penal.",
+    "Errada: a demissão não depende de condenação criminal.",
+    "Errada: a absolvição por falta de provas não obriga a anular a demissão.",
+    "Errada: quando a infração também é crime, aplicam-se os prazos de prescrição da lei penal.",
+    "Correta: as instâncias são independentes, e só a negativa do fato ou da autoria no crime afasta a punição administrativa."
+   ]
+  },
+  {
+   "n": "D24",
+   "cap": 6,
+   "s": "Rui, servidor público federal, prestou uma hora de serviço extraordinário, em situação excepcional e temporária, das 23h às 23h52min30s. O valor de sua hora normal de trabalho é de R$ 80,00.<br>Nos termos da Lei nº 8.112/1990, o valor devido a Rui por essa hora de serviço extraordinário noturno é de",
+   "o": [
+    "R$ 100,00.",
+    "R$ 120,00.",
+    "R$ 130,00.",
+    "R$ 140,00.",
+    "R$ 150,00."
+   ],
+   "a": 4,
+   "e": "A hora extra tem acréscimo de pelo menos 50% (art. 73). Entre 22h e 5h há o adicional noturno de 25%, e a hora noturna dura 52 minutos e 30 segundos (art. 75). Quando a hora extra é noturna, o adicional noturno incide sobre a hora já acrescida de 50%. A conta é 80 x 1,5 = 120, e 120 x 1,25 = 150 reais.",
+   "x": [
+    "Errada: R$ 100,00 considera apenas 25% de acréscimo, ignorando o adicional de hora extra.",
+    "Errada: R$ 120,00 aplica só os 50% da hora extra e esquece o adicional noturno.",
+    "Errada: R$ 130,00 não corresponde à regra; o correto é aplicar os percentuais em sequência, chegando a R$ 150,00.",
+    "Errada: R$ 140,00 soma percentuais de forma incorreta; o noturno incide sobre os R$ 120,00.",
+    "Correta: R$ 80,00 com 50% dá R$ 120,00, e com mais 25% de adicional noturno dá R$ 150,00."
+   ]
+  },
+  {
+   "n": "D25",
+   "cap": 6,
+   "s": "Em determinado órgão federal, apuraram-se as seguintes condutas, sem antecedentes disciplinares dos envolvidos: Ana recusou fé a documento público; Beto, chefe de setor, cometeu a servidor subordinado atribuições estranhas ao cargo que ocupa, fora de situação de emergência; Caio atuou como intermediário de empresa privada junto a repartição pública.<br>Nos termos da Lei nº 8.112/1990, as penalidades aplicáveis a Ana, Beto e Caio são, respectivamente,",
+   "o": [
+    "advertência, advertência e suspensão.",
+    "suspensão, demissão e demissão.",
+    "advertência, demissão e suspensão.",
+    "advertência, suspensão e demissão.",
+    "suspensão, suspensão e demissão."
+   ],
+   "a": 3,
+   "e": "A Lei 8.112 gradua as penas conforme a gravidade. Recusar fé a documento público é falta leve, punida com advertência. Mandar um subordinado fazer tarefas estranhas ao cargo, fora de emergência, gera suspensão. Atuar como intermediário de empresa junto a repartição pública é falta grave, punida com demissão.",
+   "x": [
+    "Errada: Beto recebe suspensão, e não advertência, e Caio recebe demissão.",
+    "Errada: Ana recebe advertência, e Beto recebe suspensão.",
+    "Errada: Beto não é caso de demissão, e Caio não é caso de suspensão.",
+    "Correta: a sequência é advertência para Ana, suspensão para Beto e demissão para Caio.",
+    "Errada: a recusa de fé a documento público, sem reincidência, gera advertência."
+   ]
+  },
+  {
+   "n": "D26",
+   "cap": 6,
+   "s": "Marta, servidora pública federal, deixou de comparecer ao serviço por trinta e cinco dias consecutivos, sem qualquer justificativa, com a intenção de não mais retornar ao cargo.<br>À luz da Lei nº 8.112/1990, a conduta de Marta caracteriza",
+   "o": [
+    "inassiduidade habitual, punível com suspensão.",
+    "abandono de cargo, que enseja exoneração de ofício.",
+    "abandono de cargo, punível com demissão, apurado mediante procedimento sumário.",
+    "inassiduidade habitual, punível com demissão, apurada exclusivamente em processo administrativo disciplinar de rito ordinário.",
+    "desídia, punível com advertência."
+   ],
+   "a": 2,
+   "e": "Abandono de cargo é a ausência intencional por mais de 30 dias seguidos (art. 138). A pena é demissão, apurada em procedimento sumário, que é um processo mais rápido. Não confunda com inassiduidade habitual, que são 60 faltas sem justificativa, intercaladas, em 12 meses. Marta faltou 35 dias seguidos com intenção de não voltar.",
+   "x": [
+    "Errada: inassiduidade habitual envolve 60 faltas intercaladas em 12 meses, e a pena é demissão, não suspensão.",
+    "Errada: o abandono gera demissão, que é punição, e não exoneração de ofício.",
+    "Correta: são mais de 30 dias consecutivos com intenção, o que configura abandono, punido com demissão em rito sumário.",
+    "Errada: o caso é de abandono de cargo, e a apuração segue o procedimento sumário.",
+    "Errada: desídia é trabalhar com desleixo, e abandonar o cargo não é punido com advertência."
+   ]
+  },
+  {
+   "n": "D27",
+   "cap": 7,
+   "s": "Caio ocupa exclusivamente cargo em comissão em uma autarquia federal, sem vínculo efetivo com a Administração Pública. Nos termos da Lei nº 8.112/1990, quanto ao Plano de Seguridade Social do servidor, Caio",
+   "o": [
+    "não tem direito aos benefícios do Plano, com exceção da assistência à saúde.",
+    "não tem direito a nenhum benefício do Plano.",
+    "tem direito apenas à aposentadoria e à pensão por morte.",
+    "tem direito a todos os benefícios do Plano, por ser servidor público.",
+    "tem direito aos benefícios do Plano, com exceção da aposentadoria."
+   ],
+   "a": 0,
+   "e": "Quem ocupa apenas cargo em comissão, sem cargo efetivo, contribui para o Regime Geral (INSS). Por isso, a Lei 8.112 diz que ele não tem direito aos benefícios do Plano de Seguridade do servidor. A única exceção é a assistência à saúde (art. 183, § 1º). A aposentadoria dele segue as regras do INSS.",
+   "x": [
+    "Correta: ele fica fora dos benefícios do Plano, exceto a assistência à saúde.",
+    "Errada: há uma exceção, a assistência à saúde.",
+    "Errada: aposentadoria e pensão desse comissionado são tratadas pelo Regime Geral, não pelo Plano do servidor.",
+    "Errada: quem não tem cargo efetivo não recebe todos os benefícios do Plano.",
+    "Errada: está quase ao contrário; ele só mantém a assistência à saúde."
+   ]
+  },
+  {
+   "n": "D28",
+   "cap": 7,
+   "s": "Rui, servidor público federal, foi agredido por um cidadão, sem tê-lo provocado, enquanto prestava atendimento ao público no exercício do cargo. No mês seguinte, sua colega Nair sofreu uma queda no trajeto do trabalho para sua residência. Nos termos da Lei nº 8.112/1990,",
+   "o": [
+    "apenas o dano sofrido por Rui equipara-se a acidente em serviço.",
+    "apenas o dano sofrido por Nair equipara-se a acidente em serviço.",
+    "nenhum dos danos se equipara a acidente em serviço, pois este exige relação imediata com as atribuições do cargo.",
+    "ambos os danos se equiparam a acidente em serviço, mas a licença será concedida com remuneração proporcional.",
+    "ambos os danos se equiparam a acidente em serviço, e a prova do acidente deverá ser feita no prazo de 10 dias, prorrogável quando as circunstâncias o exigirem."
+   ],
+   "a": 4,
+   "e": "A lei trata como acidente em serviço não só o que acontece durante a tarefa. Também se equiparam a agressão sofrida e não provocada no exercício do cargo e o acidente no percurso entre casa e trabalho (art. 212). A prova do acidente deve ser feita em 10 dias, prazo que pode ser prorrogado (art. 214). A licença por acidente em serviço é com remuneração integral.",
+   "x": [
+    "Errada: a queda no trajeto entre trabalho e residência também se equipara a acidente em serviço.",
+    "Errada: a agressão não provocada no exercício do cargo também se equipara.",
+    "Errada: a própria lei amplia o conceito e inclui as duas situações.",
+    "Errada: a licença por acidente em serviço é concedida com remuneração integral, não proporcional.",
+    "Correta: os dois casos se equiparam a acidente em serviço, com prova em 10 dias, prazo prorrogável."
+   ]
+  },
+  {
+   "n": "D29",
+   "cap": 7,
+   "s": "Faleceu Jonas, servidor público federal, que deixou a esposa, um filho de 10 anos e a mãe, que comprovadamente dependia dele economicamente. À luz do art. 217 da Lei nº 8.112/1990, a pensão por morte será destinada",
+   "o": [
+    "aos três beneficiários, em partes iguais.",
+    "à esposa e ao filho, em partes iguais, ficando excluída a mãe.",
+    "apenas à esposa, por ser cônjuge.",
+    "metade à esposa e a outra metade dividida entre o filho e a mãe.",
+    "à mãe e ao filho, pois a esposa precisaria comprovar dependência econômica."
+   ],
+   "a": 1,
+   "e": "A pensão por morte segue uma ordem de preferência entre os beneficiários. Cônjuge e filho menor de 21 anos estão nas primeiras classes e dividem a pensão. A existência de qualquer deles exclui a mãe, ainda que ela dependesse do servidor (art. 217, § 1º). Por isso, só esposa e filho recebem, em partes iguais.",
+   "x": [
+    "Errada: a mãe é excluída quando há cônjuge ou filho com direito à pensão.",
+    "Correta: esposa e filho dividem a pensão igualmente, e a mãe fica excluída.",
+    "Errada: o filho de 10 anos também é beneficiário.",
+    "Errada: não há essa divisão de metade para a esposa e a outra para filho e mãe.",
+    "Errada: a dependência da esposa não precisa ser comprovada, e a mãe não entra havendo filho."
+   ]
+  },
+  {
+   "n": "D30",
+   "cap": 7,
+   "s": "Lauro, servidor público federal com 12 anos de contribuição, faleceu em razão de doença sem relação com o trabalho. Ele havia se casado com Rita um ano e três meses antes do óbito. Na data do falecimento, Rita tinha 46 anos. Nos termos do art. 222 da Lei nº 8.112/1990, a cota de pensão de Rita",
+   "o": [
+    "será vitalícia, porque ela tinha mais de 44 anos na data do óbito.",
+    "terá duração de 15 anos.",
+    "terá duração de 20 anos.",
+    "cessará após o decurso de 4 meses, porque o casamento foi iniciado menos de 2 anos antes do óbito.",
+    "não será devida, porque o casamento foi iniciado menos de 2 anos antes do óbito."
+   ],
+   "a": 3,
+   "e": "Para a pensão do cônjuge durar mais, a lei exige duas coisas: pelo menos 18 contribuições mensais e pelo menos 2 anos de casamento ou união antes do óbito. Se faltar uma delas, a pensão é paga por apenas 4 meses. Lauro tinha contribuições suficientes, mas o casamento durava 1 ano e 3 meses. A exceção seria morte por acidente ou doença do trabalho, o que não ocorreu.",
+   "x": [
+    "Errada: a idade só define a duração quando há 18 contribuições e 2 anos de casamento.",
+    "Errada: a tabela por idade não se aplica, pois o casamento tinha menos de 2 anos.",
+    "Errada: 20 anos também dependeria de cumprir os 2 anos de casamento.",
+    "Correta: sem 2 anos de casamento e sem relação com o trabalho, a cota dura apenas 4 meses.",
+    "Errada: a pensão é devida, só que por 4 meses."
+   ]
+  }
+ ]
+}

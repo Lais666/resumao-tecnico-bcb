@@ -1,0 +1,636 @@
+{
+ "id": "t9",
+ "n": "Gestão Orçamentária e Financeira",
+ "q": [
+  {
+   "n": "O1",
+   "cap": 1,
+   "s": "Em treinamento de ambientação, um servidor recém-empossado no Banco Central do Brasil foi solicitado a descrever a natureza jurídica da instituição após a edição da Lei Complementar nº 179/2021. A descrição correta é a de que o Banco Central do Brasil é",
+   "o": [
+    "autarquia federal vinculada ao Ministério da Fazenda, dotada de autonomia técnica e operacional.",
+    "empresa pública de natureza especial, com autonomia técnica, operacional, administrativa, financeira e orçamentária.",
+    "autarquia de natureza especial, caracterizada pela ausência de vinculação a Ministério, de tutela ou de subordinação hierárquica e pela autonomia técnica, operacional, administrativa e financeira.",
+    "órgão da administração direta da União, subordinado ao Conselho Monetário Nacional, com dirigentes demissíveis <em>ad nutum</em>.",
+    "autarquia de natureza especial sujeita à tutela do Ministério da Fazenda, com autonomia administrativa e orçamentária."
+   ],
+   "a": 2,
+   "e": "A questão quer saber o que o Banco Central é, juridicamente, depois da LC 179/2021. O art. 6º diz que ele é uma autarquia de natureza especial, sem vinculação a Ministério, sem tutela e sem subordinação hierárquica. A lei lista quatro autonomias: técnica, operacional, administrativa e financeira. A FGV costuma trocar uma palavra, por exemplo incluindo autonomia orçamentária, que não está na lei.",
+   "x": [
+    "Errada: o BC não é vinculado ao Ministério da Fazenda, e a lista de autonomias está incompleta.",
+    "Errada: o BC é autarquia, não empresa pública, e a LC 179 não fala em autonomia orçamentária.",
+    "Correta: reproduz o art. 6º da LC 179/2021, com autarquia especial, ausência de vínculo e de subordinação e as quatro autonomias.",
+    "Errada: o BC não é órgão da administração direta nem subordinado ao CMN, e seus dirigentes têm mandato, não podendo ser demitidos livremente.",
+    "Errada: a lei afasta expressamente a tutela de Ministério e não prevê autonomia orçamentária."
+   ]
+  },
+  {
+   "n": "O2",
+   "cap": 1,
+   "s": "O departamento responsável pela execução orçamentária do Banco Central recebeu cinco demandas de pagamento. Integra o Orçamento de Receitas e Encargos das Operações de Autoridade Monetária (OAM), e não a parcela do Banco Central no Orçamento Geral da União, a despesa com",
+   "o": [
+    "contratação de serviço de transporte e escolta de numerário entre as representações regionais do Banco Central.",
+    "remuneração e encargos sociais dos servidores ativos.",
+    "assistência à saúde prestada aos servidores e a seus dependentes.",
+    "reforma do edifício-sede destinada a ampliar as áreas administrativas.",
+    "aquisição de mobiliário para a sala de reuniões da Diretoria."
+   ],
+   "a": 0,
+   "e": "O BC tem dois orçamentos: a parte que está no Orçamento Geral da União (pessoal, custeio administrativo e investimentos) e o OAM, ligado às funções de autoridade monetária. Um truque útil é perguntar se qualquer órgão público teria aquela despesa. Transportar e escoltar dinheiro vivo é coisa de banco central: são despesas de meio circulante, que ficam no OAM.",
+   "x": [
+    "Correta: transporte e guarda de numerário são despesas de meio circulante, típicas da autoridade monetária, e por isso entram no OAM.",
+    "Errada: salários e encargos são despesa de pessoal, incluída no Orçamento Geral da União.",
+    "Errada: assistência à saúde de servidores é benefício administrativo comum a qualquer órgão e fica no Orçamento Geral da União.",
+    "Errada: reforma de sede para ampliar área administrativa é investimento, que integra o Orçamento Geral da União.",
+    "Errada: mobiliário é investimento administrativo, também do Orçamento Geral da União."
+   ]
+  },
+  {
+   "n": "O3",
+   "cap": 1,
+   "s": "O Presidente da República pretende exonerar um Diretor do Banco Central do Brasil em razão de comprovado e recorrente desempenho insuficiente para o alcance dos objetivos da instituição. Nos termos da Lei Complementar nº 179/2021, essa exoneração",
+   "o": [
+    "dispensa manifestação de qualquer outro órgão, por se tratar de ato discricionário do Presidente da República.",
+    "exige sentença penal condenatória transitada em julgado.",
+    "depende de proposta do Senado Federal, aprovada pelo Conselho Monetário Nacional por maioria de dois terços.",
+    "depende de proposta do Conselho Monetário Nacional ao Presidente da República, cujo aperfeiçoamento fica condicionado à prévia aprovação, por maioria absoluta, do Senado Federal.",
+    "depende de aprovação da Câmara dos Deputados, por maioria simples, após proposta do Ministro da Fazenda."
+   ],
+   "a": 3,
+   "e": "A LC 179 protege os diretores do BC: eles só saem nas hipóteses previstas em lei. Uma delas é o desempenho insuficiente, comprovado e recorrente. Nesse caso, o Conselho Monetário Nacional propõe a exoneração ao Presidente da República, e ela só vale se o Senado aprovar antes, por maioria absoluta. Decore a ordem CMN, Presidente e Senado.",
+   "x": [
+    "Errada: não é ato livre do Presidente; depende de proposta do CMN e de aprovação do Senado.",
+    "Errada: condenação criminal é outra hipótese de saída do cargo, não a exigência para desempenho insuficiente.",
+    "Errada: inverte os papéis, pois quem propõe é o CMN e quem aprova é o Senado, por maioria absoluta.",
+    "Correta: proposta do CMN ao Presidente e prévia aprovação do Senado por maioria absoluta, como manda o art. 5º da LC 179.",
+    "Errada: a Câmara dos Deputados não participa, e a proposta não é do Ministro da Fazenda."
+   ]
+  },
+  {
+   "n": "O4",
+   "cap": 1,
+   "s": "Considere um Presidente da República cujo mandato tenha começado em janeiro de 2027. De acordo com a Lei Complementar nº 179/2021, o mandato do Presidente do Banco Central do Brasil indicado nesse governo terá início em",
+   "o": [
+    "1º de janeiro de 2029, com duração de quatro anos, admitida uma recondução.",
+    "1º de janeiro de 2027, com duração de quatro anos, vedada a recondução.",
+    "1º de março de 2027, com duração de quatro anos, admitida uma recondução.",
+    "1º de janeiro de 2030, com duração de cinco anos, admitida uma recondução.",
+    "1º de janeiro de 2029, com duração de quatro anos, admitidas reconduções ilimitadas."
+   ],
+   "a": 0,
+   "e": "Os mandatos no BC são desencontrados do mandato do Presidente da República. O Presidente do BC toma posse em 1º de janeiro do terceiro ano do governo. Se o governo começa em 2027, o terceiro ano é 2029. O mandato dura quatro anos e admite uma recondução.",
+   "x": [
+    "Correta: 2029 é o terceiro ano do governo iniciado em 2027, com mandato de quatro anos e uma recondução.",
+    "Errada: a data é a do primeiro ano do governo, e a recondução é permitida uma vez.",
+    "Errada: 1º de março do primeiro ano é o marco de parte dos Diretores, não do Presidente do BC.",
+    "Errada: 2030 seria o quarto ano, e o mandato é de quatro anos, não cinco.",
+    "Errada: a data está certa, mas só se admite uma recondução."
+   ]
+  },
+  {
+   "n": "O5",
+   "cap": 1,
+   "s": "Em período de forte restrição de caixa, a Secretaria do Tesouro Nacional consultou a possibilidade de o Banco Central auxiliar a União. À luz do art. 164 da Constituição Federal e da Lei de Responsabilidade Fiscal, é permitido ao Banco Central",
+   "o": [
+    "conceder empréstimo ao Tesouro Nacional para cobrir insuficiência momentânea de caixa.",
+    "conceder empréstimo, ainda que indireto, a autarquia federal não financeira.",
+    "conceder garantia a ente da Federação.",
+    "emprestar recursos a empresa estatal não financeira para financiar investimentos.",
+    "comprar e vender títulos de emissão do Tesouro Nacional, com o objetivo de regular a oferta de moeda ou a taxa de juros."
+   ],
+   "a": 4,
+   "e": "A Constituição proíbe o Banco Central de financiar o Tesouro e de emprestar a quem não seja instituição financeira. O que ele pode fazer é comprar e vender títulos do Tesouro para controlar a quantidade de dinheiro e a taxa de juros. Isso é instrumento de política monetária, não ajuda de caixa ao governo.",
+   "x": [
+    "Errada: o BC não pode emprestar ao Tesouro Nacional, nem para cobrir falta momentânea de caixa.",
+    "Errada: é vedado emprestar, mesmo indiretamente, a entidade que não seja instituição financeira.",
+    "Errada: a LRF proíbe o BC de dar garantia a ente da Federação.",
+    "Errada: estatal não financeira não é instituição financeira, então não pode receber empréstimo do BC.",
+    "Correta: o art. 164, § 2º, da Constituição autoriza essas operações para regular a oferta de moeda ou os juros."
+   ]
+  },
+  {
+   "n": "O6",
+   "cap": 2,
+   "s": "Na elaboração da proposta orçamentária de um Estado, um analista registrou a receita de determinado imposto já deduzida da parcela que, por determinação constitucional, deve ser transferida aos Municípios.<br>Esse procedimento viola o princípio do(a)",
+   "o": [
+    "orçamento bruto.",
+    "não vinculação da receita de impostos.",
+    "unidade.",
+    "exclusividade.",
+    "anualidade."
+   ],
+   "a": 0,
+   "e": "O orçamento deve mostrar receitas e despesas pelos valores totais, sem descontos: é o princípio do orçamento bruto (Lei 4.320, art. 6º). O Estado deve registrar o imposto inteiro como receita e a parte dos Municípios como despesa de transferência. Lançar só o que sobra esconde informação.",
+   "x": [
+    "Correta: registrar a receita já descontada da cota dos Municípios fere a regra de mostrar valores brutos, sem deduções.",
+    "Errada: a não vinculação proíbe carimbar receita de impostos para um fim, o que não é o caso.",
+    "Errada: a unidade exige que o orçamento seja um só, por ente e exercício.",
+    "Errada: a exclusividade impede que a lei orçamentária trate de assunto estranho a receita e despesa.",
+    "Errada: a anualidade trata do período de um ano para o orçamento."
+   ]
+  },
+  {
+   "n": "O7",
+   "cap": 2,
+   "s": "Nos termos da Constituição Federal, a lei que instituir o plano plurianual estabelecerá",
+   "o": [
+    "as metas e prioridades da administração pública federal e orientará a elaboração da lei orçamentária anual.",
+    "a previsão da receita e a fixação da despesa para o exercício financeiro.",
+    "as metas anuais de resultado primário e nominal para o exercício a que se referir e para os dois seguintes.",
+    "de forma regionalizada, as diretrizes, objetivos e metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada.",
+    "de forma centralizada, os limites das despesas correntes de cada Poder para o quadriênio."
+   ],
+   "a": 3,
+   "e": "A questão pede o conteúdo do Plano Plurianual, o plano de quatro anos. A Constituição diz que ele define, de forma regionalizada, diretrizes, objetivos e metas. Guarde as iniciais DOM e a palavra regionalizada. Metas e prioridades é expressão da LDO, e previsão de receita com fixação de despesa é da LOA.",
+   "x": [
+    "Errada: metas e prioridades que orientam a LOA são conteúdo da LDO.",
+    "Errada: prever receita e fixar despesa do ano é papel da LOA.",
+    "Errada: as metas fiscais para três anos ficam no Anexo de Metas Fiscais da LDO.",
+    "Correta: é o texto do art. 165, § 1º, da Constituição sobre o PPA.",
+    "Errada: o PPA é regionalizado, não centralizado, e não fixa limites de despesas por Poder."
+   ]
+  },
+  {
+   "n": "O8",
+   "cap": 2,
+   "s": "O Banco Central do Brasil precisa realizar, no exercício corrente, despesa com programa de capacitação em inteligência artificial que não possui dotação orçamentária específica na lei orçamentária anual. A despesa não decorre de situação de urgência.<br>Nessa situação, deve ser utilizado o crédito",
+   "o": [
+    "suplementar, que pode ser autorizado na própria lei orçamentária anual.",
+    "extraordinário, aberto por medida provisória.",
+    "especial, aberto por portaria do dirigente da autarquia, dispensada autorização legislativa.",
+    "extraordinário, aberto por decreto, sem indicação de recursos.",
+    "especial, autorizado por lei e aberto por decreto do Poder Executivo, com indicação dos recursos correspondentes."
+   ],
+   "a": 4,
+   "e": "Há três créditos adicionais: suplementar reforça uma dotação que já existe; especial cria uma despesa sem dotação específica; extraordinário atende urgência imprevisível. O curso não tem dotação e não é urgente, então é especial. Ele precisa de autorização em lei, é aberto por decreto e exige indicação da fonte dos recursos.",
+   "x": [
+    "Errada: suplementar só reforça dotação existente, e aqui não há dotação.",
+    "Errada: extraordinário exige urgência e imprevisibilidade, que o enunciado descarta.",
+    "Errada: o crédito especial exige autorização por lei e é aberto por decreto, não por portaria.",
+    "Errada: não há urgência, logo não cabe crédito extraordinário.",
+    "Correta: despesa sem dotação pede crédito especial, autorizado por lei, aberto por decreto e com indicação de recursos."
+   ]
+  },
+  {
+   "n": "O9",
+   "cap": 2,
+   "s": "Um ente público apresenta os seguintes dados, em R$ mil:<br>- ativo financeiro apurado no balanço patrimonial do exercício anterior: 3.200;<br>- passivo financeiro apurado no balanço patrimonial do exercício anterior: 2.000;<br>- saldo de créditos especiais reabertos no exercício: 300;<br>- excesso de arrecadação apurado: 600;<br>- créditos extraordinários abertos no exercício: 200;<br>- anulação de dotações autorizada em lei: 150.<br>Considerando a Lei nº 4.320/1964 e que não há operações de crédito vinculadas, o montante de recursos disponíveis para a abertura de créditos suplementares é, em R$ mil, igual a",
+   "o": [
+    "1.450.",
+    "1.650.",
+    "1.750.",
+    "1.950.",
+    "1.300."
+   ],
+   "a": 0,
+   "e": "Some as fontes disponíveis, com dois descontos. Superávit financeiro: 3.200 menos 2.000 é 1.200, menos os 300 de créditos especiais reabertos, ficando 900. Excesso de arrecadação: 600 menos os 200 de créditos extraordinários, ficando 400. Some a anulação de 150 e o total é 1.450.",
+   "x": [
+    "Correta: 900 de superávit ajustado, mais 400 de excesso ajustado, mais 150 de anulação.",
+    "Errada: 1.650 esquece de descontar os créditos extraordinários do excesso de arrecadação.",
+    "Errada: 1.750 esquece de descontar os créditos especiais reabertos do superávit financeiro.",
+    "Errada: 1.950 soma 1.200, 600 e 150 sem fazer nenhum dos dois descontos.",
+    "Errada: 1.300 deixa de fora os 150 da anulação de dotações."
+   ]
+  },
+  {
+   "n": "O10",
+   "cap": 2,
+   "s": "Na execução do orçamento de um órgão federal, foi registrada despesa com a natureza 4.4.90.52.<br>A leitura correta desse código, na ordem em que os dígitos aparecem, é:",
+   "o": [
+    "despesa corrente; outras despesas correntes; transferência a Municípios; material de consumo.",
+    "despesa de capital; inversões financeiras; aplicação direta; obras e instalações.",
+    "despesa de capital; investimentos; transferência a Estados e ao Distrito Federal; equipamentos e material permanente.",
+    "despesa corrente; investimentos; aplicação direta; equipamentos e material permanente.",
+    "despesa de capital; investimentos; aplicação direta; equipamentos e material permanente."
+   ],
+   "a": 4,
+   "e": "O código da natureza da despesa se lê da esquerda para a direita: categoria econômica, grupo, modalidade de aplicação e elemento. Em 4.4.90.52, o 4 é despesa de capital, o segundo 4 é investimentos, 90 é aplicação direta e 52 é equipamentos e material permanente.",
+   "x": [
+    "Errada: despesa corrente começa com 3, e material de consumo é o elemento 30.",
+    "Errada: inversões financeiras são o grupo 5, e obras e instalações são o elemento 51.",
+    "Errada: transferência a Estados e Distrito Federal é a modalidade 30, não 90.",
+    "Errada: o primeiro dígito 4 indica despesa de capital, não corrente.",
+    "Correta: capital, investimentos, aplicação direta e equipamentos e material permanente, nessa ordem."
+   ]
+  },
+  {
+   "n": "O11",
+   "cap": 3,
+   "s": "Determinado órgão federal celebrou contrato de locação de imóvel por doze meses, com aluguel mensal de valor fixo, e mantém o fornecimento de energia elétrica para suas instalações, cujo consumo varia mensalmente. As modalidades de empenho adequadas a essas despesas são, respectivamente,",
+   "o": [
+    "ordinário e global.",
+    "estimativo e global.",
+    "global e estimativo.",
+    "global e ordinário.",
+    "ordinário e estimativo."
+   ],
+   "a": 2,
+   "e": "Há três tipos de empenho. O ordinário serve para valor conhecido pago de uma vez. O global serve para valor conhecido pago em parcelas, como o aluguel fixo. O estimativo serve quando não se sabe o valor exato, como a conta de luz.",
+   "x": [
+    "Errada: o aluguel é parcelado, então não é ordinário, e a energia não é global porque o valor varia.",
+    "Errada: inverte os conceitos, pois o aluguel tem valor conhecido e a energia não.",
+    "Correta: aluguel de valor fixo em parcelas é global, e energia de consumo variável é estimativo.",
+    "Errada: acerta o aluguel, mas a energia não pode ser ordinária porque o valor não é conhecido de antemão.",
+    "Errada: acerta a energia, mas o aluguel é pago em parcelas, o que pede empenho global e não ordinário."
+   ]
+  },
+  {
+   "n": "O12",
+   "cap": 3,
+   "s": "Em 31 de dezembro, determinada unidade gestora apresentava R$ 900 mil em despesas empenhadas, das quais R$ 700 mil haviam sido liquidadas e R$ 550 mil pagas. Supondo que todo o saldo seja inscrito, os restos a pagar processados e os não processados somam, respectivamente,",
+   "o": [
+    "R$ 150 mil e R$ 200 mil.",
+    "R$ 200 mil e R$ 150 mil.",
+    "R$ 350 mil e zero.",
+    "R$ 550 mil e R$ 350 mil.",
+    "R$ 700 mil e R$ 200 mil."
+   ],
+   "a": 0,
+   "e": "Restos a pagar são despesas empenhadas e não pagas até 31 de dezembro. Os processados já foram liquidados: 700 menos 550 é 150 mil. Os não processados ainda não foram liquidados: 900 menos 700 é 200 mil.",
+   "x": [
+    "Correta: liquidado e não pago dá 150 mil, e empenhado e não liquidado dá 200 mil.",
+    "Errada: os valores estão invertidos.",
+    "Errada: 350 mil é o total inscrito, que se divide em processados e não processados.",
+    "Errada: 550 mil é o que foi pago, e o que foi pago não vira restos a pagar.",
+    "Errada: 700 mil é tudo o que foi liquidado, inclusive a parte já paga."
+   ]
+  },
+  {
+   "n": "O13",
+   "cap": 3,
+   "s": "O Ministério X necessita que uma unidade gestora integrante da estrutura do Ministério Y execute um projeto custeado com créditos consignados no orçamento do Ministério X. A movimentação do crédito orçamentário e a do correspondente recurso financeiro denominam-se, respectivamente,",
+   "o": [
+    "provisão e sub-repasse.",
+    "destaque e sub-repasse.",
+    "provisão e repasse.",
+    "destaque e repasse.",
+    "cota e destaque."
+   ],
+   "a": 3,
+   "e": "Descentralizar é deixar outra unidade usar o seu crédito. Entre órgãos diferentes, o crédito vai por destaque e o dinheiro por repasse. Dentro do mesmo órgão, o crédito vai por provisão e o dinheiro por sub-repasse. Aqui são dois Ministérios, então é destaque e repasse.",
+   "x": [
+    "Errada: provisão e sub-repasse são movimentações internas, dentro do mesmo órgão.",
+    "Errada: o destaque está certo, mas sub-repasse é a movimentação interna de dinheiro.",
+    "Errada: o repasse está certo, mas provisão é a movimentação interna de crédito.",
+    "Correta: entre Ministérios diferentes há destaque do crédito e repasse do recurso financeiro.",
+    "Errada: cota é a liberação de dinheiro pelo órgão central aos setoriais, e destaque se refere a crédito, não a recurso."
+   ]
+  },
+  {
+   "n": "O14",
+   "cap": 3,
+   "s": "Pedro, Ana, Luís, Rita e Caio são servidores de uma mesma repartição federal. De acordo com o Decreto nº 93.872/1986, NÃO pode receber suprimento de fundos",
+   "o": [
+    "Pedro, que é responsável por um suprimento de fundos ainda dentro do prazo de aplicação.",
+    "Ana, que já recebeu suprimentos anteriores e teve todas as contas aprovadas.",
+    "Luís, que é responsável por dois suprimentos de fundos.",
+    "Rita, que tem a seu cargo a guarda do material a adquirir, não havendo na repartição outro servidor.",
+    "Caio, que realizará despesas eventuais em viagem a serviço, que exigem pronto pagamento."
+   ],
+   "a": 2,
+   "e": "Suprimento de fundos é um adiantamento dado a um servidor para despesas que não podem seguir o rito normal. Há vedações: quem já responde por dois suprimentos, quem cuida do material a adquirir (salvo se não houver outro servidor) e quem está em atraso ou em alcance. A questão pede quem NÃO pode receber.",
+   "x": [
+    "Errada: Pedro pode receber, porque tem apenas um suprimento e a vedação atinge quem já tem dois.",
+    "Errada: Ana pode receber, pois suas contas anteriores foram aprovadas.",
+    "Correta: Luís já responde por dois suprimentos, situação proibida pelo Decreto 93.872.",
+    "Errada: Rita pode receber, porque a guarda do material só impede quando existe outro servidor na repartição.",
+    "Errada: Caio pode receber, pois despesa eventual em viagem com pronto pagamento é hipótese típica de suprimento."
+   ]
+  },
+  {
+   "n": "O15",
+   "cap": 3,
+   "s": "Em 2026, uma unidade gestora empenhou a contratação de um serviço de R$ 40 mil. No encerramento do exercício, o empenho foi considerado insubsistente e anulado, embora o credor houvesse cumprido sua obrigação dentro do prazo estabelecido. Em 2027, o credor reclamou o pagamento. Nessa situação, o pagamento deverá ser feito",
+   "o": [
+    "como restos a pagar processados de 2026, sem necessidade de novo empenho.",
+    "em nenhuma hipótese, pois a anulação do empenho extingue a obrigação do Estado.",
+    "como despesa extraorçamentária de 2027, dispensados o empenho e a liquidação.",
+    "à conta de dotação específica de despesas de exercícios anteriores do orçamento de 2027, após o reconhecimento da obrigação pela autoridade competente para empenhar a despesa.",
+    "por meio de suprimento de fundos, por se tratar de despesa que não pôde subordinar-se ao processo normal de aplicação."
+   ],
+   "a": 3,
+   "e": "O empenho foi anulado, então não existem restos a pagar. Mas o credor cumpriu sua parte e não pode ficar sem receber. O caminho é a despesa de exercícios anteriores (DEA): paga-se com dotação específica do orçamento atual, depois que a autoridade competente para empenhar reconhece a obrigação.",
+   "x": [
+    "Errada: não há restos a pagar, porque o empenho foi anulado em vez de inscrito.",
+    "Errada: anular o empenho não apaga o direito do credor que cumpriu a obrigação no prazo.",
+    "Errada: DEA é despesa orçamentária e passa por empenho, liquidação e pagamento.",
+    "Correta: paga-se como DEA no orçamento de 2027, após o reconhecimento pela autoridade competente.",
+    "Errada: suprimento de fundos é adiantamento a servidor e não serve para quitar dívida de exercício anterior."
+   ]
+  },
+  {
+   "n": "O16",
+   "cap": 4,
+   "s": "Uma autarquia federal precisa contratar serviço de manutenção de elevadores. Antes de detalhar o objeto, a equipe de planejamento elabora o documento que constitui a primeira etapa do planejamento da contratação, caracteriza o interesse público envolvido e indica a melhor solução para a necessidade identificada. Nos termos da Lei nº 14.133/2021, esse documento denomina-se",
+   "o": [
+    "termo de referência.",
+    "estudo técnico preliminar.",
+    "projeto básico.",
+    "plano de contratações anual.",
+    "documento de formalização de demanda."
+   ],
+   "a": 1,
+   "e": "As pistas do enunciado são primeira etapa do planejamento, interesse público e melhor solução. É assim que a Lei 14.133 define o estudo técnico preliminar (ETP). Primeiro se estuda qual solução resolve o problema, e só depois se detalha o objeto no termo de referência.",
+   "x": [
+    "Errada: o termo de referência vem depois do ETP e detalha a solução já escolhida.",
+    "Correta: o ETP é a primeira etapa do planejamento, caracteriza o interesse público e aponta a melhor solução.",
+    "Errada: o projeto básico é usado em obras e serviços de engenharia e vem depois do ETP.",
+    "Errada: o plano de contratações anual é a lista das contratações do ano, não o estudo de uma delas.",
+    "Errada: o documento de formalização de demanda é o pedido da área e não compara soluções."
+   ]
+  },
+  {
+   "n": "O17",
+   "cap": 4,
+   "s": "Um órgão federal mantém contrato de limpeza com regime de dedicação exclusiva de mão de obra. Sobreveio nova convenção coletiva que elevou os salários da categoria e instituiu, também, participação dos trabalhadores nos lucros da empresa. A contratada apresentou pedido acompanhado de planilha de custos. À luz da Lei nº 14.133/2021, a Administração deve",
+   "o": [
+    "aplicar o índice geral de inflação previsto no contrato, contado da data da assinatura.",
+    "promover revisão por fato imprevisível, sem necessidade de observar interregno.",
+    "repassar integralmente todas as cláusulas da convenção, inclusive a participação nos lucros.",
+    "indeferir o pedido, pois a repactuação constitui ato discricionário da Administração.",
+    "repactuar os custos de mão de obra decorrentes da convenção, mediante demonstração analítica, sem se vincular à cláusula de participação nos lucros."
+   ],
+   "a": 4,
+   "e": "Quando o serviço tem dedicação exclusiva de mão de obra, o preço é atualizado por repactuação, com planilha que demonstra o aumento dos custos. A nova convenção coletiva serve de base para a parte de salários. Porém, a Administração não é obrigada a pagar participação nos lucros prevista na convenção.",
+   "x": [
+    "Errada: índice geral contado da assinatura é lógica de reajuste, que não se aplica à mão de obra exclusiva.",
+    "Errada: convenção coletiva é fato previsível e se resolve por repactuação, com interregno, não por revisão.",
+    "Errada: a cláusula de participação nos lucros não vincula a Administração.",
+    "Errada: a repactuação é direito do contratado quando demonstrados os requisitos, não favor da Administração.",
+    "Correta: repactua-se com demonstração analítica dos custos, sem vinculação à participação nos lucros."
+   ]
+  },
+  {
+   "n": "O18",
+   "cap": 4,
+   "s": "Em contrato de serviço contínuo sem dedicação exclusiva de mão de obra, o orçamento estimado data de 15/02/2025, e o contrato foi assinado em 20/06/2025, com valor mensal de R$ 20.000,00. O índice previsto acumulou 5% no período de 12 meses. Considerando a Lei nº 14.133/2021, o reajuste poderá ser aplicado a partir de",
+   "o": [
+    "20/06/2026, com valor mensal de R$ 21.000,00.",
+    "15/02/2026, com valor mensal de R$ 21.000,00.",
+    "15/08/2025, com valor mensal de R$ 20.500,00.",
+    "20/06/2026, com valor mensal de R$ 20.500,00.",
+    "20/12/2025, com valor mensal de R$ 21.000,00."
+   ],
+   "a": 1,
+   "e": "Na Lei 14.133, o prazo mínimo de um ano para o reajuste conta da data do orçamento estimado, e não da assinatura do contrato. O orçamento é de 15/02/2025, então o reajuste vale a partir de 15/02/2026. O novo valor é 20.000 mais 5%, ou seja, 21.000 reais.",
+   "x": [
+    "Errada: o valor está certo, mas a data foi contada da assinatura do contrato.",
+    "Correta: um ano após o orçamento estimado, com 5% de reajuste sobre 20.000 reais.",
+    "Errada: não respeita o intervalo de um ano e aplica só 2,5%.",
+    "Errada: conta o prazo da assinatura e aplica 2,5% em vez dos 5% acumulados.",
+    "Errada: seis meses após a assinatura desrespeita o intervalo mínimo de um ano."
+   ]
+  },
+  {
+   "n": "O19",
+   "cap": 4,
+   "s": "Um contrato de 12 meses tem valor total de R$ 480.000,00, pago em parcelas mensais iguais de R$ 40.000,00. Foi emitido empenho de R$ 240.000,00 no exercício. Até o momento, 5 parcelas foram executadas e liquidadas, e 3 foram pagas. O saldo contratual, o saldo de empenho a liquidar e o saldo liquidado a pagar são, respectivamente,",
+   "o": [
+    "R$ 360.000,00; R$ 120.000,00; R$ 80.000,00.",
+    "R$ 280.000,00; R$ 40.000,00; R$ 80.000,00.",
+    "R$ 280.000,00; R$ 120.000,00; R$ 40.000,00.",
+    "R$ 240.000,00; R$ 40.000,00; R$ 80.000,00.",
+    "R$ 280.000,00; R$ 40.000,00; R$ 120.000,00."
+   ],
+   "a": 1,
+   "e": "Calcule três saldos. Foram executadas 5 parcelas, 200 mil, e pagas 3, 120 mil. O saldo do contrato é 480 menos 200, ou 280 mil. O saldo de empenho a liquidar é 240 menos 200, ou 40 mil. O liquidado a pagar é 200 menos 120, ou 80 mil.",
+   "x": [
+    "Errada: usa o valor pago no lugar do executado para calcular os saldos do contrato e do empenho.",
+    "Correta: 280 mil de saldo contratual, 40 mil de empenho a liquidar e 80 mil liquidados a pagar.",
+    "Errada: desconta do empenho o valor pago em vez do liquidado e erra o valor a pagar.",
+    "Errada: o saldo contratual é 280 mil, pois se calcula sobre o valor do contrato e não sobre o empenho.",
+    "Errada: o valor a pagar é 80 mil, e 120 mil é o que já foi pago."
+   ]
+  },
+  {
+   "n": "O20",
+   "cap": 4,
+   "s": "Contrato de limpeza com mensalidade de R$ 80.000,00 prevê Instrumento de Medição de Resultado (IMR) segundo o qual, na faixa de 90 a 94 pontos, paga-se 90% do valor mensal. No mês de referência, a contratada obteve 92 pontos. À luz da IN SEGES nº 5/2017, a conduta adequada é",
+   "o": [
+    "solicitar nota fiscal de R$ 80.000,00 e aplicar multa de R$ 8.000,00.",
+    "solicitar nota fiscal de R$ 80.000,00 e reter R$ 8.000,00 a título de sanção.",
+    "solicitar nota fiscal de R$ 72.000,00, sendo a glosa de R$ 8.000,00 uma sanção administrativa que dispensa processo.",
+    "solicitar nota fiscal de R$ 76.000,00, com glosa de R$ 4.000,00.",
+    "solicitar nota fiscal de R$ 72.000,00, sendo a glosa de R$ 8.000,00 adequação do pagamento ao resultado entregue, e não sanção."
+   ],
+   "a": 4,
+   "e": "O Instrumento de Medição de Resultado liga o pagamento à qualidade entregue. Com 92 pontos, paga-se 90% de 80.000, que são 72.000. A nota fiscal deve sair já nesse valor. A diferença de 8.000 é glosa, um ajuste ao que foi entregue, e não uma punição.",
+   "x": [
+    "Errada: a nota não deve sair cheia, e a glosa não é multa.",
+    "Errada: também emite a nota cheia e trata o desconto como sanção.",
+    "Errada: o valor está certo, mas glosa não é sanção, e sanção exigiria processo com direito de defesa.",
+    "Errada: 90% de 80.000 é 72.000, não 76.000.",
+    "Correta: a nota sai em 72.000 e a glosa de 8.000 apenas ajusta o pagamento ao resultado."
+   ]
+  },
+  {
+   "n": "O21",
+   "cap": 5,
+   "s": "Um órgão público adquiriu um equipamento por R$ 130.000,00, com valor residual estimado em R$ 10.000,00 e vida útil de 10 anos. O bem ficou disponível para uso em 20 de abril. A política contábil do órgão determina o início da depreciação no mês seguinte ao da disponibilização, pelo método das cotas constantes. A depreciação acumulada em 31 de dezembro do mesmo exercício é de",
+   "o": [
+    "R$ 8.000,00.",
+    "R$ 8.666,67.",
+    "R$ 9.000,00.",
+    "R$ 10.000,00.",
+    "R$ 12.000,00."
+   ],
+   "a": 0,
+   "e": "No método das cotas constantes, tira-se o valor residual e divide-se pela vida útil. São 130.000 menos 10.000, ou 120.000, divididos por 120 meses, o que dá 1.000 por mês. O bem ficou pronto em abril e a depreciação começa em maio. De maio a dezembro são 8 meses, total de 8.000 reais.",
+   "x": [
+    "Correta: 1.000 por mês durante 8 meses, de maio a dezembro.",
+    "Errada: esquece de tirar o valor residual antes de calcular a parcela mensal.",
+    "Errada: conta abril, mas a política manda começar no mês seguinte.",
+    "Errada: conta 10 meses, como se a depreciação começasse em março.",
+    "Errada: 12.000 é a depreciação de um ano inteiro."
+   ]
+  },
+  {
+   "n": "O22",
+   "cap": 5,
+   "s": "Um bem móvel registrado por R$ 80.000,00, com depreciação acumulada de R$ 60.000,00, foi alienado à vista por R$ 26.000,00. O registro correto da operação evidencia",
+   "o": [
+    "VPA de R$ 26.000,00 e receita orçamentária de R$ 6.000,00.",
+    "VPD de R$ 54.000,00.",
+    "apenas variação patrimonial qualitativa de R$ 26.000,00.",
+    "VPD de R$ 6.000,00 e receita orçamentária corrente de R$ 26.000,00.",
+    "VPA de R$ 6.000,00 e receita orçamentária de capital de R$ 26.000,00."
+   ],
+   "a": 4,
+   "e": "Primeiro ache o valor contábil: 80.000 menos 60.000 de depreciação, ou 20.000. Vendendo por 26.000, há ganho de 6.000, que é uma variação patrimonial aumentativa (VPA). No orçamento, a venda de bens é receita de capital pelo valor total recebido, 26.000.",
+   "x": [
+    "Errada: inverte os valores, pois o ganho é de 6.000 e a receita orçamentária é de 26.000.",
+    "Errada: não há perda, e 54.000 ignora a depreciação acumulada.",
+    "Errada: há ganho que aumenta o patrimônio líquido, então o fato não é só qualitativo.",
+    "Errada: houve ganho e não perda, e venda de bem é receita de capital, não corrente.",
+    "Correta: ganho de 6.000 no patrimônio e receita de capital de 26.000 no orçamento."
+   ]
+  },
+  {
+   "n": "O23",
+   "cap": 5,
+   "s": "Um município tem direito ao IPTU cujo fato gerador ocorreu em 1º de janeiro, com vencimento e arrecadação previstos para março. De acordo com o MCASP, em janeiro, deve ser registrado(a)",
+   "o": [
+    "receita orçamentária e variação patrimonial aumentativa.",
+    "apenas receita orçamentária.",
+    "variação patrimonial aumentativa e crédito a receber, sem registro de receita orçamentária.",
+    "apenas registro em contas de compensação.",
+    "nenhum registro, até que ocorra a arrecadação."
+   ],
+   "a": 2,
+   "e": "A contabilidade pública olha o mesmo fato por lentes diferentes. No patrimônio vale a competência: ocorrido o fato gerador em janeiro, já existe um direito a receber e uma VPA. No orçamento, a receita só conta quando é arrecadada, em março.",
+   "x": [
+    "Errada: em janeiro não há receita orçamentária, porque nada foi arrecadado.",
+    "Errada: além de não haver receita orçamentária em janeiro, ignora a variação patrimonial.",
+    "Correta: registra-se o crédito a receber e a VPA pela competência, sem receita orçamentária.",
+    "Errada: o direito já existe, então não é um simples ato potencial de controle.",
+    "Errada: esperar o dinheiro entrar seria usar o regime de caixa no patrimônio."
+   ]
+  },
+  {
+   "n": "O24",
+   "cap": 5,
+   "s": "Em determinado exercício, um ente registrou os seguintes fatos: lançamento de tributos no valor de 500, dos quais 400 foram arrecadados; operação de crédito de 300; salários do período de 250; depreciação de 40; e aquisição de bens móveis à vista por 100. Considerando exclusivamente esses fatos, o resultado patrimonial do exercício é de",
+   "o": [
+    "110.",
+    "210.",
+    "410.",
+    "510.",
+    "10."
+   ],
+   "a": 1,
+   "e": "Resultado patrimonial é o que aumenta o patrimônio (VPA) menos o que diminui (VPD). Conta como VPA o tributo lançado, 500. Contam como VPD os salários de 250 e a depreciação de 40. Empréstimo e compra de bens apenas trocam itens do patrimônio. O resultado é 500 menos 290, ou 210.",
+   "x": [
+    "Errada: 110 resulta de descontar a compra de bens ou de usar o valor arrecadado em vez do lançado.",
+    "Correta: VPA de 500 menos VPD de 290 resulta em 210.",
+    "Errada: 410 inclui a operação de crédito como ganho e desconta a compra de bens.",
+    "Errada: 510 trata o empréstimo como VPA, mas ele também gera uma dívida de igual valor.",
+    "Errada: 10 mistura raciocínio de caixa com o patrimonial."
+   ]
+  },
+  {
+   "n": "O25",
+   "cap": 5,
+   "s": "Ao final do exercício, um órgão apresentava ativo financeiro de R$ 900 mil e passivo financeiro de R$ 600 mil, além de ativo permanente de R$ 5 milhões. O superávit financeiro, que poderá servir de fonte para abertura de créditos adicionais no exercício seguinte, e a demonstração em que é apurado são, respectivamente,",
+   "o": [
+    "R$ 300 mil e Balanço Financeiro.",
+    "R$ 1,5 milhão e Balanço Patrimonial.",
+    "R$ 300 mil e Balanço Orçamentário.",
+    "R$ 300 mil negativos e Demonstração das Variações Patrimoniais.",
+    "R$ 300 mil e Balanço Patrimonial."
+   ],
+   "a": 4,
+   "e": "O superávit financeiro é o ativo financeiro menos o passivo financeiro: 900 menos 600, igual a 300 mil. O ativo permanente não entra na conta. Esse valor é apurado no Balanço Patrimonial e pode abrir créditos adicionais no ano seguinte.",
+   "x": [
+    "Errada: o valor está certo, mas o Balanço Financeiro não apura o superávit financeiro.",
+    "Errada: 1,5 milhão soma o ativo e o passivo financeiros em vez de subtrair.",
+    "Errada: o Balanço Orçamentário apura o resultado orçamentário.",
+    "Errada: o resultado é positivo, e a Demonstração das Variações Patrimoniais apura o resultado patrimonial.",
+    "Correta: 300 mil, apurados no Balanço Patrimonial."
+   ]
+  },
+  {
+   "n": "O26",
+   "cap": 6,
+   "s": "Em determinado quadrimestre, a despesa total com pessoal do Poder Executivo federal atingiu 96% do respectivo limite fixado na Lei Complementar nº 101/2000. Nessa situação,",
+   "o": [
+    "o percentual excedente ao limite prudencial deverá ser eliminado nos dois quadrimestres seguintes, sendo pelo menos um terço no primeiro.",
+    "caberá apenas a emissão de alerta pelo Tribunal de Contas da União, sem qualquer vedação.",
+    "ficam suspensas, de imediato, as transferências voluntárias ao ente.",
+    "fica vedada a criação de cargo, emprego ou função, sem prejuízo da revisão geral anual prevista no art. 37, X, da Constituição Federal.",
+    "fica vedado o provimento de cargos, inclusive para reposição decorrente de falecimento de servidores das áreas de educação, saúde e segurança."
+   ],
+   "a": 3,
+   "e": "A despesa com pessoal tem três degraus na LRF: 90% gera alerta, 95% (limite prudencial) gera vedações e 100% obriga a cortar o excesso. Com 96%, valem as vedações, como criar cargo, emprego ou função. A revisão geral anual dos salários continua permitida.",
+   "x": [
+    "Errada: a obrigação de eliminar o excesso em dois quadrimestres só surge quando o limite de 100% é ultrapassado.",
+    "Errada: o alerta é do patamar de 90%, e acima de 95% já há proibições.",
+    "Errada: a suspensão de transferências voluntárias se liga ao descumprimento do limite total, não ao prudencial.",
+    "Correta: acima de 95% é vedado criar cargo, ressalvada a revisão geral anual quanto a reajustes.",
+    "Errada: a reposição por aposentadoria ou falecimento nas áreas de educação, saúde e segurança é permitida."
+   ]
+  },
+  {
+   "n": "O27",
+   "cap": 6,
+   "s": "Um órgão público planejou capacitar 300 servidores em procedimentos de liquidação da despesa. Ao final do exercício, os 300 servidores haviam concluído o curso, mas o gasto superou em 20% o valor orçado. Um ano depois, o índice de erros nos processos de liquidação permanecia inalterado. Com base nas informações apresentadas, a ação foi",
+   "o": [
+    "eficiente, pois cumpriu integralmente a meta física prevista.",
+    "efetiva, pois todos os servidores previstos foram capacitados.",
+    "eficaz, mas os dados não permitem afirmar que tenha sido efetiva.",
+    "econômica, pois o custo superou o orçado em apenas 20%.",
+    "ineficaz, embora efetiva."
+   ],
+   "a": 2,
+   "e": "Eficácia é cumprir a meta: capacitar os 300 servidores. Efetividade é gerar o impacto desejado, no caso, menos erros. Como os erros não caíram, dá para afirmar que a ação foi eficaz, mas não que foi efetiva. O gasto 20% acima do previsto também não sugere eficiência ou economia.",
+   "x": [
+    "Errada: cumprir a meta física é eficácia, e eficiência envolve a relação entre o resultado e o custo.",
+    "Errada: capacitar todos é o produto (eficácia), enquanto efetividade é o impacto, que não apareceu.",
+    "Correta: a meta foi cumprida, mas não há evidência de que o problema tenha melhorado.",
+    "Errada: gastar acima do orçado não demonstra economicidade.",
+    "Errada: a ação atingiu a meta, logo foi eficaz, e não há sinal de efetividade."
+   ]
+  },
+  {
+   "n": "O28",
+   "cap": 6,
+   "s": "Em uma unidade administrativa, um mesmo servidor cadastra fornecedores, atesta notas fiscais e autoriza pagamentos. Não sendo possível, no curto prazo, ampliar o quadro de pessoal, a medida mais adequada, à luz das boas práticas de controles internos da gestão, é",
+   "o": [
+    "manter o arranjo, uma vez que a confiança depositada no servidor constitui controle suficiente.",
+    "redistribuir as atribuições possíveis e adotar controles compensatórios, como revisão independente, conciliação por terceiro e trilhas de auditoria.",
+    "suprimir a etapa de ateste, a fim de reduzir o número de funções concentradas.",
+    "aguardar a auditoria anual para verificar a existência de irregularidades.",
+    "transferir à unidade de auditoria interna a execução dos pagamentos, para assegurar maior independência."
+   ],
+   "a": 1,
+   "e": "Segregação de funções significa que a mesma pessoa não deve cadastrar, conferir e pagar, pois poderia criar e esconder uma fraude. Se não há servidores suficientes, separa-se o que for possível e criam-se controles compensatórios, como revisão por outra pessoa e registros que permitam rastrear cada ação.",
+   "x": [
+    "Errada: confiança pessoal não é controle.",
+    "Correta: redistribuir as tarefas e usar controles compensatórios reduz o risco mesmo com equipe pequena.",
+    "Errada: suprimir o ateste elimina um controle essencial da liquidação.",
+    "Errada: esperar a auditoria anual deixa o risco aberto, e o controle deve ser preventivo.",
+    "Errada: a auditoria interna avalia os processos e não deve executá-los, sob pena de perder a independência."
+   ]
+  },
+  {
+   "n": "O29",
+   "cap": 6,
+   "s": "Acerca dos relatórios previstos na Lei Complementar nº 101/2000, analise as afirmativas a seguir.<br>I. O Relatório Resumido da Execução Orçamentária será publicado até trinta dias após o encerramento de cada bimestre.<br>II. O Relatório de Gestão Fiscal será assinado, além do titular do Poder ou órgão, pelas autoridades responsáveis pela administração financeira e pelo controle interno.<br>III. O Relatório de Gestão Fiscal é emitido bimestralmente pelo Poder Executivo, abrangendo todos os Poderes e o Ministério Público.<br>Está correto o que se afirma em",
+   "o": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 2,
+   "e": "Há dois relatórios importantes na LRF. O RREO é bimestral e sai até 30 dias após cada bimestre. O RGF é quadrimestral, feito por cada Poder e órgão, e assinado também pelos responsáveis pela administração financeira e pelo controle interno. Por isso I e II estão certas e III está errada.",
+   "x": [
+    "Errada: deixa de fora a afirmativa II, que também está correta.",
+    "Errada: deixa de fora a afirmativa I, que também está correta.",
+    "Correta: I e II reproduzem a LRF, e III troca as características do RGF pelas do RREO.",
+    "Errada: inclui a III, mas o RGF é quadrimestral e emitido por cada Poder e órgão, e ainda omite a I.",
+    "Errada: a III é falsa pelos mesmos motivos de periodicidade e de responsabilidade pela emissão."
+   ]
+  },
+  {
+   "n": "O30",
+   "cap": 6,
+   "s": "A dotação anual de um contrato de serviços contínuos é de R$ 2.200 mil. Nos seis primeiros meses do exercício, foram liquidados R$ 1.080 mil, em valores mensais iguais. A partir do sétimo mês, o contrato sofrerá reajuste de 10%, mantido o mesmo volume de serviços. Com base nessas informações, projeta-se que",
+   "o": [
+    "haverá sobra de R$ 40 mil na dotação.",
+    "haverá insuficiência de R$ 108 mil na dotação.",
+    "haverá insuficiência de R$ 68 mil na dotação.",
+    "haverá insuficiência de R$ 176 mil na dotação.",
+    "a dotação será exatamente suficiente."
+   ],
+   "a": 2,
+   "e": "Projete o ano inteiro. Em seis meses foram 1.080 mil, ou 180 mil por mês. Com reajuste de 10%, os outros seis meses custam 198 mil cada, total de 1.188 mil. O ano fica em 2.268 mil, contra dotação de 2.200 mil: faltam 68 mil.",
+   "x": [
+    "Errada: a sobra de 40 mil só existiria se não houvesse reajuste.",
+    "Errada: 108 mil é o custo do reajuste, sem descontar a folga de 40 mil que existia.",
+    "Correta: a despesa projetada de 2.268 mil supera a dotação em 68 mil.",
+    "Errada: 176 mil não corresponde à projeção, pois o reajuste só vale do sétimo mês em diante.",
+    "Errada: a dotação não basta, porque o reajuste eleva o gasto para 2.268 mil."
+   ]
+  }
+ ]
+}

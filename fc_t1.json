@@ -1,0 +1,366 @@
+{
+"id": "t1",
+"n": "Língua Portuguesa",
+"c": [
+{
+"cap": 1,
+"item": "1",
+"q": "Qual a diferença entre compreender e interpretar um texto?",
+"a": "Compreender é localizar e parafrasear o que está dito (\"segundo o texto\"). Interpretar é concluir a partir de pistas (\"infere-se\", \"depreende-se\"). Pegadinha: verdade do mundo que o texto não diz não serve como resposta."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Como diferenciar pressuposto de subentendido?",
+"a": "O pressuposto é marcado por palavra-gatilho (parar, continuar, ainda, já, também) e sobrevive à negação. O subentendido é insinuação que depende da situação, e quem fala pode negá-la."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Qual a diferença entre assunto, tema e tese?",
+"a": "Assunto é amplo; tema é o recorte, um rótulo; tese é a posição do autor, expressa em uma frase. Pegadinha: ideia secundária (dado, exemplo, ressalva) oferecida como tese."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Em frases com \"mas\" e com \"embora\", qual ideia pesa mais?",
+"a": "Com \"mas\", pesa o que vem depois dele. Com \"embora\", pesa a oração principal, ou seja, a que não tem o \"embora\"."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Quais os oito erros típicos dos distratores de interpretação?",
+"a": "Extrapolação, redução, contradição, generalização, inversão causal, troca de voz, verdade externa e deslocamento. Pegadinha: a alternativa errada copia palavras do texto e muda a relação entre elas."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "A que elemento se liga cada função da linguagem?",
+"a": "Referencial ao mundo; emotiva ao emissor; conativa ao receptor; fática ao canal; metalinguística ao código; poética à mensagem. A banca pergunta a função predominante."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Se o indicador sobe de 10% para 15%, qual foi a variação?",
+"a": "Subiu 5 pontos percentuais, o que equivale a aumento de 50%. Pegadinha: trocar ponto percentual por por cento ou inventar a causa de um dado do gráfico."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Qual a diferença entre charge, cartum e tirinha?",
+"a": "A charge critica um fato datado; o cartum é atemporal; a tirinha costuma ter a virada no último quadro. Pegadinha: em questões de humor, pede-se o mecanismo, não o assunto da piada."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "Qual a diferença entre tipo textual, gênero textual e suporte?",
+"a": "Tipo é o modo de organizar (narração, descrição, exposição, argumentação, injunção). Gênero é o texto concreto (notícia, edital). Suporte é onde aparece (jornal, site, outdoor). Pegadinha: apresentar o suporte como gênero."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "Como distinguir narração de descrição?",
+"a": "A narração tem fatos em sucessão, com mudança de estado. A descrição é um retrato simultâneo: trocar a ordem das frases não altera o quadro. Pegadinha: julgue o tipo predominante, não uma frase isolada."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "Imperativo em anúncio publicitário torna o texto injuntivo?",
+"a": "No anúncio, o imperativo serve para persuadir, não para ensinar como fazer. Já a injunção orienta a ação, como na receita (instrucional) ou no edital (normativo)."
+},
+{
+"cap": 2,
+"item": "3",
+"q": "Quando paroxítonas perderam o acento pelo Acordo Ortográfico?",
+"a": "Nos ditongos abertos ei e oi (ideia, jiboia), em oo e ee (voo, leem) e em i/u após ditongo (feiura). Pegadinha: herói, papéis e céu continuam acentuados."
+},
+{
+"cap": 2,
+"item": "3",
+"q": "Qual a regra geral do hífen com prefixos?",
+"a": "Letras iguais separam (micro-ondas), diferentes juntam (autoescola), h separa (super-homem) e r ou s dobram (antirracismo, minissaia). Ex-, vice-, pré-, pós-, recém- e sem- pedem hífen; re- junta."
+},
+{
+"cap": 2,
+"item": "3",
+"q": "Como usar por que, por quê, porque e porquê?",
+"a": "Por que: pergunta ou \"pelo qual\". Por quê: no fim da frase. Porque: equivale a pois. Porquê: substantivo, com artigo. Pegadinha: \"Não sei porque saiu\" está errado (por qual razão)."
+},
+{
+"cap": 2,
+"item": "3",
+"q": "Quando usar -ez/-eza e quando usar -ês/-esa?",
+"a": "-ez/-eza formam substantivos a partir de adjetivos (rápido, rapidez). -ês/-esa indicam origem ou título (Portugal, português). Pegadinha: \"escassês\" e \"timidês\" estão errados."
+},
+{
+"cap": 2,
+"item": "3",
+"q": "Qual a diferença entre ratificar e retificar, eminente e iminente?",
+"a": "Ratificar é confirmar; retificar é corrigir. Eminente é elevado, ilustre; iminente é o que está prestes a ocorrer. Pegadinha: frase gramatical com o parônimo de sentido errado."
+},
+{
+"cap": 3,
+"item": "4.1",
+"q": "Qual a diferença entre anáfora, catáfora e exófora?",
+"a": "A anáfora retoma algo já dito; a catáfora anuncia o que ainda virá; a exófora aponta para fora do texto."
+},
+{
+"cap": 3,
+"item": "4.1",
+"q": "Como usar este, esse e aquele na referenciação?",
+"a": "Este anuncia o que vem; esse retoma o que já foi dito. Com dois antecedentes, este retoma o último (mais próximo) e aquele, o primeiro."
+},
+{
+"cap": 3,
+"item": "4.1",
+"q": "Quais os usos corretos de cujo e onde?",
+"a": "Cujo indica posse, fica entre dois substantivos, não admite artigo depois e concorda com a coisa possuída. Onde só retoma lugar; para lei, época ou situação, use \"em que\" ou \"no qual\"."
+},
+{
+"cap": 3,
+"item": "4.1",
+"q": "Qual a diferença entre porquanto, conquanto e portanto?",
+"a": "Porquanto equivale a porque; conquanto equivale a embora (concessão, com subjuntivo); portanto indica conclusão. Pegadinha: conquanto infiltrado numa lista de adversativos."
+},
+{
+"cap": 3,
+"item": "4.1",
+"q": "Qual a diferença entre \"à medida que\" e \"na medida em que\"?",
+"a": "\"À medida que\" indica proporção; \"na medida em que\" indica causa. Pegadinha: \"à medida em que\" não existe na norma-padrão."
+},
+{
+"cap": 3,
+"item": "4.2",
+"q": "Qual a correlação verbal com houver, houvesse e tivesse havido?",
+"a": "Se houver, faremos; se houvesse, faríamos; se tivesse havido, teríamos feito. Pegadinha: conector certo com tempo ou modo verbal errado."
+},
+{
+"cap": 3,
+"item": "4.2",
+"q": "Qual o futuro do subjuntivo de ver, vir, manter e intervir?",
+"a": "Vir, vier, mantiver e intervier. Tire -ram da 3ª pessoa do plural do pretérito perfeito (vi-ram, vie-ram). Pegadinha: \"se eu ver\", \"se ele manter\"."
+},
+{
+"cap": 3,
+"item": "4.2",
+"q": "O que expressa o futuro do pretérito em \"o banco teria enviado\"?",
+"a": "Informação não confirmada, pela qual o autor não se responsabiliza. O tempo também indica hipótese ou cortesia."
+},
+{
+"cap": 4,
+"item": "5.1",
+"q": "Quais classes de palavras são invariáveis?",
+"a": "Advérbio, preposição, conjunção e interjeição. As variáveis são substantivo, artigo, adjetivo, numeral, pronome e verbo."
+},
+{
+"cap": 4,
+"item": "5.1",
+"q": "Quando muito, pouco e bastante variam?",
+"a": "Variam quando acompanham substantivo (pronome). Junto de verbo ou adjetivo são advérbios e não variam."
+},
+{
+"cap": 4,
+"item": "5.3",
+"q": "Como diferenciar complemento nominal de adjunto adnominal?",
+"a": "Ligado a adjetivo ou advérbio, é complemento nominal. Ligado a substantivo abstrato, é complemento se o termo sofre a ação e adjunto se a pratica ou possui. Com substantivo concreto, é adjunto."
+},
+{
+"cap": 4,
+"item": "5.2",
+"q": "Quais são as orações coordenadas sindéticas e o valor de \"pois\"?",
+"a": "Aditiva, adversativa, alternativa, conclusiva e explicativa. \"Pois\" antes do verbo explica; depois do verbo, entre vírgulas, conclui. Pegadinha: \"e\" com valor de \"mas\"."
+},
+{
+"cap": 4,
+"item": "5.3",
+"q": "Como distinguir o \"que\" integrante do \"que\" relativo?",
+"a": "Se a oração vira \"isso\", o \"que\" é integrante e a oração é substantiva. Se o \"que\" vira \"o qual\", é relativo e a oração é adjetiva. Em \"Espera-se que...\", a oração é subjetiva."
+},
+{
+"cap": 4,
+"item": "5.3",
+"q": "Quais são os nove tipos de orações subordinadas adverbiais?",
+"a": "Causal, comparativa, concessiva, condicional, conformativa, consecutiva, final, proporcional e temporal. \"Desde que\" com indicativo é tempo ou causa; com subjuntivo, condição."
+},
+{
+"cap": 4,
+"item": "5.3",
+"q": "Qual a função do \"se\" em \"vendem-se casas\" e \"precisa-se de técnicos\"?",
+"a": "Na primeira é partícula apassivadora (verbo transitivo direto, concorda). Na segunda é índice de indeterminação do sujeito (com preposição, verbo no singular)."
+},
+{
+"cap": 4,
+"item": "5.3",
+"q": "O que é oração reduzida e como desenvolvê-la?",
+"a": "É a oração sem conectivo, com verbo no infinitivo, gerúndio ou particípio. Desenvolver exige conectivo de mesmo valor e verbo no tempo e modo certos. Pegadinha: conjunção certa com tempo verbal errado."
+},
+{
+"cap": 5,
+"item": "5.4",
+"q": "Quais termos não podem ser separados por uma vírgula isolada?",
+"a": "Sujeito e verbo, verbo e complemento, nome e complemento, oração principal e substantiva (exceto apositiva). Só duas vírgulas cercando termo intercalado são admitidas. Pegadinha: vírgula após sujeito longo."
+},
+{
+"cap": 5,
+"item": "5.4",
+"q": "O que muda ao pôr vírgulas numa oração adjetiva?",
+"a": "Com vírgulas é explicativa (vale para todos); sem vírgulas é restritiva (só alguns). Pegadinha: a frase pode continuar correta, mas o sentido muda."
+},
+{
+"cap": 5,
+"item": "5.4",
+"q": "Quando se admite vírgula antes do \"e\"?",
+"a": "Com sujeitos diferentes, \"e\" de valor adversativo, polissíndeto (repetição do \"e\") ou fechamento de termo intercalado."
+},
+{
+"cap": 5,
+"item": "5.4",
+"q": "Quando usar ponto e vírgula?",
+"a": "Para separar coordenadas que já têm vírgulas, orações em contraste, itens de leis e editais e grupos de enumeração complexa. Nunca separa a subordinada da principal."
+},
+{
+"cap": 5,
+"item": "5.4",
+"q": "Que relações os dois-pontos podem substituir ou anunciar?",
+"a": "Citação, enumeração, explicação (= pois), consequência (= por isso), aposto e observação."
+},
+{
+"cap": 5,
+"item": "5.4",
+"q": "Como diferem parênteses, vírgulas e travessões na intercalação?",
+"a": "Parênteses rebaixam a informação, vírgulas são neutras e travessões a realçam. Pegadinha: parênteses nem sempre explicam; podem indicar meio, modo, data, sigla ou fonte."
+},
+{
+"cap": 5,
+"item": "5.4",
+"q": "Onde fica a pontuação quando há aspas?",
+"a": "O sinal que pertence ao trecho citado fica dentro das aspas; o sinal de quem escreve fica fora. Pegadinha: aspas nem sempre indicam ironia."
+},
+{
+"cap": 6,
+"item": "5.5",
+"q": "Como concordam \"haver\" e \"existir\"?",
+"a": "\"Haver\" no sentido de existir é impessoal, fica no singular e contagia o auxiliar (deve haver). \"Existir\" concorda com o sujeito. Pegadinha: haver auxiliar concorda (haviam saído)."
+},
+{
+"cap": 6,
+"item": "5.5",
+"q": "Como concordam porcentagem, \"a maioria de\" e \"mais de um\"?",
+"a": "\"A maioria de\" + plural admite singular ou plural; porcentagem sem especificador concorda com o número (1% tem); \"mais de um\" pede singular. \"Cada um de\" também pede singular."
+},
+{
+"cap": 6,
+"item": "5.5",
+"q": "Quando não variam anexo, meio, bastante, só e menos?",
+"a": "\"Em anexo\" e \"menos\" nunca variam; meio (um pouco), bastante (muito) e só (somente) não variam. Variam anexo, meio (metade), bastante (muitos) e só (sozinho)."
+},
+{
+"cap": 6,
+"item": "5.5",
+"q": "Como concorda \"é proibido\" ou \"é necessário\"?",
+"a": "Sem artigo, fica invariável (é proibido entrada). Com artigo ou outro determinante, concorda (é proibida a entrada)."
+},
+{
+"cap": 6,
+"item": "5.6",
+"q": "Qual a regência de assistir, aspirar, visar e implicar?",
+"a": "Assistir (ver), aspirar (desejar) e visar (objetivar) pedem \"a\"; implicar (acarretar) é direto, sem \"em\". Visar direto é tolerado na norma moderna."
+},
+{
+"cap": 6,
+"item": "5.6",
+"q": "Qual a regência correta de preferir, obedecer e informar?",
+"a": "Prefere-se X a Y, nunca \"do que\" nem \"mais\". Obedecer pede \"a\". Informa-se alguém de algo ou algo a alguém, nunca com os dois objetos indiretos."
+},
+{
+"cap": 6,
+"item": "5.6",
+"q": "Onde fica a preposição exigida antes de pronome relativo?",
+"a": "Antes do relativo: o cargo a que aspira; os recursos de que dispõe. Pegadinha: em \"os dados que precisamos analisar\", não há preposição, pois o relativo é objeto de analisar."
+},
+{
+"cap": 7,
+"item": "5.7",
+"q": "Quais as duas condições para haver crase?",
+"a": "O termo anterior exige a preposição \"a\" e o seguinte admite o artigo \"a\" (ou começa por aquele, aquela, aquilo). Teste: trocando por masculino, surge \"ao\"."
+},
+{
+"cap": 7,
+"item": "5.7",
+"q": "Quais são os três casos de crase facultativa?",
+"a": "Antes de pronome possessivo feminino singular, antes de nome de mulher e depois de \"até\"."
+},
+{
+"cap": 7,
+"item": "5.7",
+"q": "Antes de que palavras a crase é proibida?",
+"a": "Masculinas, verbos, \"uma\" (salvo \"à uma hora\"), pronomes pessoais e de tratamento como você, esta, essa, indefinidos, quem, cujo; também em palavras repetidas e \"a\" diante de plural."
+},
+{
+"cap": 7,
+"item": "5.7",
+"q": "Quando há crase antes de casa, terra e distância?",
+"a": "Casa (lar), terra (chão firme) e distância indeterminada não levam crase; determinadas, levam. Também há crase em \"à moda de\" (bife à milanesa) e em horas (às 10h)."
+},
+{
+"cap": 7,
+"item": "5.8",
+"q": "Quais as principais palavras que atraem a próclise?",
+"a": "Negativas, advérbios sem vírgula, relativos, conjunções subordinativas, indefinidos, interrogativos, isto/isso/aquilo, frases optativas e exclamativas, \"em\" + gerúndio. Sujeito expresso não é atrativo."
+},
+{
+"cap": 7,
+"item": "5.8",
+"q": "Quais são as três proibições na colocação pronominal?",
+"a": "Não iniciar frase com pronome átono, nunca usar ênclise com particípio e nunca com verbo no futuro. No futuro sem palavra atrativa, cabe mesóclise (Realizar-se-á)."
+},
+{
+"cap": 7,
+"item": "5.8",
+"q": "Que formas o pronome o/a assume na ênclise?",
+"a": "Após r, s ou z, vira lo/la (fazê-lo); após som nasal, no/na (fizeram-no). O/a substitui objeto direto; lhe, objeto indireto. Pegadinha: \"Vou visitar-lhe\"."
+},
+{
+"cap": 8,
+"item": "6",
+"q": "Quais os três testes de uma reescrita, em ordem?",
+"a": "Sentido, correção e registro. No sentido, confira informações, relação lógica, tempo, alcance e certeza. Pegadinha: comando negativo (reescrita inadequada ou que altera o sentido)."
+},
+{
+"cap": 8,
+"item": "6.1",
+"q": "Qual a diferença entre \"ao encontro de\" e \"de encontro a\"?",
+"a": "\"Ao encontro de\" indica concordância, a favor; \"de encontro a\" indica oposição, choque. Pegadinha: sinônimo de dicionário deve ser testado dentro da frase."
+},
+{
+"cap": 8,
+"item": "6.2",
+"q": "Como trocar \"mas\" por \"embora\" sem mudar o sentido?",
+"a": "O \"embora\" vai para a oração que não tinha o \"mas\", com verbo no subjuntivo. \"Apesar de\" pede infinitivo. Pegadinha: trocar concessão por condição ou causa."
+},
+{
+"cap": 8,
+"item": "6.3",
+"q": "Como passar uma frase para a voz passiva analítica?",
+"a": "O verbo \"ser\" copia o tempo da ativa: publicou, foi publicado; publicará, será publicado. Pegadinha: na passiva sintética há concordância (Cometem-se falhas)."
+},
+{
+"cap": 8,
+"item": "6.3",
+"q": "O que muda do discurso direto para o indireto?",
+"a": "Presente vira imperfeito; perfeito vira mais-que-perfeito; futuro vira futuro do pretérito. Hoje passa a naquele dia e aqui passa a lá."
+},
+{
+"cap": 8,
+"item": "6.4",
+"q": "Quais trocas tornam o registro mais formal?",
+"a": "A gente por nós; \"tem\" existencial por há; \"chegar no\" por chegar a; \"vou estar enviando\" por enviarei. Pegadinha: formal não é rebuscado, e concisão não elimina informação."
+},
+{
+"cap": 8,
+"item": "6.4",
+"q": "Que forma de tratamento o Decreto 9.758/2019 fixa no Executivo federal?",
+"a": "Apenas \"senhor\" (com a flexão de gênero e número) entre agentes públicos federais. São vedados Excelência, Senhoria, doutor e ilustre, entre outros."
+}
+]
+}

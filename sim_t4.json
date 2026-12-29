@@ -1,0 +1,636 @@
+{
+ "id": "t4",
+ "n": "Cidadania",
+ "q": [
+  {
+   "n": "C1",
+   "cap": 1,
+   "s": "<blockquote>Um texto-base do Ministério da Saúde (2022) sustenta que a moral, entendida como o conjunto de normas que regulam as relações em uma sociedade, não é eterna nem imutável, pois integra o processo histórico e varia entre as sociedades; o ser humano, ao produzir sua existência, transforma também a si mesmo.</blockquote>Assinale a opção que descreve corretamente o exposto.",
+   "o": [
+    "Os valores que orientam a sociedade e a história derivam dos dados universais da natureza humana.",
+    "As normas morais são as mesmas em todas as sociedades, diferenciando-se na forma como são aplicadas.",
+    "Embora a natureza humana permaneça imutável, os valores e princípios morais estão em constante transformação.",
+    "Os comportamentos humanos se modificam ao longo da história, mas os valores morais permanecem os mesmos.",
+    "As mudanças históricas influenciam diretamente a forma como os valores morais são construídos."
+   ],
+   "a": 4,
+   "e": "O texto diz que a moral não é eterna: ela faz parte da história e muda de uma sociedade para outra. Quando o ser humano transforma o mundo em que vive, transforma também a si mesmo e os seus valores. Por isso, a resposta precisa ligar as mudanças históricas à construção dos valores. Desconfie das alternativas que falam em algo permanente ou imutável.",
+   "x": [
+    "Errada: o texto nega que os valores venham de uma natureza humana universal e fixa. Eles são construídos na história.",
+    "Errada: o texto afirma que as normas variam entre as sociedades, e não apenas a forma de aplicá-las.",
+    "Errada: o texto diz que o ser humano transforma a si mesmo, logo não há natureza imutável.",
+    "Errada: os valores morais também mudam, e não só os comportamentos.",
+    "Correta: a moral integra o processo histórico, então as mudanças da história influenciam a forma como os valores são construídos."
+   ]
+  },
+  {
+   "n": "C2",
+   "cap": 1,
+   "s": "Relacione os conceitos às respectivas definições.<br>1. Moralidade<br>2. Subsidiariedade<br>3. Eticidade<br>( ) Conjunto de valores institucionais, em que há identidade entre a vontade universal e a particular e coincidência entre deveres e direitos.<br>( ) Princípio que se volta ao respeito às relações entre os níveis de concentração de poder e os interesses sociais a serem satisfeitos.<br>( ) Código de valores capaz de guiar a conduta do homem e suas respectivas escolhas e decisões.<br>Assinale a opção que apresenta a relação correta, na ordem apresentada.",
+   "o": [
+    "3, 2 e 1.",
+    "1, 2 e 3.",
+    "1, 3 e 2.",
+    "2, 1 e 3.",
+    "3, 1 e 2."
+   ],
+   "a": 0,
+   "e": "Essa questão cobra três ideias. Eticidade, na filosofia de Hegel, é o conjunto de valores vividos nas instituições, em que a vontade de cada um se identifica com a vontade de todos. Subsidiariedade trata da divisão de tarefas entre níveis de poder: o nível maior só age quando o menor não dá conta. Moralidade, aqui, é o código de valores que guia as escolhas da pessoa. A ordem correta é 3, 2 e 1.",
+   "x": [
+    "Correta: a primeira definição é de eticidade (3), a segunda de subsidiariedade (2) e a terceira de moralidade (1).",
+    "Errada: troca moralidade por eticidade: a identidade entre vontade universal e particular é a eticidade.",
+    "Errada: começa por moralidade e ainda coloca subsidiariedade no código de conduta individual, que é a moralidade.",
+    "Errada: subsidiariedade não é conjunto de valores institucionais; ela trata dos níveis de concentração de poder.",
+    "Errada: acerta a primeira, mas inverte as duas últimas: níveis de poder é subsidiariedade, e código de valores é moralidade."
+   ]
+  },
+  {
+   "n": "C3",
+   "cap": 1,
+   "s": "Em um curso de ambientação para novos servidores, Ana afirmou: \"A regra de que não se deve furar fila pertence ao campo da moral; perguntar por que essa regra é justa é tarefa da ética\".<br>A afirmação de Ana está",
+   "o": [
+    "incorreta, pois ética e moral são conceitos idênticos, como demonstra a origem etimológica comum dos termos.",
+    "incorreta, pois cabe à moral fundamentar racionalmente as normas e à ética prescrever os costumes de cada grupo.",
+    "correta, pois a moral reúne as normas de conduta praticadas por um grupo e a ética reflete criticamente sobre seus fundamentos.",
+    "correta, pois a ética é imutável e universal, enquanto a moral não admite qualquer forma de reflexão.",
+    "incorreta, pois as normas de convivência social pertencem exclusivamente ao campo do Direito."
+   ],
+   "a": 2,
+   "e": "A distinção mais cobrada é esta: moral é a prática, ou seja, as regras que um grupo realmente segue. Ética é a reflexão, o estudo que pergunta por que essas regras são justas. Não furar fila é uma regra moral; perguntar o motivo dela é fazer ética. Portanto, Ana está certa.",
+   "x": [
+    "Errada: ética e moral têm sentidos etimológicos próximos (costume), mas não são conceitos idênticos.",
+    "Errada: inverte os papéis: quem fundamenta racionalmente é a ética, e os costumes do grupo são a moral.",
+    "Correta: a moral reúne as normas praticadas, e a ética reflete criticamente sobre os fundamentos delas.",
+    "Errada: o final da conclusão pode parecer certo, mas o motivo é falso: a moral pode sim ser objeto de reflexão, e isso é justamente a ética.",
+    "Errada: as regras de convivência não pertencem só ao Direito; existem normas morais sem lei que as imponha."
+   ]
+  },
+  {
+   "n": "C4",
+   "cap": 1,
+   "s": "Sobre o ato moral e suas condições, assinale a afirmativa correta.",
+   "o": [
+    "Um fenômeno natural que causa danos a terceiros deve ser qualificado como imoral.",
+    "A responsabilidade moral pressupõe que o agente tenha consciência do que faz e liberdade para escolher entre alternativas.",
+    "Amoral é o agente que conhece a norma moral e deliberadamente decide violá-la.",
+    "A coação extrema a que o agente foi submetido não interfere na avaliação de sua responsabilidade moral.",
+    "Os juízos morais limitam-se a descrever fatos, sem lhes atribuir qualquer valor."
+   ],
+   "a": 1,
+   "e": "Só se pode julgar moralmente quem sabe o que está fazendo e tem liberdade para escolher. Sem consciência ou sem liberdade, falta responsabilidade moral. Lembre também: imoral é quem conhece a regra e a viola; amoral é quem está fora do julgamento moral.",
+   "x": [
+    "Errada: um fenômeno natural não tem consciência nem vontade, por isso não é moral nem imoral.",
+    "Correta: consciência e liberdade de escolha são as condições do ato moral.",
+    "Errada: quem conhece a norma e decide violá-la é imoral, e não amoral.",
+    "Errada: a coação extrema reduz ou elimina a liberdade e, portanto, afeta a responsabilidade moral.",
+    "Errada: juízos morais são juízos de valor (certo, errado, justo), e não mera descrição de fatos."
+   ]
+  },
+  {
+   "n": "C5",
+   "cap": 1,
+   "s": "A respeito das relações entre moral e Direito, assinale a afirmativa correta.",
+   "o": [
+    "Moral e Direito coincidem integralmente, de modo que toda conduta lícita é também moralmente aceitável.",
+    "As normas morais distinguem-se das jurídicas por serem dotadas de sanção institucionalizada, aplicada pelo Estado.",
+    "A teoria do mínimo ético sustenta que o Direito é mais amplo que a moral, abrangendo-a por completo.",
+    "Na Administração Pública, a moralidade foi elevada a princípio jurídico, de modo que um ato formalmente legal, mas imoral, pode ser invalidado.",
+    "O cumprimento da norma jurídica somente é válido quando decorre da convicção íntima de seu destinatário."
+   ],
+   "a": 3,
+   "e": "Moral e Direito se parecem porque os dois trazem regras de conduta, mas não são a mesma coisa. Só o Direito tem sanção aplicada pelo Estado. Na Administração Pública, porém, a moralidade virou princípio da Constituição (art. 37). Por isso, um ato que segue a letra da lei, mas é imoral, pode ser anulado.",
+   "x": [
+    "Errada: há condutas permitidas pela lei que são moralmente reprováveis; Direito e moral não coincidem totalmente.",
+    "Errada: a sanção aplicada pelo Estado é característica das normas jurídicas, não das morais.",
+    "Errada: a teoria do mínimo ético diz o contrário: o Direito é um círculo menor, contido dentro da moral.",
+    "Correta: a moralidade é princípio jurídico, e o ato legal mas imoral pode ser invalidado.",
+    "Errada: a norma jurídica vale e deve ser cumprida mesmo sem a convicção íntima da pessoa."
+   ]
+  },
+  {
+   "n": "C6",
+   "cap": 1,
+   "s": "Relacione as correntes éticas às ideias que lhes são características.<br>1. Ética das virtudes (Aristóteles)<br>2. Ética do dever (Kant)<br>3. Utilitarismo (Bentham e Stuart Mill)<br>4. Ética da responsabilidade (Weber)<br>( ) A ação correta é a que produz a maior felicidade para o maior número de pessoas.<br>( ) A virtude é um hábito adquirido pela prática e consiste no justo meio entre o excesso e a falta.<br>( ) Deve-se agir apenas segundo uma máxima que se possa querer como lei universal.<br>( ) O agente deve responder pelas consequências previsíveis de seus atos, e não apenas pela fidelidade a suas convicções.<br>Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "o": [
+    "1, 3, 2 e 4.",
+    "3, 1, 2 e 4.",
+    "3, 2, 1 e 4.",
+    "4, 1, 2 e 3.",
+    "2, 1, 3 e 4."
+   ],
+   "a": 1,
+   "e": "Associe cada autor a uma palavra-chave. Utilitarismo lembra a maior felicidade para o maior número. Aristóteles lembra virtude, hábito e justo meio. Kant lembra dever e lei universal. Weber lembra responsabilidade pelas consequências. A sequência fica 3, 1, 2 e 4.",
+   "x": [
+    "Errada: a maior felicidade para o maior número é utilitarismo (3), e não ética das virtudes (1).",
+    "Correta: a ordem é utilitarismo (3), virtudes (1), dever (2) e responsabilidade (4).",
+    "Errada: troca Aristóteles e Kant: justo meio é da ética das virtudes, e lei universal é da ética do dever.",
+    "Errada: a maior felicidade não é a ética da responsabilidade de Weber; é o utilitarismo.",
+    "Errada: começa pela ética do dever, mas Kant não mede a ação pela felicidade que ela produz."
+   ]
+  },
+  {
+   "n": "C7",
+   "cap": 1,
+   "s": "Em um treinamento sobre integridade no Banco Central do Brasil, o instrutor apresentou quatro elementos: (1) a honestidade, considerada digna de ser buscada; (2) a moralidade administrativa, ideia-guia que orienta a interpretação das normas; (3) a proibição de receber vantagem em razão do cargo; (4) a probidade, entendida como disposição estável de agir corretamente.<br>Os elementos 1, 2, 3 e 4 correspondem, respectivamente, a",
+   "o": [
+    "princípio, valor, virtude e regra.",
+    "regra, princípio, valor e virtude.",
+    "virtude, regra, princípio e valor.",
+    "valor, regra, princípio e virtude.",
+    "valor, princípio, regra e virtude."
+   ],
+   "a": 4,
+   "e": "Valor é aquilo que consideramos bom e digno de buscar, como a honestidade. Princípio é uma ideia-guia ampla, que orienta a interpretação, como a moralidade administrativa. Regra é um comando específico, como a proibição de receber vantagem. Virtude é a qualidade da pessoa que age bem de forma habitual, como a probidade descrita.",
+   "x": [
+    "Errada: honestidade, apresentada como algo digno de ser buscado, é um valor, e não um princípio.",
+    "Errada: a honestidade desejada não é uma regra, pois não é um comando específico de conduta.",
+    "Errada: inverte os conceitos: virtude é a disposição estável da pessoa, que corresponde ao item 4.",
+    "Errada: a ideia-guia (item 2) é princípio, e a proibição (item 3) é regra; a alternativa trocou os dois.",
+    "Correta: a ordem é valor, princípio, regra e virtude."
+   ]
+  },
+  {
+   "n": "C8",
+   "cap": 1,
+   "s": "Determinado ente federativo pretende que os eleitores se manifestem sobre uma lei já aprovada pelo Poder Legislativo, a fim de ratificá-la ou rejeitá-la.<br>O instrumento de soberania popular adequado a essa finalidade é o(a)",
+   "o": [
+    "plebiscito.",
+    "iniciativa popular.",
+    "referendo.",
+    "ação popular.",
+    "mandado de injunção."
+   ],
+   "a": 2,
+   "e": "Plebiscito e referendo são consultas ao povo, e a diferença está no momento. No plebiscito, o povo é ouvido antes da decisão. No referendo, é ouvido depois, para confirmar ou rejeitar uma lei já aprovada. Como a lei já passou pelo Legislativo, o caso é de referendo.",
+   "x": [
+    "Errada: o plebiscito é convocado antes da aprovação da lei ou do ato.",
+    "Errada: na iniciativa popular os cidadãos apresentam um projeto de lei; não ratificam lei pronta.",
+    "Correta: o referendo serve para o eleitorado confirmar ou rejeitar uma lei já aprovada.",
+    "Errada: a ação popular é uma ação judicial para anular ato lesivo, e não uma consulta aos eleitores.",
+    "Errada: o mandado de injunção supre a falta de norma que impede o exercício de um direito."
+   ]
+  },
+  {
+   "n": "C9",
+   "cap": 1,
+   "s": "Marta, eleitora em pleno gozo de seus direitos políticos, pretende obter a anulação de ato de uma autarquia federal que considera lesivo à moralidade administrativa, embora não tenha havido prejuízo financeiro direto.<br>Sobre a situação, à luz da Constituição Federal, é correto afirmar que",
+   "o": [
+    "somente o Ministério Público tem legitimidade para buscar a anulação de ato lesivo à moralidade administrativa.",
+    "Marta é parte legítima para propor ação popular, ficando isenta de custas judiciais e do ônus da sucumbência, salvo comprovada má-fé.",
+    "a ação popular só é cabível quando houver lesão financeira ao patrimônio público.",
+    "qualquer pessoa jurídica poderia propor a ação popular no lugar de Marta.",
+    "Marta deverá arcar antecipadamente com as custas judiciais, que lhe serão restituídas apenas em caso de vitória."
+   ],
+   "a": 1,
+   "e": "A ação popular está no art. 5º, inciso LXXIII, da Constituição. Qualquer cidadão, isto é, o eleitor, pode propô-la para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico e cultural. Não é preciso haver prejuízo em dinheiro. O autor não paga custas nem sucumbência, salvo se agir de má-fé.",
+   "x": [
+    "Errada: o cidadão também tem legitimidade; a ação popular é justamente um instrumento dele.",
+    "Correta: Marta é cidadã, a moralidade pode ser protegida pela ação popular e há isenção de custas, salvo má-fé.",
+    "Errada: a lesão à moralidade basta, mesmo sem prejuízo financeiro direto.",
+    "Errada: pessoa jurídica não pode propor ação popular (Súmula 365 do STF).",
+    "Errada: o autor de boa-fé é isento de custas judiciais, sem pagamento antecipado."
+   ]
+  },
+  {
+   "n": "C10",
+   "cap": 1,
+   "s": "Acerca da relação entre falta ética e improbidade administrativa, considerada a redação atual da Lei nº 8.429/1992, assinale a afirmativa correta.",
+   "o": [
+    "Toda falta ética configura ato de improbidade administrativa, sujeitando o agente à perda da função pública.",
+    "A improbidade administrativa admite a modalidade culposa, bastando a negligência do agente.",
+    "Toda improbidade constitui falta ética grave, mas nem toda falta ética configura improbidade, que exige conduta dolosa.",
+    "A censura aplicada pela Comissão de Ética impede a instauração de processo disciplinar pelo mesmo fato.",
+    "Os atos de improbidade administrativa importam a cassação dos direitos políticos do agente."
+   ],
+   "a": 2,
+   "e": "Pense em círculos: a falta ética é o círculo maior, e a improbidade é uma parte menor e mais grave dentro dele. Toda improbidade fere a ética, mas nem toda falta ética é improbidade. Desde a Lei nº 14.230/2021, a improbidade exige dolo, ou seja, intenção. Além disso, direitos políticos são suspensos, nunca cassados.",
+   "x": [
+    "Errada: muitas faltas éticas são leves e não se enquadram na Lei de Improbidade.",
+    "Errada: a modalidade culposa acabou com a Lei nº 14.230/2021; exige-se dolo.",
+    "Correta: a improbidade é falta ética grave e dolosa, mas há faltas éticas que não chegam a ser improbidade.",
+    "Errada: as esferas são independentes: a censura ética não impede o processo disciplinar.",
+    "Errada: a Constituição fala em suspensão dos direitos políticos; a cassação é vedada (art. 15)."
+   ]
+  },
+  {
+   "n": "C11",
+   "cap": 2,
+   "s": "Avalie se, de acordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, as seguintes afirmativas estão corretas.<br>I. Toda pessoa tem direito à verdade. O servidor não pode omiti-la ou falseá-la, ainda que contrária aos interesses da própria pessoa interessada ou da Administração Pública.<br>II. A cortesia, a boa vontade, o cuidado e o tempo dedicados ao serviço público caracterizam o esforço pela disciplina.<br>III. A dignidade, o decoro, o zelo, a eficácia e a consciência dos princípios morais são primados maiores que devem nortear o servidor público.<br>Está correto o que se afirma em",
+   "o": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 4,
+   "e": "As três frases repetem quase literalmente o Decreto nº 1.171/1994. O direito à verdade está no inciso VIII, a cortesia como esforço pela disciplina está no inciso IX, e os primados maiores estão no inciso I. A FGV gosta de copiar o texto e trocar uma palavra; aqui nada foi trocado. Logo, todas estão corretas.",
+   "x": [
+    "Errada: a afirmativa I está certa, mas a II e a III também estão.",
+    "Errada: deixa de fora a III, que repete o inciso I sobre os primados maiores.",
+    "Errada: deixa de fora a II, que repete o inciso IX.",
+    "Errada: deixa de fora a I, que repete o inciso VIII sobre o direito à verdade.",
+    "Correta: as três afirmativas reproduzem os incisos VIII, IX e I do Código."
+   ]
+  },
+  {
+   "n": "C12",
+   "cap": 2,
+   "s": "De acordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, avalie se as afirmativas a seguir estão corretas.<br>I. A moralidade da Administração Pública se limita à distinção entre o bem e o mal.<br>II. O equilíbrio entre a legalidade e a finalidade, na conduta do servidor público, é que poderá consolidar a moralidade do ato administrativo.<br>III. A remuneração do servidor público é custeada pelos tributos pagos direta ou indiretamente por todos, até por ele próprio.<br>Está correto o que se afirma em",
+   "o": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 3,
+   "e": "O Código diz que a moralidade não se limita a separar o bem do mal: deve incluir a ideia de que o fim é sempre o bem comum. É o equilíbrio entre legalidade e finalidade que consolida a moralidade do ato. E o salário do servidor vem dos tributos pagos por todos, inclusive por ele. Assim, só a primeira frase está errada.",
+   "x": [
+    "Errada: a afirmativa I está errada, pois o inciso III diz que a moralidade não se limita à distinção entre o bem e o mal.",
+    "Errada: inclui a I, que está errada, e deixa de fora a III, que está certa.",
+    "Errada: inclui a I, que omitiu a palavra \"não\" do texto do Código.",
+    "Correta: a II repete o inciso III, e a III repete o inciso IV.",
+    "Errada: a I está errada porque a moralidade vai além de distinguir o bem do mal."
+   ]
+  },
+  {
+   "n": "C13",
+   "cap": 2,
+   "s": "Maria, servidora de um órgão do Poder Executivo Federal, embriaga-se com frequência nos fins de semana, em locais públicos da cidade onde trabalha, sem nunca ter comparecido alcoolizada ao serviço. Considerando o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, é correto afirmar que",
+   "o": [
+    "não há infração ética, pois os fatos da vida privada do servidor não repercutem em sua vida funcional.",
+    "a conduta se enquadra em vedação do Código, que alcança a apresentação do servidor embriagado fora do serviço, quando habitual.",
+    "a conduta somente seria vedada se Maria se apresentasse embriagada no local de trabalho.",
+    "a Comissão de Ética deverá aplicar a Maria a penalidade de suspensão.",
+    "a conduta acarreta a demissão automática de Maria, independentemente de processo."
+   ],
+   "a": 1,
+   "e": "O Decreto nº 1.171/1994 proíbe o servidor de apresentar-se embriagado no serviço ou fora dele habitualmente (inciso XV, alínea \"n\"). O ponto decisivo é a palavra \"habitualmente\", que alcança a vida privada. Como Maria se embriaga com frequência em locais públicos, há infração ética. A pena da Comissão de Ética é apenas a censura.",
+   "x": [
+    "Errada: a vida privada pode repercutir no conceito funcional, e o Código trata expressamente da embriaguez fora do serviço.",
+    "Correta: a vedação alcança a embriaguez habitual mesmo fora do serviço.",
+    "Errada: o texto diz \"no serviço ou fora dele habitualmente\"; não se limita ao local de trabalho.",
+    "Errada: a Comissão de Ética não aplica suspensão; a sua pena é a censura.",
+    "Errada: não existe demissão automática, e a Comissão de Ética não demite."
+   ]
+  },
+  {
+   "n": "C14",
+   "cap": 2,
+   "s": "A Comissão de Ética de uma fundação pública federal concluiu, após regular apuração, que o servidor Pedro cometeu falta ética. Sobre a sanção cabível, nos termos do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, assinale a afirmativa correta.",
+   "o": [
+    "A pena aplicável é a de censura, cuja fundamentação constará do respectivo parecer, assinado por todos os integrantes da Comissão, com ciência do faltoso.",
+    "A pena aplicável é a de advertência, com parecer assinado pelo presidente da Comissão.",
+    "A pena aplicável é a de suspensão de até noventa dias, precedida de sindicância.",
+    "A pena aplicável é a de censura, mantida em sigilo e sem ciência do faltoso, para preservar sua imagem.",
+    "A pena aplicável é a de multa, proporcional à remuneração do servidor."
+   ],
+   "a": 0,
+   "e": "A única pena que a Comissão de Ética pode aplicar é a censura. O inciso XXII do Código diz que a fundamentação consta do parecer, assinado por todos os integrantes, com ciência do faltoso. Grave o trio: censura, todos assinam e o faltoso toma ciência. Advertência, suspensão e demissão são penas disciplinares da Lei nº 8.112/1990.",
+   "x": [
+    "Correta: reproduz o inciso XXII: censura, parecer assinado por todos e ciência do faltoso.",
+    "Errada: advertência é pena disciplinar, e o parecer é assinado por todos, não só pelo presidente.",
+    "Errada: suspensão é pena disciplinar da Lei nº 8.112/1990, e não da Comissão de Ética.",
+    "Errada: a pena é censura, mas o faltoso precisa ter ciência dela.",
+    "Errada: a Comissão de Ética não aplica multa."
+   ]
+  },
+  {
+   "n": "C15",
+   "cap": 2,
+   "s": "Lúcia, servidora federal, presencia um colega de setor praticar infração ao Código de Ética. Por amizade, decide não comunicar o fato e ainda o ajuda a encobri-lo. À luz do Decreto nº 1.171/1994, a conduta de Lúcia",
+   "o": [
+    "é admitida, pois o espírito de solidariedade entre colegas é dever do servidor.",
+    "somente seria vedada se Lúcia fosse superiora hierárquica do colega.",
+    "é indiferente para o Código, pois apenas o autor da infração responde eticamente.",
+    "somente seria vedada se Lúcia obtivesse alguma vantagem financeira.",
+    "é vedada, pois o Código proíbe ao servidor ser, em função de seu espírito de solidariedade, conivente com erro ou infração ao Código de Ética."
+   ],
+   "a": 4,
+   "e": "Ser solidário com o colega é bom, mas não pode virar cumplicidade. O inciso XV, alínea \"c\", proíbe o servidor de ser conivente com erro ou infração ao Código, em função do espírito de solidariedade. Lúcia não só se calou como ajudou a encobrir. Portanto, ela também violou o Código.",
+   "x": [
+    "Errada: a solidariedade não autoriza esconder infrações.",
+    "Errada: a vedação vale para qualquer servidor, e não apenas para o superior hierárquico.",
+    "Errada: quem é conivente também comete infração ética.",
+    "Errada: o Código não exige vantagem financeira para configurar a conivência.",
+    "Correta: o Código proíbe expressamente a conivência com erro ou infração por solidariedade."
+   ]
+  },
+  {
+   "n": "C16",
+   "cap": 2,
+   "s": "Ana presta serviço voluntário, sem qualquer remuneração, em uma fundação pública federal, por meio de termo de adesão. Durante o atendimento ao público, adota conduta potencialmente contrária ao Código de Ética. Para fins de apuração do comprometimento ético, segundo o Decreto nº 1.171/1994,",
+   "o": [
+    "Ana não é considerada servidora pública, por não receber retribuição financeira.",
+    "Ana é considerada servidora pública, pois o conceito alcança quem presta serviços, ainda que sem retribuição financeira, ligado direta ou indiretamente a órgão do poder estatal.",
+    "somente os servidores estáveis se submetem ao Código de Ética.",
+    "o Código de Ética restringe-se aos órgãos da administração direta.",
+    "Ana somente se sujeitaria ao Código se ocupasse cargo em comissão."
+   ],
+   "a": 1,
+   "e": "Para fins de apuração ética, o conceito de servidor público é muito amplo (inciso XXIV). Inclui quem presta serviços de natureza permanente, temporária ou excepcional, ainda que sem retribuição financeira, ligado direta ou indiretamente a órgão do poder estatal. Por isso, a voluntária Ana se submete ao Código. Não é preciso ter cargo efetivo nem salário.",
+   "x": [
+    "Errada: a falta de pagamento não afasta o conceito; o texto diz \"ainda que sem retribuição financeira\".",
+    "Correta: o conceito alcança quem presta serviços mesmo sem receber, como no voluntariado.",
+    "Errada: o Código não se restringe aos estáveis; alcança até quem atua temporariamente.",
+    "Errada: fundações públicas e outras entidades da administração indireta também estão incluídas.",
+    "Errada: não é necessário ocupar cargo em comissão."
+   ]
+  },
+  {
+   "n": "C17",
+   "cap": 2,
+   "s": "Um cidadão apresenta denúncia fundamentada à Comissão de Ética de uma autarquia federal contra servidor. A conduta narrada, embora contrária à moralidade, não está descrita expressamente em nenhum dos códigos de ética aplicáveis. À luz do Decreto nº 6.029/2007, a Comissão de Ética",
+   "o": [
+    "deve arquivar a denúncia, por ausência de previsão normativa expressa.",
+    "não pode conhecer da denúncia, pois quem não é agente público não pode provocá-la.",
+    "não pode eximir-se de decidir por omissão do código, devendo suprir a lacuna pela analogia e pelos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+    "pode decidir sem ouvir o investigado, adotando o rito sumário previsto no Código de Ética.",
+    "deve remeter o caso ao Ministro de Estado, a quem cabe julgar a falta ética."
+   ],
+   "a": 2,
+   "e": "O Decreto nº 6.029/2007 não deixa a Comissão de Ética se esconder atrás de uma lacuna. Se o código não descreve a conduta, ela deve decidir mesmo assim, usando a analogia e os princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência. É o famoso LIMPE. O investigado continua tendo direito de se defender.",
+   "x": [
+    "Errada: a omissão do código não autoriza o arquivamento.",
+    "Errada: o cidadão pode provocar a Comissão de Ética, assim como agentes públicos, empresas e associações.",
+    "Correta: a lacuna deve ser suprida pela analogia e pelos princípios constitucionais.",
+    "Errada: o investigado deve ser ouvido, pois há contraditório e ampla defesa.",
+    "Errada: a análise é da própria Comissão de Ética, e não do Ministro de Estado."
+   ]
+  },
+  {
+   "n": "C18",
+   "cap": 2,
+   "s": "O representante de um fornecedor oferece a Rafael, servidor de uma autarquia federal, determinada quantia \"como agradecimento antecipado\" para que ele priorize a análise do processo de pagamento da empresa. Rafael recusa a oferta, mas não comunica o fato a ninguém. Considerando os deveres fundamentais previstos no Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal,",
+   "o": [
+    "Rafael cumpriu integralmente seus deveres, pois a recusa é suficiente.",
+    "o dever de Rafael limitava-se a registrar a oferta em arquivo pessoal.",
+    "a denúncia somente seria devida se a oferta tivesse partido de superior hierárquico.",
+    "Rafael deveria resistir à pressão e também denunciá-la, comunicando o fato a seus superiores.",
+    "a aceitação da quantia seria lícita, desde que a análise do processo fosse feita corretamente."
+   ],
+   "a": 3,
+   "e": "Recusar o dinheiro é apenas metade do dever. O inciso XIV, alínea \"i\", manda o servidor resistir às pressões de quem queira obter vantagens indevidas e também denunciá-las. Além disso, a alínea \"m\" manda comunicar aos superiores todo fato contrário ao interesse público. Rafael deveria ter avisado a chefia.",
+   "x": [
+    "Errada: a recusa é necessária, mas não é suficiente: falta denunciar.",
+    "Errada: guardar anotação pessoal não é comunicar o fato a quem pode agir.",
+    "Errada: o dever de denunciar vale para pressões de superiores, contratantes, interessados e outros.",
+    "Correta: o dever é resistir e denunciar, comunicando o fato aos superiores.",
+    "Errada: receber vantagem para cumprir a própria função é vedado, ainda que a análise seja correta."
+   ]
+  },
+  {
+   "n": "C19",
+   "cap": 2,
+   "s": "Bruno, Técnico do Banco Central, atua em setor de apoio à área de licitações e toma conhecimento, antes da publicação do edital, das especificações de futura contratação. Ele repassa essas informações a um primo, sócio de empresa do ramo, para que este se prepare com antecedência. À luz do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, a conduta de Bruno",
+   "o": [
+    "é permitida, pois as informações seriam publicadas posteriormente.",
+    "é permitida, pois não houve vantagem financeira para o próprio Bruno.",
+    "é vedada, pois o Código proíbe fazer uso de informações privilegiadas obtidas no âmbito interno do serviço em benefício próprio, de parentes, de amigos ou de terceiros.",
+    "somente seria vedada se a empresa do primo vencesse a licitação.",
+    "não interessa ao Código de Ética, sendo matéria exclusiva da legislação de licitações."
+   ],
+   "a": 2,
+   "e": "Informação privilegiada é aquela que o servidor conhece por estar dentro do serviço, antes do público. O inciso XV, alínea \"m\", proíbe usá-la em benefício próprio, de parentes, de amigos ou de terceiros. Basta o uso indevido: não importa se o primo vai ganhar a licitação. Bruno violou o Código.",
+   "x": [
+    "Errada: a publicação posterior não torna lícito dar vantagem antecipada a alguém.",
+    "Errada: a proibição também protege contra o favorecimento de parentes e terceiros.",
+    "Correta: o Código veda usar informação privilegiada em favor próprio ou de outras pessoas, inclusive parentes.",
+    "Errada: a infração já ocorre com o repasse da informação, sem depender do resultado.",
+    "Errada: a conduta é tratada pelo Código de Ética, além de poder ter outras consequências legais."
+   ]
+  },
+  {
+   "n": "C20",
+   "cap": 2,
+   "s": "Assinale a opção que <strong>não</strong> configura vedação ao servidor público, segundo o inciso XV do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal.",
+   "o": [
+    "Desviar servidor público para atendimento a interesse particular.",
+    "Alterar ou deturpar o teor de documentos que deva encaminhar para providências.",
+    "Iludir ou tentar iludir qualquer pessoa que necessite do atendimento em serviços públicos.",
+    "Permitir que simpatias ou antipatias de ordem pessoal interfiram no trato com colegas hierarquicamente inferiores.",
+    "Retirar da repartição pública documento pertencente ao patrimônio público, estando legalmente autorizado para tanto."
+   ],
+   "a": 4,
+   "e": "A questão pede o que NÃO é vedado. O Código proíbe retirar documento ou bem público da repartição sem estar legalmente autorizado. Se há autorização legal, a retirada é permitida. A banca mudou uma única parte da frase, então leia até o final.",
+   "x": [
+    "Errada: desviar servidor para interesse particular é vedação prevista no inciso XV, portanto não é a resposta.",
+    "Errada: alterar ou deturpar documentos é conduta vedada.",
+    "Errada: iludir quem precisa do serviço público é conduta vedada.",
+    "Errada: deixar simpatias ou antipatias pessoais interferirem no trato é conduta vedada.",
+    "Correta: com autorização legal, retirar o documento não é proibido."
+   ]
+  },
+  {
+   "n": "C21",
+   "cap": 3,
+   "s": "Ricardo, servidor público federal estável, também atua como corretor de imóveis e passou a se ausentar do serviço durante o expediente, sem prévia autorização do chefe imediato, para atender clientes. Após sindicância, recebeu a penalidade de advertência. Meses depois, reincidiu na mesma conduta, e nova sindicância foi instaurada.<br>À luz da Lei nº 8.112/1990, assinale a afirmativa correta.",
+   "o": [
+    "A reincidência não autoriza penalidade diversa, de modo que a única sanção possível é nova advertência.",
+    "Da sindicância não pode resultar a aplicação de penalidade, mas apenas o arquivamento ou a instauração de processo disciplinar.",
+    "Da nova sindicância pode resultar a aplicação da penalidade de suspensão de até 30 dias.",
+    "A reincidência impõe a demissão, que pode ser aplicada ao final da sindicância.",
+    "Em razão da reincidência, a suspensão cabível poderá alcançar até 120 dias."
+   ],
+   "a": 2,
+   "e": "Na Lei nº 8.112/1990, ausentar-se do serviço sem autorização do chefe gera advertência. Se o servidor repete a falta, há reincidência, e a pena passa a ser a suspensão, que vai até 90 dias. Mas a sindicância só pode aplicar advertência ou suspensão de até 30 dias. Acima disso, é preciso processo administrativo disciplinar.",
+   "x": [
+    "Errada: a reincidência em falta punida com advertência leva à suspensão (art. 130).",
+    "Errada: a sindicância pode sim resultar em advertência ou suspensão de até 30 dias (art. 145).",
+    "Correta: há reincidência, e a sindicância pode aplicar suspensão de até 30 dias.",
+    "Errada: a reincidência leva à suspensão, não à demissão, e a demissão exige processo disciplinar.",
+    "Errada: a suspensão não pode passar de 90 dias."
+   ]
+  },
+  {
+   "n": "C22",
+   "cap": 3,
+   "s": "Lucas, empregado público de uma empresa pública federal, permitiu, culposamente, que um particular utilizasse veículos da estatal em serviços particulares. Ciente dos fatos, o Ministério Público instaurou inquérito civil.<br>À luz da Lei nº 8.429/1992, com as alterações da Lei nº 14.230/2021, assinale a afirmativa correta.",
+   "o": [
+    "Lucas não se sujeita à Lei nº 8.429/1992, pois não é servidor público estatutário.",
+    "Lucas não pode ser responsabilizado por ato de improbidade administrativa, pois não agiu com dolo.",
+    "Lucas responderá por ato de improbidade administrativa que importa enriquecimento ilícito.",
+    "Lucas responderá por ato de improbidade administrativa que causa prejuízo ao erário, desde que comprovada a perda patrimonial efetiva.",
+    "Lucas responderá por ato de improbidade que atenta contra os princípios da Administração Pública, cujo rol é exemplificativo."
+   ],
+   "a": 1,
+   "e": "A palavra que resolve a questão é \"culposamente\". Desde a Lei nº 14.230/2021, só existe improbidade com dolo, isto é, com vontade de alcançar o resultado ilícito. Sem dolo, não há improbidade de nenhum tipo. Isso não impede a apuração em outras esferas, como a disciplinar ou trabalhista.",
+   "x": [
+    "Errada: empregado público de estatal é agente público para a Lei de Improbidade.",
+    "Correta: Lucas agiu com culpa, e a improbidade exige dolo.",
+    "Errada: não há dolo nem ganho do próprio Lucas, então não há enriquecimento ilícito.",
+    "Errada: mesmo com perda patrimonial, o art. 10 exige conduta dolosa.",
+    "Errada: falta dolo, e o rol do art. 11 é taxativo, não exemplificativo."
+   ]
+  },
+  {
+   "n": "C23",
+   "cap": 3,
+   "s": "Paulo, servidor público federal, é sócio de uma loja de materiais de construção e, além disso, participa habitualmente da sua administração, assinando contratos com fornecedores e gerindo os funcionários, sempre fora do horário de expediente. Não está em gozo de licença.<br>À luz da Lei nº 8.112/1990, a conduta de Paulo",
+   "o": [
+    "é lícita, desde que exercida fora do horário de expediente.",
+    "sujeita-o à advertência, por se tratar da primeira infração.",
+    "sujeita-o à suspensão de até 90 dias.",
+    "sujeita-o à demissão.",
+    "seria igualmente proibida se Paulo fosse apenas cotista da sociedade, sem poderes de gerência."
+   ],
+   "a": 3,
+   "e": "O servidor federal pode ser sócio de empresa como acionista, cotista ou comanditário, mas não pode gerenciar ou administrar. Paulo assina contratos e comanda funcionários, ou seja, administra a loja. Essa proibição está no art. 117, inciso X, e é punida com demissão. Fazer isso fora do expediente não muda nada.",
+   "x": [
+    "Errada: a proibição de gerência não depende do horário.",
+    "Errada: a violação desse inciso leva direto à demissão, mesmo na primeira vez.",
+    "Errada: a suspensão é para outras proibições; a gerência de sociedade é causa de demissão.",
+    "Correta: administrar sociedade privada é proibição punida com demissão (arts. 117, X, e 132, XIII).",
+    "Errada: ser apenas cotista, sem gerência, é permitido pela lei."
+   ]
+  },
+  {
+   "n": "C24",
+   "cap": 3,
+   "s": "Carla ocupa o cargo efetivo de Técnica em uma autarquia federal, com jornada diurna, e foi aprovada em concurso para o cargo de professora da rede municipal, com aulas no período noturno, havendo compatibilidade de horários.<br>Considerando a redação vigente da Constituição da República, é correto afirmar que",
+   "o": [
+    "a acumulação é permitida, pois a Constituição admite a de um cargo de professor com outro de qualquer natureza.",
+    "a acumulação é vedada, pois o cargo de Técnico não possui natureza técnica ou científica.",
+    "a acumulação é permitida, não se submetendo a soma das remunerações ao teto constitucional.",
+    "a acumulação é vedada, por envolver cargos de entes federativos distintos.",
+    "a acumulação somente é permitida se a jornada somada não ultrapassar 60 horas semanais."
+   ],
+   "a": 0,
+   "e": "A regra geral é não acumular cargos públicos, mas há exceções. Com a Emenda Constitucional nº 138/2025, passou a ser permitido acumular um cargo de professor com outro de qualquer natureza. É preciso haver compatibilidade de horários e respeitar o teto remuneratório. Carla cumpre os requisitos, pois trabalha de dia e daria aulas à noite.",
+   "x": [
+    "Correta: a Constituição admite um cargo de professor com outro de qualquer natureza, se os horários forem compatíveis.",
+    "Errada: a exigência de cargo \"técnico ou científico\" era a redação antiga, alterada pela EC nº 138/2025.",
+    "Errada: a acumulação permitida continua sujeita ao teto constitucional.",
+    "Errada: o fato de os cargos serem de entes diferentes não impede a acumulação permitida.",
+    "Errada: a Constituição não fixa limite de 60 horas; exige compatibilidade de horários."
+   ]
+  },
+  {
+   "n": "C25",
+   "cap": 3,
+   "s": "Bruno, servidor público federal, responde a processo administrativo disciplinar e a ação penal pelos mesmos fatos. Na esfera criminal, foi absolvido por insuficiência de provas.<br>À luz da Lei nº 8.112/1990, é correto afirmar que",
+   "o": [
+    "a Administração fica impedida de puni-lo, em razão da absolvição criminal.",
+    "a eventual demissão aplicada no processo disciplinar será nula, por vinculação à esfera penal.",
+    "o processo disciplinar deverá ser suspenso até o trânsito em julgado de eventual ação civil.",
+    "a absolvição, por si só, não afasta a responsabilidade administrativa, pois não negou a existência do fato nem a sua autoria.",
+    "remanesce apenas a responsabilidade civil, afastadas a penal e a administrativa."
+   ],
+   "a": 3,
+   "e": "As esferas penal, civil e administrativa são, em regra, independentes. A absolvição no crime só obriga a Administração quando declara que o fato não existiu ou que o servidor não foi o autor (art. 126). Absolvição por falta de provas não diz nenhuma dessas duas coisas. Por isso, Bruno ainda pode ser punido no processo disciplinar.",
+   "x": [
+    "Errada: só a negativa do fato ou da autoria afasta a punição administrativa.",
+    "Errada: não há vinculação quando a absolvição foi por insuficiência de provas.",
+    "Errada: o processo disciplinar não precisa ser suspenso à espera de ação civil.",
+    "Correta: a absolvição por falta de provas não negou o fato nem a autoria, e a responsabilidade administrativa permanece.",
+    "Errada: a responsabilidade administrativa continua possível; ela não é afastada por essa absolvição."
+   ]
+  },
+  {
+   "n": "C26",
+   "cap": 3,
+   "s": "Dora, servidora pública federal, faltou ao serviço, sem causa justificada, durante 60 dias não consecutivos no período de 12 meses.<br>Nos termos da Lei nº 8.112/1990, a conduta configura",
+   "o": [
+    "inassiduidade habitual, punível com demissão.",
+    "abandono de cargo, punível com demissão.",
+    "inassiduidade habitual, punível com suspensão de até 90 dias.",
+    "desídia, punível com advertência.",
+    "abandono de cargo, punível com suspensão."
+   ],
+   "a": 0,
+   "e": "Há duas figuras que a banca adora misturar. Abandono de cargo é a ausência intencional por mais de 30 dias seguidos. Inassiduidade habitual é faltar sem justificativa por 60 dias, alternados, em 12 meses. Dora teve 60 faltas não consecutivas, então é inassiduidade, punida com demissão.",
+   "x": [
+    "Correta: 60 dias de faltas intercaladas em 12 meses configuram inassiduidade habitual, punida com demissão.",
+    "Errada: o abandono exige mais de 30 dias consecutivos, o que não ocorreu.",
+    "Errada: a inassiduidade habitual gera demissão, não suspensão.",
+    "Errada: o caso tem definição própria na lei, e a desídia também não seria punida com simples advertência.",
+    "Errada: não é abandono, e o abandono também leva à demissão."
+   ]
+  },
+  {
+   "n": "C27",
+   "cap": 3,
+   "s": "João, agente público de uma autarquia federal, recebeu, dolosamente, quantia em dinheiro de uma empresa para facilitar a contratação, pela autarquia, de serviço por preço superior ao valor de mercado.<br>À luz da Lei nº 8.429/1992, a conduta de João configura ato de improbidade administrativa que",
+   "o": [
+    "causa prejuízo ao erário, exclusivamente, em razão do sobrepreço.",
+    "atenta contra os princípios da Administração Pública, apenas.",
+    "somente se configura se comprovada a culpa da empresa contratada.",
+    "não configura improbidade, mas apenas infração disciplinar.",
+    "importa enriquecimento ilícito."
+   ],
+   "a": 4,
+   "e": "Na improbidade, pergunte primeiro se o agente ganhou alguma coisa. João recebeu dinheiro para facilitar uma contratação acima do preço de mercado. Isso é enriquecimento ilícito, descrito no art. 9º, inciso II, da Lei nº 8.429/1992. Mesmo havendo também prejuízo, prevalece o enquadramento do ganho indevido.",
+   "x": [
+    "Errada: como João recebeu vantagem, o caso não é só prejuízo ao erário; é enriquecimento ilícito.",
+    "Errada: há enquadramento mais específico e grave do que a violação de princípios.",
+    "Errada: a improbidade de João depende do dolo dele, não de culpa da empresa.",
+    "Errada: a conduta é improbidade, além de poder ser também infração disciplinar.",
+    "Correta: receber vantagem para facilitar contratação superfaturada é enriquecimento ilícito."
+   ]
+  },
+  {
+   "n": "C28",
+   "cap": 3,
+   "s": "Lia, servidora pública federal, sem receber qualquer vantagem, permitiu dolosamente, com o fim de beneficiá-la, que empresa privada utilizasse máquinas do órgão em obra particular, sem observância das formalidades legais, causando perda patrimonial efetiva e comprovada.<br>Entre as sanções previstas na Lei nº 8.429/1992 para o ato praticado, está a",
+   "o": [
+    "suspensão dos direitos políticos de até 14 anos.",
+    "multa civil de até 24 vezes o valor da remuneração percebida.",
+    "cassação dos direitos políticos.",
+    "suspensão dos direitos políticos de até 12 anos.",
+    "proibição de contratar com o poder público pelo prazo máximo de 4 anos, apenas."
+   ],
+   "a": 3,
+   "e": "Lia não ganhou nada, mas permitiu de propósito que uma empresa usasse máquinas públicas, causando perda comprovada. Isso é ato que causa prejuízo ao erário (art. 10). Entre as sanções desse grupo está a suspensão dos direitos políticos de até 12 anos. Lembre os prazos: até 14 anos para enriquecimento ilícito e até 12 para prejuízo ao erário.",
+   "x": [
+    "Errada: até 14 anos é o prazo dos atos de enriquecimento ilícito (art. 9º).",
+    "Errada: multa de até 24 remunerações é do art. 11; no art. 10 a multa equivale ao valor do dano.",
+    "Errada: direitos políticos podem ser suspensos, mas nunca cassados.",
+    "Correta: o art. 12, II, prevê suspensão dos direitos políticos de até 12 anos.",
+    "Errada: no art. 10 a proibição de contratar vai até 12 anos e não é a única sanção."
+   ]
+  },
+  {
+   "n": "C29",
+   "cap": 3,
+   "s": "O dirigente de uma entidade da Administração indireta, com dolo e com a finalidade de beneficiar sua família, nomeou o próprio sobrinho para cargo em comissão diretamente subordinado a ele. Não houve dano ao erário nem acréscimo ao patrimônio do dirigente.<br>À luz da Lei nº 8.429/1992, a conduta",
+   "o": [
+    "é irrelevante para a Lei nº 8.429/1992, que veda apenas a nomeação de parentes até o segundo grau.",
+    "configura ato de improbidade que atenta contra os princípios da Administração Pública, sujeito a multa civil e à proibição de contratar com o poder público.",
+    "sujeita o agente à perda da função pública e à suspensão dos direitos políticos, sanções típicas dos atos contra os princípios.",
+    "configura ato de improbidade que importa enriquecimento ilícito.",
+    "somente configura improbidade se houver dano efetivo ao erário."
+   ],
+   "a": 1,
+   "e": "Sobrinho é parente de terceiro grau, e a Lei nº 8.429/1992 trata como improbidade a nomeação de parente até o terceiro grau (art. 11, XI). Como não houve dano nem enriquecimento, o ato atenta contra os princípios. Desde a reforma, esse grupo tem sanções mais brandas: multa civil e proibição de contratar. Não há perda da função nem suspensão dos direitos políticos.",
+   "x": [
+    "Errada: a lei alcança parentes até o terceiro grau, o que inclui o sobrinho.",
+    "Correta: é nepotismo doloso do art. 11, punido com multa civil e proibição de contratar com o poder público.",
+    "Errada: o art. 11 não prevê mais perda da função nem suspensão dos direitos políticos.",
+    "Errada: o dirigente não teve acréscimo patrimonial, então não é enriquecimento ilícito.",
+    "Errada: os atos contra os princípios não dependem de dano ao erário."
+   ]
+  },
+  {
+   "n": "C30",
+   "cap": 3,
+   "s": "Ana, servidora pública federal, recebeu a penalidade de advertência. Nos anos seguintes, permaneceu em efetivo exercício e não praticou nova infração disciplinar.<br>Nos termos da Lei nº 8.112/1990, a penalidade de Ana",
+   "o": [
+    "terá o registro cancelado após 180 dias, se não houver nova infração.",
+    "terá o registro cancelado após 5 anos de efetivo exercício sem nova infração.",
+    "terá o registro cancelado após 3 anos, com efeitos retroativos, desfazendo-se todos os efeitos da pena.",
+    "jamais terá o registro cancelado, por se tratar de penalidade disciplinar.",
+    "terá o registro cancelado após 3 anos de efetivo exercício sem nova infração, sem efeitos retroativos."
+   ],
+   "a": 4,
+   "e": "A penalidade não fica para sempre na ficha do servidor. A advertência tem o registro cancelado após 3 anos de efetivo exercício, e a suspensão após 5 anos, se não houver nova infração (art. 131). O cancelamento não é retroativo, ou seja, não desfaz os efeitos que a pena já produziu.",
+   "x": [
+    "Errada: 180 dias é o prazo de prescrição da ação disciplinar para advertência, não o de cancelamento do registro.",
+    "Errada: 5 anos é o prazo de cancelamento da suspensão.",
+    "Errada: o prazo é de 3 anos, mas o cancelamento não tem efeitos retroativos.",
+    "Errada: a lei prevê o cancelamento do registro de advertência e de suspensão.",
+    "Correta: o registro da advertência é cancelado após 3 anos sem nova infração, sem efeitos retroativos."
+   ]
+  }
+ ]
+}

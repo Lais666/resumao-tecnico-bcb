@@ -1,0 +1,636 @@
+{
+ "id": "t1",
+ "n": "Língua Portuguesa",
+ "q": [
+  {
+   "n": "P1",
+   "cap": 1,
+   "s": "<blockquote><b>Texto I</b><br>Durante muito tempo, guardar dinheiro em casa foi sinal de prudência. A lata no alto do armário dispensava filas, formulários e explicações. Hoje, o pagamento instantâneo cabe no bolso, e a lata virou peça de museu para muitos. Não para todos. Há quem continue preferindo as cédulas, e não por teimosia: falta sinal de celular, sobra medo de golpe, e o papel, ao menos, não pede senha. Modernizar os meios de pagamento é um avanço inegável. Chamar de atrasado quem ainda não chegou lá, porém, é confundir o caminho com a linha de chegada.</blockquote>A tese defendida no Texto I é a de que",
+   "o": [
+    "o dinheiro em espécie é mais seguro do que o pagamento instantâneo.",
+    "a modernização dos pagamentos é positiva, mas não autoriza desqualificar quem ainda usa cédulas.",
+    "a preferência por cédulas decorre principalmente da teimosia das pessoas.",
+    "os pagamentos digitais deveriam ser suspensos onde não há sinal de celular.",
+    "guardar dinheiro em casa voltou a ser sinal de prudência."
+   ],
+   "a": 1,
+   "e": "A tese é a opinião principal que o autor defende. Aqui ela aparece no final: modernizar é bom, mas chamar de atrasado quem ainda usa dinheiro vivo é um erro. O texto concorda com uma coisa e faz uma ressalva sobre outra. Na FGV, a alternativa certa costuma manter esse equilíbrio, sem exagerar para nenhum lado.",
+   "x": [
+    "Errada: o texto não compara a segurança dos dois meios; só menciona que algumas pessoas têm medo de golpe.",
+    "Correta: reúne as duas partes da posição do autor, o elogio à modernização e a recusa em desqualificar quem usa cédulas.",
+    "Errada: o texto diz o contrário, que a preferência não é por teimosia, mas por falta de sinal e medo de golpe.",
+    "Errada: o autor não propõe suspender nada; a falta de sinal é apenas um dos motivos citados.",
+    "Errada: o texto diz que isso foi sinal de prudência no passado, não que voltou a ser."
+   ]
+  },
+  {
+   "n": "P2",
+   "cap": 1,
+   "s": "\"Até o arquivo morto foi digitalizado.\" Da frase, depreende-se que",
+   "o": [
+    "somente o arquivo morto foi digitalizado.",
+    "o arquivo morto foi o primeiro a ser digitalizado.",
+    "a digitalização ainda não começou nos demais setores.",
+    "o arquivo morto deixou de existir.",
+    "outros materiais também foram digitalizados, e não se esperava tanto a inclusão do arquivo morto."
+   ],
+   "a": 4,
+   "e": "A palavra 'até' indica inclusão de algo inesperado. Se até o arquivo morto foi digitalizado, outras coisas também foram, e o arquivo morto era o item menos provável. Essa informação não está escrita com todas as letras: ela é um pressuposto marcado pela palavra 'até'.",
+   "x": [
+    "Errada: 'até' inclui, não exclui; 'somente' diria o contrário.",
+    "Errada: nada na frase fala de ordem; 'até' não significa 'primeiro'.",
+    "Errada: ocorre o oposto, pois a frase supõe que outros setores ou materiais já foram digitalizados.",
+    "Errada: digitalizar não é o mesmo que deixar de existir, e a frase não diz que o arquivo foi descartado.",
+    "Correta: 'até' soma o arquivo morto a outros materiais e o apresenta como uma inclusão que não se esperava."
+   ]
+  },
+  {
+   "n": "P3",
+   "cap": 1,
+   "s": "Um título de notícia diz: \"Nova rotina elimina erros em cadastros\". No corpo do texto, lê-se: \"Testes iniciais indicam que a mudança pode reduzir parte das falhas\". Sobre a relação entre título e texto, é correto afirmar que",
+   "o": [
+    "o título reproduz com fidelidade o grau de certeza do texto.",
+    "o título é mais cauteloso que o texto.",
+    "o texto contradiz a existência de testes.",
+    "o título apresenta como total e certo o que o texto trata como parcial e possível.",
+    "ambos afirmam que as falhas aumentaram."
+   ],
+   "a": 3,
+   "e": "Questões sobre título e texto pedem que você compare o grau de certeza de cada um. O título diz 'elimina erros', algo total e garantido. O corpo diz 'pode reduzir parte das falhas', algo possível e parcial. Portanto, o título exagera o que o texto informa.",
+   "x": [
+    "Errada: o título é categórico e o texto é cauteloso; os graus de certeza são diferentes.",
+    "Errada: é o contrário, o texto é que é cauteloso.",
+    "Errada: o texto fala em testes iniciais, ou seja, confirma que houve testes.",
+    "Correta: 'elimina' indica certeza e totalidade, enquanto 'pode reduzir parte' indica possibilidade e efeito parcial.",
+    "Errada: nenhum dos dois fala em aumento das falhas."
+   ]
+  },
+  {
+   "n": "P4",
+   "cap": 1,
+   "s": "<blockquote><b>Texto IV</b><br>(1) Pesquisadores observaram que pessoas que anotam seus gastos diários tendem a gastar menos ao fim do mês.<br>(2) Isso não significa, porém, que o simples ato de anotar reduza as despesas. É possível que quem anota já seja, por temperamento, mais cuidadoso com dinheiro.<br>(3) Novos estudos, com grupos comparáveis, serão necessários para separar o efeito do hábito do perfil de quem o adota.</blockquote>No Texto IV, o segundo parágrafo tem a função de",
+   "o": [
+    "apresentar a conclusão definitiva da pesquisa.",
+    "relativizar uma possível interpretação causal do dado apresentado no primeiro parágrafo.",
+    "negar o dado observado pelos pesquisadores.",
+    "exemplificar a proposta apresentada no terceiro parágrafo.",
+    "introduzir um argumento de autoridade que confirma o primeiro parágrafo."
+   ],
+   "a": 1,
+   "e": "O primeiro parágrafo traz um dado: quem anota gastos tende a gastar menos. O segundo avisa que isso não prova que anotar seja a causa, pois quem anota talvez já seja mais cuidadoso. Sua função é relativizar, ou seja, frear uma conclusão apressada. As palavras 'porém' e 'é possível' mostram essa cautela.",
+   "x": [
+    "Errada: não há conclusão definitiva; o próprio texto pede novos estudos.",
+    "Correta: o parágrafo questiona a leitura de que anotar causa a redução dos gastos e oferece outra explicação possível.",
+    "Errada: o dado continua aceito; o que se questiona é a interpretação de causa.",
+    "Errada: ele não dá exemplo do terceiro parágrafo; ele prepara o terreno para a proposta de novos estudos.",
+    "Errada: não há citação de autoridade, e o parágrafo não confirma, apenas pondera."
+   ]
+  },
+  {
+   "n": "P5",
+   "cap": 2,
+   "s": "Considerando a distinção entre tipos e gêneros textuais, assinale a afirmativa correta.",
+   "o": [
+    "Os gêneros textuais formam uma lista fechada, ao passo que os tipos textuais constituem um conjunto aberto e ilimitado.",
+    "Jornal, revista e outdoor são exemplos de gêneros textuais do domínio jornalístico.",
+    "Um mesmo gênero pode apresentar diferentes sequências tipológicas, e sua classificação considera a sequência predominante e a finalidade comunicativa.",
+    "O emprego do modo imperativo torna o texto necessariamente injuntivo, qualquer que seja o gênero.",
+    "Domínio discursivo e suporte são expressões sinônimas, pois ambas indicam o lugar físico em que o texto circula."
+   ],
+   "a": 2,
+   "e": "Gênero é o formato social do texto (carta, notícia, bula); tipo é o modo de organizá-lo (narrar, descrever, argumentar, instruir). Um mesmo gênero pode misturar vários tipos. Para classificar, olhamos o que predomina e qual é a finalidade. Os gêneros são numerosos e abertos; os tipos são poucos.",
+   "x": [
+    "Errada: está invertido; os gêneros são um conjunto aberto e os tipos são em número limitado.",
+    "Errada: jornal, revista e outdoor são suportes, o lugar onde o texto aparece, e não gêneros.",
+    "Correta: um gênero pode ter várias sequências tipológicas, e vale a predominante junto com a finalidade comunicativa.",
+    "Errada: o imperativo sozinho não define o tipo; um anúncio ou um poema pode usá-lo com outra finalidade.",
+    "Errada: domínio discursivo é a esfera de atividade (jornalística, jurídica); suporte é o meio físico ou digital."
+   ]
+  },
+  {
+   "n": "P6",
+   "cap": 2,
+   "s": "<blockquote>\"Às oito horas, o vigilante destrancou o portão lateral do prédio. Percorreu o corredor comprido, de paredes cinzentas e piso encerado, acendeu as luzes da recepção e, minutos depois, recebeu os primeiros funcionários.\"</blockquote>Sobre a organização do texto, é correto afirmar que ele é",
+   "o": [
+    "descritivo, sem marcas de progressão temporal.",
+    "argumentativo, com trechos narrativos.",
+    "expositivo, com trechos descritivos.",
+    "narrativo, com trechos descritivos.",
+    "injuntivo, com trechos narrativos."
+   ],
+   "a": 3,
+   "e": "Há uma sequência de ações no tempo: destrancou, percorreu, acendeu e recebeu. Isso caracteriza a narração. No meio dela aparecem detalhes do corredor (comprido, paredes cinzentas, piso encerado), que são trechos descritivos. O tipo predominante é o narrativo, com descrição a serviço da história.",
+   "x": [
+    "Errada: há clara progressão temporal ('Às oito horas', 'minutos depois').",
+    "Errada: não se defende nenhuma opinião, portanto não há argumentação.",
+    "Errada: o texto não explica conceitos; ele conta o que o vigilante fez.",
+    "Correta: a sucessão de ações forma a narrativa, e a caracterização do corredor é o trecho descritivo.",
+    "Errada: não há ordens nem instruções ao leitor."
+   ]
+  },
+  {
+   "n": "P7",
+   "cap": 2,
+   "s": "<blockquote>Um desenho humorístico publicado num jornal mostra, com traços exagerados, o ministro que acabara de anunciar, naquela semana, um aumento de impostos, retirando um saco de dinheiro do bolso de um contribuinte. A crítica só é plenamente compreendida por quem conhece o anúncio feito naqueles dias.</blockquote>O gênero descrito é",
+   "o": [
+    "o cartum, pois critica um comportamento humano atemporal.",
+    "a tirinha, pois se organiza em quadros sequenciais com personagens fixos.",
+    "o apólogo, pois apresenta objetos inanimados que falam.",
+    "a charge, pois critica, com humor, um fato datado e de atualidade.",
+    "a crônica, pois reflete, em prosa leve, sobre o cotidiano."
+   ],
+   "a": 3,
+   "e": "A charge é um desenho de humor que critica um fato atual e datado, geralmente com figuras públicas. O cartum também usa humor, mas trata de comportamentos que valem em qualquer época. Como o desenho só é entendido por quem conhece o anúncio daquela semana, é uma charge.",
+   "x": [
+    "Errada: o cartum é atemporal, e aqui a crítica depende de um fato daquela semana.",
+    "Errada: não há sequência de quadros nem personagens fixos.",
+    "Errada: não há objetos falando; o personagem é um ministro.",
+    "Correta: critica com humor e exagero um acontecimento recente e datado.",
+    "Errada: a crônica é um texto em prosa, e o enunciado descreve um desenho."
+   ]
+  },
+  {
+   "n": "P8",
+   "cap": 2,
+   "s": "Assinale a opção que apresenta um raciocínio indutivo.",
+   "o": [
+    "Paguei com atraso três boletos e em todos houve multa; portanto, todo pagamento em atraso gera multa.",
+    "Se chove, a rua fica molhada; choveu; logo, a rua ficou molhada.",
+    "A mente é como um paraquedas: só funciona quando aberta.",
+    "Todo ato administrativo deve ser motivado; este é um ato administrativo; logo, deve ser motivado.",
+    "Segundo o especialista consultado, os juros cairão no próximo semestre."
+   ],
+   "a": 0,
+   "e": "Indução é partir de casos particulares para chegar a uma regra geral. Dedução faz o caminho inverso: parte da regra geral para o caso. Analogia compara coisas diferentes, e argumento de autoridade se apoia em um especialista. Três boletos com multa levando a 'todo atraso gera multa' é indução.",
+   "x": [
+    "Correta: a partir de três casos observados, tira-se uma conclusão geral.",
+    "Errada: aplica uma condição geral a um caso; também é dedução.",
+    "Errada: compara a mente a um paraquedas; é analogia.",
+    "Errada: parte de uma regra geral para um caso específico; é dedução.",
+    "Errada: apoia-se na palavra de um especialista; é argumento de autoridade."
+   ]
+  },
+  {
+   "n": "P9",
+   "cap": 3,
+   "s": "\"O orçamento da unidade é curto, mas a equipe entregará o projeto no prazo.\"<br>Assinale a opção que reescreve a frase acima de acordo com a norma-padrão e sem alteração do sentido original.",
+   "o": [
+    "Ainda que o orçamento da unidade seja curto, a equipe entregará o projeto no prazo.",
+    "Embora a equipe entregue o projeto no prazo, o orçamento da unidade é curto.",
+    "Caso o orçamento da unidade seja curto, a equipe entregará o projeto no prazo.",
+    "Mesmo que o orçamento da unidade é curto, a equipe entregará o projeto no prazo.",
+    "O orçamento da unidade é curto, porquanto a equipe entregará o projeto no prazo."
+   ],
+   "a": 0,
+   "e": "Na frase original, o 'mas' dá mais peso ao que vem depois: a equipe entregará no prazo. Para trocar por um conector de concessão (embora, ainda que), ele deve ir para a parte do orçamento curto. Além disso, esses conectores pedem o verbo no subjuntivo ('seja').",
+   "x": [
+    "Correta: mantém a ideia de concessão no lugar certo e usa o subjuntivo 'seja'.",
+    "Errada: a concessão foi colocada na oração da entrega, o que inverte o peso das informações.",
+    "Errada: 'caso' indica condição, e o orçamento curto é apresentado como fato.",
+    "Errada: depois de 'mesmo que' o verbo vai para o subjuntivo: 'mesmo que o orçamento seja curto'.",
+    "Errada: 'porquanto' significa 'porque' e transforma a oposição em explicação sem lógica."
+   ]
+  },
+  {
+   "n": "P10",
+   "cap": 3,
+   "s": "\"Se o gestor ______ o prazo e a equipe ______ no processo a tempo, o relatório sairá na sexta-feira.\"<br>Assinale a opção que completa corretamente as lacunas da frase acima, segundo a norma-padrão.",
+   "o": [
+    "manter – intervir",
+    "mantiver – intervir",
+    "manter – intervier",
+    "mantesse – intervisse",
+    "mantiver – intervier"
+   ],
+   "a": 4,
+   "e": "Depois de 'se', falando de um futuro possível, usa-se o futuro do subjuntivo. 'Manter' segue o verbo 'ter' (se eu tiver, se eu mantiver). 'Intervir' segue o verbo 'vir' (se eu vier, se eu intervier). Um truque é comparar sempre com o verbo de origem.",
+   "x": [
+    "Errada: 'manter' e 'intervir' são infinitivos; o certo é 'mantiver' e 'intervier'.",
+    "Errada: a primeira forma está certa, mas 'intervir' deveria ser 'intervier'.",
+    "Errada: a segunda forma está certa, mas 'manter' deveria ser 'mantiver'.",
+    "Errada: essas formas não existem; o pretérito seria 'mantivesse' e 'interviesse', que não combinam com 'sairá'.",
+    "Correta: 'mantiver' e 'intervier' são as formas do futuro do subjuntivo."
+   ]
+  },
+  {
+   "n": "P11",
+   "cap": 3,
+   "s": "Assinale a frase em que o pronome relativo está empregado de acordo com a norma-padrão.",
+   "o": [
+    "Vivemos um momento onde a informação circula com rapidez.",
+    "O autor cujo o livro citei é servidor da instituição.",
+    "Este é o parecer de cujas conclusões discordo.",
+    "A norma que me referi foi revogada no mês passado.",
+    "A cidade aonde moro tem uma representação regional do órgão."
+   ],
+   "a": 2,
+   "e": "O pronome relativo retoma um termo anterior, e a preposição exigida pelo verbo deve vir antes dele. Quem discorda, discorda de algo; por isso se escreve 'de cujas conclusões discordo'. 'Cujo' indica posse e não aceita artigo depois. 'Onde' serve apenas para lugar.",
+   "x": [
+    "Errada: 'momento' não é lugar físico; o certo é 'em que'.",
+    "Errada: não se usa artigo depois de 'cujo'; o certo é 'cujo livro'.",
+    "Correta: a preposição 'de', exigida por 'discordar', aparece antes de 'cujas', que indica posse.",
+    "Errada: quem se refere, refere-se a algo; o certo é 'a que me referi'.",
+    "Errada: quem mora, mora em um lugar; o certo é 'onde moro', pois 'aonde' é usado com verbos de movimento."
+   ]
+  },
+  {
+   "n": "P12",
+   "cap": 3,
+   "s": "\"À medida que os dados chegam, a equipe atualiza o painel de indicadores.\"<br>A locução \"À medida que\" exprime, no período acima, ideia de",
+   "o": [
+    "causa, e equivale a \"visto que\".",
+    "proporção, e equivale a \"à proporção que\".",
+    "concessão, e equivale a \"conquanto\".",
+    "condição, e equivale a \"contanto que\".",
+    "finalidade, e equivale a \"para que\"."
+   ],
+   "a": 1,
+   "e": "'À medida que' indica que duas ações acontecem juntas e em proporção: conforme os dados chegam, o painel é atualizado. Equivale a 'à proporção que'. Não confunda com 'na medida em que', que costuma indicar causa.",
+   "x": [
+    "Errada: não se trata de causa; 'visto que' não expressa o andamento proporcional.",
+    "Correta: as duas ações avançam juntas, e 'à proporção que' tem o mesmo valor.",
+    "Errada: não há oposição nem obstáculo, que seriam próprios da concessão.",
+    "Errada: a oração não apresenta uma exigência para que a outra aconteça.",
+    "Errada: não há objetivo ou intenção na primeira oração."
+   ]
+  },
+  {
+   "n": "P13",
+   "cap": 4,
+   "s": "Em certos casos, a mudança de posição entre dois vocábulos altera não apenas o sentido da expressão, mas também a classe gramatical de ambos.<br>Assinale a opção em que isso ocorre.",
+   "o": [
+    "um homem grande / um grande homem",
+    "um barbeiro turco / um turco barbeiro",
+    "uma prova difícil / uma difícil prova",
+    "um amigo velho / um velho amigo",
+    "um relatório extenso / um extenso relatório"
+   ],
+   "a": 1,
+   "e": "Em português, o adjetivo e o substantivo podem trocar de papel conforme a posição. Em 'um barbeiro turco', temos um barbeiro (substantivo) que nasceu na Turquia (adjetivo). Em 'um turco barbeiro', temos um turco (substantivo) que dirige mal ou que faz barba (adjetivo). Mudam o sentido e a classe das duas palavras.",
+   "x": [
+    "Errada: muda o sentido (tamanho x importância), mas 'homem' continua substantivo e 'grande' continua adjetivo.",
+    "Correta: 'barbeiro' e 'turco' trocam entre si as funções de substantivo e adjetivo.",
+    "Errada: a ordem muda só a ênfase; as classes continuam as mesmas.",
+    "Errada: o sentido muda (idoso x de longa data), mas 'amigo' segue substantivo e 'velho' segue adjetivo.",
+    "Errada: não muda nem o sentido essencial nem a classe das palavras."
+   ]
+  },
+  {
+   "n": "P14",
+   "cap": 4,
+   "s": "Assinale a opção em que o termo entre colchetes exerce a função de complemento nominal.",
+   "o": [
+    "A análise [dos balanços] durou uma semana.",
+    "A resposta [do servidor] foi rápida.",
+    "O relógio [de parede] parou durante a reunião.",
+    "A paciência [do atendente] impressionou os clientes.",
+    "A sala [do diretor] permanecerá fechada."
+   ],
+   "a": 0,
+   "e": "O complemento nominal completa o sentido de um nome e costuma ser o alvo da ação, ou seja, quem a sofre. O adjunto adnominal apenas caracteriza o nome ou indica quem possui ou pratica. Em 'análise dos balanços', os balanços são analisados, logo são complemento nominal.",
+   "x": [
+    "Correta: 'dos balanços' recebe a ação expressa por 'análise' (os balanços são analisados).",
+    "Errada: o servidor é quem responde (agente); é adjunto adnominal.",
+    "Errada: 'de parede' caracteriza o tipo de relógio; é adjunto adnominal.",
+    "Errada: a paciência pertence ao atendente; é adjunto adnominal.",
+    "Errada: 'do diretor' indica posse; é adjunto adnominal."
+   ]
+  },
+  {
+   "n": "P15",
+   "cap": 4,
+   "s": "\"A procura pelo novo serviço de pagamentos foi tão grande que o sistema saiu do ar por alguns minutos.\"<br>A oração \"que o sistema saiu do ar por alguns minutos\" expressa, em relação à oração anterior, ideia de",
+   "o": [
+    "causa.",
+    "concessão.",
+    "consequência.",
+    "finalidade.",
+    "proporção."
+   ],
+   "a": 2,
+   "e": "Quando aparece 'tão... que', a segunda oração normalmente indica consequência. A grande procura foi a causa, e a queda do sistema foi o resultado. A pergunta é sobre a oração que começa com 'que', por isso a resposta é consequência, e não causa.",
+   "x": [
+    "Errada: a causa está na primeira oração (a grande procura), não na oração com 'que'.",
+    "Errada: não há um obstáculo que é superado.",
+    "Correta: a queda do sistema é o resultado da procura tão grande.",
+    "Errada: ninguém procurou o serviço com o objetivo de derrubar o sistema.",
+    "Errada: não há duas ações que crescem juntas."
+   ]
+  },
+  {
+   "n": "P16",
+   "cap": 4,
+   "s": "\"Embora tenha pouca experiência, a nova coordenadora lidera bem a equipe.\"<br>Assinale a reescrita que <b>altera</b> o sentido original da frase.",
+   "o": [
+    "A nova coordenadora tem pouca experiência, mas lidera bem a equipe.",
+    "Apesar da pouca experiência, a nova coordenadora lidera bem a equipe.",
+    "Ainda que tenha pouca experiência, a nova coordenadora lidera bem a equipe.",
+    "Mesmo tendo pouca experiência, a nova coordenadora lidera bem a equipe.",
+    "A menos que tenha pouca experiência, a nova coordenadora lidera bem a equipe."
+   ],
+   "a": 4,
+   "e": "A frase original é concessiva: a pouca experiência poderia atrapalhar, mas não impede a boa liderança. Quatro reescritas mantêm essa ideia. 'A menos que' significa 'a não ser que' e cria uma condição negativa, mudando completamente o sentido. Atenção: a questão pede a que altera.",
+   "x": [
+    "Errada: não é a resposta, pois 'mas' mantém a oposição entre pouca experiência e boa liderança.",
+    "Errada: não é a resposta, pois 'apesar de' tem o mesmo valor concessivo de 'embora'.",
+    "Errada: não é a resposta, pois 'ainda que' é sinônimo de 'embora'.",
+    "Errada: não é a resposta, pois 'mesmo tendo' é a forma reduzida da concessão.",
+    "Correta: 'a menos que' introduz condição, como se a coordenadora só liderasse bem caso tivesse experiência; o sentido muda."
+   ]
+  },
+  {
+   "n": "P17",
+   "cap": 5,
+   "s": "Assinale a frase inteiramente correta quanto à pontuação.",
+   "o": [
+    "Quem planeja com antecedência, erra menos.",
+    "Depois de uma longa discussão, o grupo aprovou a proposta.",
+    "A diretoria informou, que não haverá expediente.",
+    "Os relatórios entregues ontem, serão analisados.",
+    "O atendente explicou ao cliente, as novas regras."
+   ],
+   "a": 1,
+   "e": "A vírgula não pode separar o sujeito do verbo, nem o verbo do seu complemento. Já um adjunto adverbial longo colocado no começo da frase é separado por vírgula. Antes de marcar, localize o verbo e pergunte quem fez a ação e o que foi feito.",
+   "x": [
+    "Errada: a vírgula separa o sujeito 'Quem planeja com antecedência' do verbo 'erra'.",
+    "Correta: a vírgula isola o adjunto adverbial longo antecipado 'Depois de uma longa discussão'.",
+    "Errada: a vírgula separa o verbo 'informou' do seu complemento, a oração 'que não haverá expediente'.",
+    "Errada: a vírgula separa o sujeito 'Os relatórios entregues ontem' do verbo.",
+    "Errada: a vírgula separa o verbo 'explicou' do objeto 'as novas regras'."
+   ]
+  },
+  {
+   "n": "P18",
+   "cap": 5,
+   "s": "Em uma mensagem, um servidor escreveu: \"O meu irmão Carlos trabalha no Departamento de Meio Circulante.\"<br>Se o autor tivesse escrito \"O meu irmão, Carlos, trabalha no Departamento de Meio Circulante.\", a mudança na pontuação indicaria que",
+   "o": [
+    "o autor tem apenas um irmão.",
+    "o autor tem mais de um irmão.",
+    "\"Carlos\" passou a exercer a função de sujeito da oração.",
+    "a frase ficou incorreta, por separar o sujeito do verbo.",
+    "não houve qualquer alteração de sentido."
+   ],
+   "a": 0,
+   "e": "Sem vírgulas, o nome 'Carlos' especifica de qual irmão se fala, o que sugere que há outros. Com vírgulas, 'Carlos' vira um aposto explicativo: só acrescenta o nome de alguém já identificado. Por isso, entende-se que há apenas um irmão.",
+   "x": [
+    "Correta: o aposto entre vírgulas mostra que 'meu irmão' já basta para identificar a pessoa, pois é o único.",
+    "Errada: essa é a leitura da frase sem vírgulas.",
+    "Errada: o sujeito continua sendo 'O meu irmão'; 'Carlos' é aposto.",
+    "Errada: o aposto intercalado entre duas vírgulas é correto e não separa indevidamente sujeito e verbo.",
+    "Errada: há mudança de sentido, de aposto especificativo para explicativo."
+   ]
+  },
+  {
+   "n": "P19",
+   "cap": 5,
+   "s": "Os provérbios abaixo foram transcritos sem qualquer sinal de pontuação interna. Assinale aquele que deveria apresentar vírgula(s).",
+   "o": [
+    "Quem tem pressa come cru.",
+    "Mais vale um pássaro na mão do que dois voando.",
+    "Deus ajuda quem cedo madruga.",
+    "Amigos amigos negócios à parte.",
+    "Quem espera sempre alcança."
+   ],
+   "a": 3,
+   "e": "Em 'Amigos amigos negócios à parte', há repetição de palavra e um verbo escondido. A pontuação correta seria 'Amigos, amigos; negócios à parte'. Nos demais provérbios, a primeira parte é o sujeito ou completa o verbo, e não se separa por vírgula.",
+   "x": [
+    "Errada: 'Quem tem pressa' é o sujeito de 'come', e não se separa sujeito de verbo.",
+    "Errada: a comparação 'do que dois voando' completa a oração e dispensa vírgula.",
+    "Errada: 'quem cedo madruga' é o complemento de 'ajuda' e não pede vírgula.",
+    "Correta: a frase precisa de vírgula para separar as partes justapostas ('Amigos, amigos; negócios à parte').",
+    "Errada: 'Quem espera' é o sujeito de 'alcança'."
+   ]
+  },
+  {
+   "n": "P20",
+   "cap": 5,
+   "s": "\"O candidato revisou todo o conteúdo programático; está, pois, preparado para a prova.\"<br>Sobre o vocábulo \"pois\" nesse período, assinale a afirmativa correta.",
+   "o": [
+    "Tem valor explicativo e poderia ser substituído por \"porque\", mantidas as vírgulas.",
+    "Exige que o ponto e vírgula seja substituído por dois-pontos.",
+    "Está entre vírgulas facultativas, que poderiam ser retiradas sem prejuízo da correção.",
+    "Tem valor adversativo e equivale a \"contudo\".",
+    "Tem valor conclusivo e poderia ser substituído por \"portanto\", mantidas as vírgulas."
+   ],
+   "a": 4,
+   "e": "A palavra 'pois' muda de valor conforme a posição. Antes do verbo, costuma explicar (equivale a 'porque'). Depois do verbo e entre vírgulas, indica conclusão (equivale a 'portanto'). Em 'está, pois, preparado', ela vem depois do verbo.",
+   "x": [
+    "Errada: depois do verbo, 'pois' não é explicativo e não pode ser trocado por 'porque'.",
+    "Errada: o ponto e vírgula está correto e não precisa virar dois-pontos.",
+    "Errada: as vírgulas em torno do 'pois' conclusivo são obrigatórias.",
+    "Errada: não há oposição; estar preparado é o resultado esperado de revisar tudo.",
+    "Correta: posposto ao verbo, 'pois' é conclusivo e equivale a 'portanto'."
+   ]
+  },
+  {
+   "n": "P21",
+   "cap": 6,
+   "s": "Assinale a frase em que a concordância verbal está de acordo com a norma-padrão da língua.",
+   "o": [
+    "Havia acontecido outros acidentes na mesma rua no ano anterior.",
+    "Para essa receita, deve bastar duas xícaras de farinha de trigo.",
+    "Segundo a previsão meteorológica, farão dias menos frios na próxima semana.",
+    "Espera-se que não se tratem de resultados definitivos da pesquisa.",
+    "Vão terminar ocorrendo novos desabamentos na região serrana."
+   ],
+   "a": 4,
+   "e": "Três regras resolvem a questão: 'haver' com sentido de existir e 'fazer' indicando tempo ficam no singular, e o verbo auxiliar segue a regra do principal. Verbos como 'ocorrer' e 'bastar' concordam normalmente com o sujeito. Em locução com 'se' e preposição, o verbo fica no singular.",
+   "x": [
+    "Errada: aqui o principal é 'acontecer', que tem sujeito plural; o certo é 'Haviam acontecido'.",
+    "Errada: o sujeito é 'duas xícaras', então o certo é 'devem bastar'.",
+    "Errada: 'fazer' indicando tempo ou clima é impessoal; o certo é 'fará dias menos frios'.",
+    "Errada: 'tratar-se de' é impessoal nesse uso; o certo é 'não se trate de resultados'.",
+    "Correta: o sujeito de 'ocorrer' é 'novos desabamentos', por isso o auxiliar 'vão' vai para o plural."
+   ]
+  },
+  {
+   "n": "P22",
+   "cap": 6,
+   "s": "Assinale a frase em que há <b>erro</b> de concordância verbal.",
+   "o": [
+    "Tratam-se de operações sigilosas, segundo informou a assessoria do órgão.",
+    "A maioria dos analistas previram a queda da taxa básica de juros.",
+    "Mais de um candidato pediu a revisão da nota da prova discursiva.",
+    "Cada um dos diretores apresentou seu parecer sobre a proposta.",
+    "Os Estados Unidos anunciaram novas tarifas sobre produtos importados."
+   ],
+   "a": 0,
+   "e": "A questão pede a frase com erro. 'Tratar-se de' tem o 'se' que indetermina o sujeito e vem seguido de preposição, então o verbo fica sempre no singular. As outras frases mostram casos corretos que a FGV gosta de usar como armadilha: 'a maioria de', 'mais de um', 'cada um' e nomes no plural com artigo.",
+   "x": [
+    "Correta: é a frase errada, pois o certo é 'Trata-se de operações sigilosas'.",
+    "Errada: não há erro, pois com 'a maioria dos' o verbo pode ficar no singular ou no plural.",
+    "Errada: não há erro, pois com 'mais de um' o verbo fica, em regra, no singular.",
+    "Errada: não há erro, pois 'cada um' exige o singular.",
+    "Errada: não há erro, pois 'Os Estados Unidos', com artigo no plural, leva o verbo ao plural."
+   ]
+  },
+  {
+   "n": "P23",
+   "cap": 6,
+   "s": "Assinale a frase em que a regência verbal segue a norma-padrão.",
+   "o": [
+    "Todos os servidores devem obedecer ao código de conduta do órgão.",
+    "O novo contrato implica em custos adicionais para a Administração.",
+    "Os técnicos assistiram o treinamento sobre segurança pela manhã.",
+    "Prefiro trabalhar cedo do que sair tarde do escritório.",
+    "O gerente informou aos clientes de que o sistema havia falhado."
+   ],
+   "a": 0,
+   "e": "Regência é a relação entre o verbo e a preposição que ele pede. Quem obedece, obedece a algo. 'Implicar' no sentido de acarretar não usa preposição, 'assistir' no sentido de ver pede 'a' e 'preferir' pede 'uma coisa a outra'. 'Informar' tem um complemento com preposição e outro sem, nunca os dois com.",
+   "x": [
+    "Correta: 'obedecer' exige a preposição 'a', que se une ao artigo em 'ao código'.",
+    "Errada: no sentido de acarretar, o certo é 'implica custos', sem 'em'.",
+    "Errada: no sentido de ver ou participar, o certo é 'assistiram ao treinamento'.",
+    "Errada: o certo é 'Prefiro trabalhar cedo a sair tarde'.",
+    "Errada: há duas preposições; o certo é 'informou aos clientes que' ou 'informou os clientes de que'."
+   ]
+  },
+  {
+   "n": "P24",
+   "cap": 6,
+   "s": "Leia o trecho de um e-mail interno redigido por um técnico:<br>\"Prezados, (1) seguem anexos os relatórios solicitados. (2) Houve atrasos na consolidação dos dados, (3) mas já fazem duas semanas que (4) o sistema voltou a funcionar normalmente. (5) Informo-os de que a reunião foi remarcada para amanhã.\"<br>O segmento que apresenta desvio da norma-padrão é o de número:",
+   "o": [
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5."
+   ],
+   "a": 2,
+   "e": "O verbo 'fazer', quando indica tempo que passou, é impessoal: não tem sujeito e fica no singular. O correto é 'já faz duas semanas'. Os outros trechos estão certos: 'anexos' concorda com 'relatórios', 'houve' fica no singular e 'informo-os de que' respeita a regência.",
+   "x": [
+    "Errada: não há desvio, pois 'anexos' concorda com 'relatórios' e o verbo 'seguem' também.",
+    "Errada: não há desvio, pois 'haver' no sentido de existir ou ocorrer fica no singular.",
+    "Correta: é o trecho com erro; o certo é 'mas já faz duas semanas'.",
+    "Errada: não há desvio, pois 'o sistema voltou a funcionar' está correto e 'a' antes de verbo não tem crase.",
+    "Errada: não há desvio, pois 'informar alguém de algo' é construção correta."
+   ]
+  },
+  {
+   "n": "P25",
+   "cap": 7,
+   "s": "Assinale a frase em que o emprego do acento grave é <b>facultativo</b>.",
+   "o": [
+    "Chegamos à conclusão esperada pela diretoria.",
+    "Refiro-me àquele parecer emitido em março.",
+    "O gerente saiu às pressas do gabinete.",
+    "Enviei a mensagem à minha supervisora.",
+    "À medida que os juros sobem, o crédito encolhe."
+   ],
+   "a": 3,
+   "e": "Crase é a junção da preposição 'a' com o artigo 'a'. Antes de pronome possessivo feminino no singular, o artigo é opcional, e por isso a crase também é. Os outros casos facultativos mais cobrados são antes de nome próprio feminino e depois de 'até'.",
+   "x": [
+    "Errada: a crase é obrigatória, pois 'chegar a' se une ao artigo de 'a conclusão'.",
+    "Errada: é obrigatória, pela fusão da preposição 'a' com o pronome 'aquele'.",
+    "Errada: é obrigatória, pois 'às pressas' é locução adverbial feminina.",
+    "Correta: antes de 'minha', o artigo é opcional; pode-se escrever 'a minha' ou 'à minha'.",
+    "Errada: é obrigatória, pois 'à medida que' é locução conjuntiva feminina."
+   ]
+  },
+  {
+   "n": "P26",
+   "cap": 7,
+   "s": "Assinale a opção que preenche corretamente as lacunas do aviso abaixo.<br>\"___ partir de maio, o atendimento será prestado ___ pessoas cadastradas, das 8h ___ 12h, e não ___ qualquer interessado.\"",
+   "o": [
+    "À – à – as – à",
+    "A – às – às – a",
+    "A – a – às – à",
+    "À – às – as – a",
+    "A – às – as – a"
+   ],
+   "a": 1,
+   "e": "Resolva uma lacuna de cada vez. Antes de verbo ('partir') não há crase. 'Prestado a' mais 'as pessoas' dá 'às'. Hora determinada leva crase ('às 12h'). Antes de palavra indefinida como 'qualquer' não há artigo, logo não há crase.",
+   "x": [
+    "Errada: não há crase antes de verbo nem antes de 'qualquer', e 'às pessoas' e 'às 12h' precisam do acento.",
+    "Correta: a sequência é 'A partir', 'às pessoas', 'às 12h' e 'a qualquer'.",
+    "Errada: diante de 'pessoas' no plural o certo é 'às', e 'qualquer' não admite crase.",
+    "Errada: 'A partir' não tem crase, e 'as 12h' precisa do acento.",
+    "Errada: antes das horas determinadas o certo é 'às 12h'."
+   ]
+  },
+  {
+   "n": "P27",
+   "cap": 7,
+   "s": "Assinale a frase em que há desvio da norma-padrão quanto à colocação pronominal.",
+   "o": [
+    "Realizar-se-á o leilão de títulos na sexta-feira.",
+    "Em se tratando de sigilo bancário, todo cuidado é pouco.",
+    "Aqui, trabalha-se com metas trimestrais.",
+    "Devo-lhe explicar o procedimento de abertura de conta.",
+    "Embora tivesse preparado-se, o candidato não compareceu."
+   ],
+   "a": 4,
+   "e": "A questão pede o erro. Particípio (palavra terminada em -ado ou -ido, como 'preparado') nunca aceita pronome depois dele. Além disso, 'embora' atrai o pronome para antes do verbo. O certo é 'Embora se tivesse preparado'.",
+   "x": [
+    "Errada: não há desvio, pois o verbo no futuro no início da frase pede mesóclise: 'Realizar-se-á'.",
+    "Errada: não há desvio, pois em 'em se tratando' o pronome fica antes do gerúndio.",
+    "Errada: não há desvio, pois a vírgula depois de 'Aqui' permite o pronome depois do verbo.",
+    "Errada: não há desvio, pois em locução com infinitivo o pronome pode ficar ligado ao auxiliar.",
+    "Correta: é a frase com desvio, pois não existe ênclise ao particípio; o certo é 'Embora se tivesse preparado'."
+   ]
+  },
+  {
+   "n": "P28",
+   "cap": 8,
+   "s": "\"São numerosos os erros que nos leva a cometer a pressa.\"<br>A frase está correta, mas sua organização prejudica a clareza. Assinale a reescrita que a torna mais clara, mantendo o sentido original.",
+   "o": [
+    "São numerosos os erros que nos levam a cometer a pressa.",
+    "A pressa é numerosa nos erros que leva a cometer.",
+    "São numerosos os erros que a pressa nos leva a cometer.",
+    "Numerosas são as pressas que nos levam a cometer erros.",
+    "Os erros, que são numerosos, levam-nos à pressa."
+   ],
+   "a": 2,
+   "e": "A frase original está invertida: quem leva a cometer erros é 'a pressa', que aparece só no final. Para ficar clara, basta colocar o sujeito antes do verbo. O verbo 'leva' continua no singular, pois concorda com 'a pressa'.",
+   "x": [
+    "Errada: com 'levam', os erros passam a levar a cometer a pressa, o que inverte o sentido.",
+    "Errada: dizer que a pressa é numerosa não faz sentido e muda a informação.",
+    "Correta: o sujeito 'a pressa' vem antes do verbo, e fica claro que ela nos leva a cometer muitos erros.",
+    "Errada: passa a haver várias 'pressas', e a ênfase numerosa sai dos erros.",
+    "Errada: inverte causa e efeito, pois são os erros que levariam à pressa."
+   ]
+  },
+  {
+   "n": "P29",
+   "cap": 8,
+   "s": "Assinale a opção em que a passagem da voz ativa para a voz passiva está correta.",
+   "o": [
+    "O setor analisou os pedidos. / Os pedidos são analisados pelo setor.",
+    "O setor analisará os pedidos. / Os pedidos seriam analisados pelo setor.",
+    "O setor vinha analisando os pedidos. / Os pedidos vinham sendo analisados pelo setor.",
+    "Analisaram-se os pedidos. / Foi analisado os pedidos.",
+    "O setor tinha analisado os pedidos. / Os pedidos foram analisados pelo setor."
+   ],
+   "a": 2,
+   "e": "Na passiva, o objeto da ativa ('os pedidos') vira sujeito, e o verbo 'ser' entra no mesmo tempo da locução original. 'Vinha analisando' vira 'vinham sendo analisados'. Repare que o tempo verbal e a ideia de continuidade precisam ser mantidos.",
+   "x": [
+    "Errada: muda o tempo; 'analisou' deve virar 'foram analisados'.",
+    "Errada: muda o tempo; 'analisará' deve virar 'serão analisados'.",
+    "Correta: mantém o pretérito imperfeito e o gerúndio, com concordância no plural.",
+    "Errada: há erro de concordância; o certo é 'Foram analisados os pedidos'.",
+    "Errada: perde o tempo composto; o certo é 'Os pedidos tinham sido analisados pelo setor'."
+   ]
+  },
+  {
+   "n": "P30",
+   "cap": 8,
+   "s": "O gerente disse: \"Entregarei hoje os documentos que recebi.\"<br>Assinale a passagem correta dessa frase para o discurso indireto.",
+   "o": [
+    "O gerente disse que entregaria naquele dia os documentos que recebera.",
+    "O gerente disse que entregará hoje os documentos que recebi.",
+    "O gerente disse que entregava hoje os documentos que receberia.",
+    "O gerente disse que entregasse naquele dia os documentos que recebesse.",
+    "O gerente disse que entregarei os documentos que recebera."
+   ],
+   "a": 0,
+   "e": "No discurso indireto, contamos com nossas palavras o que alguém disse. Com o verbo 'disse' no passado, os tempos recuam: o futuro 'entregarei' vira 'entregaria', e 'recebi' vira 'recebera'. A pessoa passa para a terceira e 'hoje' vira 'naquele dia'.",
+   "x": [
+    "Correta: ajusta os dois tempos verbais, a pessoa e a expressão de tempo.",
+    "Errada: mantém 'entregará' e 'hoje' sem ajuste, e 'recebi' passa a se referir a quem está contando.",
+    "Errada: 'receberia' coloca no futuro um recebimento que já havia acontecido.",
+    "Errada: o subjuntivo 'entregasse' transforma a afirmação em ordem ou pedido.",
+    "Errada: 'entregarei' continua em primeira pessoa; o certo é 'entregaria'."
+   ]
+  }
+ ]
+}

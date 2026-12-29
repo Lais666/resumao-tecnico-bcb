@@ -1,0 +1,306 @@
+{
+ "id": "t2",
+ "n": "Raciocínio Lógico-Matemático",
+ "c": [
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "O que não é proposição?",
+   "a": "Perguntas, ordens, exclamações, desejos, sentenças abertas (como x + 3 = 10) e paradoxos. Proposição é frase declarativa que só pode ser verdadeira ou falsa."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Quando os conectivos E, OU e SE E SOMENTE SE são verdadeiros?",
+   "a": "E: só quando as duas são V. OU: falso só quando as duas são F. SE E SOMENTE SE: verdadeiro quando os valores são iguais."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Em que único caso a condicional p → q é falsa?",
+   "a": "Quando p é verdadeira e q é falsa (V → F). Pegadinha: com antecedente falso, a condicional é verdadeira, mesmo que pareça absurda."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Qual a diferença entre tautologia, contradição e contingência? Quantas linhas tem a tabela-verdade?",
+   "a": "Tautologia só dá V, contradição só dá F e contingência dá V e F. A tabela tem 2^n linhas, sendo n o número de letras diferentes."
+  },
+  {
+   "cap": 1,
+   "item": "2",
+   "q": "Quais são as duas principais equivalentes de p → q?",
+   "a": "A contrapositiva (se não q, então não p) e a forma não p ou q. Pegadinha: a recíproca (q → p) e a inversa (não p → não q) não são equivalentes."
+  },
+  {
+   "cap": 1,
+   "item": "2",
+   "q": "Pelas Leis de De Morgan, como negar p e q, e p ou q?",
+   "a": "Nega-se cada parte e troca-se o conectivo: não (p e q) = não p ou não q; não (p ou q) = não p e não q. Pegadinha: negar as partes sem trocar o conectivo."
+  },
+  {
+   "cap": 1,
+   "item": "2",
+   "q": "Como negar a condicional e a bicondicional?",
+   "a": "A negação de p → q é p e não q (mantém a primeira e nega a segunda). A de p se e somente se q é ou p ou q. Pegadinha: negação de \"se\" nunca é outro \"se\"."
+  },
+  {
+   "cap": 1,
+   "item": "2",
+   "q": "Como negar \"todo A é B\", \"nenhum A é B\" e \"algum A é B\"?",
+   "a": "Todo: algum A não é B. Nenhum: algum A é B. Algum: nenhum A é B. Pegadinha: \"nenhum\" não é a negação de \"todo\"."
+  },
+  {
+   "cap": 1,
+   "item": "2",
+   "q": "O que significam \"p somente se q\", condição suficiente e condição necessária?",
+   "a": "\"p somente se q\" é p → q: p é suficiente para q, e q é necessária para p. Pegadinha: a FGV inverte a seta no \"somente se\"."
+  },
+  {
+   "cap": 2,
+   "item": "3",
+   "q": "Quando um argumento é válido? Validade é o mesmo que verdade?",
+   "a": "É válido quando, sendo as premissas verdadeiras, a conclusão é obrigatoriamente verdadeira. Validade é da forma, verdade é das frases; sólido é o argumento válido com premissas verdadeiras."
+  },
+  {
+   "cap": 2,
+   "item": "3",
+   "q": "Quais são o modus ponens, o modus tollens e as duas falácias preferidas da FGV?",
+   "a": "Ponens: p → q e p, logo q. Tollens: p → q e não q, logo não p. Falácias: afirmar o consequente (q, logo p) e negar o antecedente (não p, logo não q)."
+  },
+  {
+   "cap": 2,
+   "item": "3",
+   "q": "Nos diagramas lógicos, quais quantificadores podem ser invertidos?",
+   "a": "\"Algum\" e \"nenhum\" podem ser invertidos; \"todo\" e \"algum não\" não podem. \"Somente os B são A\" significa \"todo A é B\"."
+  },
+  {
+   "cap": 2,
+   "item": "3",
+   "q": "O que se conclui de \"nenhum C é A\" e \"algum A é B\"?",
+   "a": "Conclui-se que algum B não é C. Pegadinha: já \"todo A é B\" com \"algum B é C\" não permite concluir nada."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Como achar o termo de posição n numa sequência que se repete com período L?",
+   "a": "Divida n por L e use o resto para localizar o termo no ciclo. Pegadinha: resto zero indica o último termo do bloco, não o primeiro."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Como o dia da semana avança entre datas e anos? Que dia é 1º/01/2027?",
+   "a": "Após n dias, avance o resto de n por 7. De um ano para outro, avança 1 se comum e 2 se bissexto (2028 é). 1º/01/2027 é sexta-feira."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Numa fila, como achar o total contando dos dois lados? E \"k pessoas entre duas\"?",
+   "a": "Se a pessoa é a p-ésima de um lado e a q-ésima do outro, total = p + q − 1. Com k pessoas entre duas, as posições diferem em k + 1."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "No dado comum, quanto somam faces opostas? Quanto está escondido numa pilha?",
+   "a": "Opostas somam 7 e o total é 21. Numa pilha de n dados, as faces horizontais escondidas somam 7n − face do topo. Pegadinha: só use o 7 se o dado for comum."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Quantos palitos formam n quadrados, triângulos ou hexágonos em fila?",
+   "a": "Quadrados: 3n + 1. Triângulos: 2n + 1. Hexágonos: 5n + 1. Pegadinha: não contar duas vezes o lado compartilhado."
+  },
+  {
+   "cap": 3,
+   "item": "5",
+   "q": "Nos princípios de contagem, quando multiplicar e quando somar?",
+   "a": "Etapas em sequência (E) multiplicam; caminhos alternativos (OU) somam. Em \"pelo menos um\", calcule o total menos os casos sem nenhum."
+  },
+  {
+   "cap": 3,
+   "item": "5",
+   "q": "Como diferenciar arranjo de combinação? Qual a fórmula da combinação?",
+   "a": "No arranjo a ordem importa (cargos, senha); na combinação não (comissão). C(n,p) = A(n,p) / p!. Troque dois escolhidos: se mudou o resultado, é arranjo."
+  },
+  {
+   "cap": 3,
+   "item": "5",
+   "q": "Quais as fórmulas de permutação com repetição e circular?",
+   "a": "Com repetição: n! / (a!·b!...), dividindo pelo fatorial de cada repetição. Circular: (n − 1)!. Elementos juntos viram um bloco, multiplicado pela ordem interna."
+  },
+  {
+   "cap": 3,
+   "item": "5",
+   "q": "Como calcular probabilidade, complementar, união e probabilidade condicional?",
+   "a": "P = favoráveis / possíveis; complementar = 1 − P; P(A ou B) = P(A) + P(B) − P(A e B). \"Sabendo que\" reduz o espaço amostral ao grupo informado."
+  },
+  {
+   "cap": 3,
+   "item": "6",
+   "q": "Qual a fórmula da união de três conjuntos e como preencher o Venn?",
+   "a": "Soma dos três, menos as interseções duplas, mais a tripla. Preencha de dentro para fora. Pegadinha: \"apenas A e B\" não inclui o centro."
+  },
+  {
+   "cap": 3,
+   "item": "6",
+   "q": "Como se calcula a mediana e a moda?",
+   "a": "Ordene os dados: mediana é o termo central, ou a média dos dois centrais se n for par. Moda é o valor mais frequente. Pegadinha: responder a moda com a frequência."
+  },
+  {
+   "cap": 3,
+   "item": "6",
+   "q": "Como juntar médias de grupos e qual média usar na velocidade de ida e volta?",
+   "a": "Use as somas (média × n) ou a média ponderada, nunca a média das médias. Em ida e volta com distâncias iguais, use a harmônica: 2ab / (a + b)."
+  },
+  {
+   "cap": 3,
+   "item": "6",
+   "q": "O que acontece com a dispersão ao somar ou multiplicar todos os dados por k?",
+   "a": "Somando k, desvio padrão e variância não mudam. Multiplicando por k positivo, o desvio padrão é multiplicado por k e a variância por k². Desvio padrão = raiz da variância."
+  },
+  {
+   "cap": 3,
+   "item": "6",
+   "q": "Qual a diferença entre variação percentual e pontos percentuais?",
+   "a": "Ponto percentual é a diferença entre taxas; variação percentual divide essa diferença pelo valor inicial. De 4% para 5%: +1 ponto percentual e +25%."
+  },
+  {
+   "cap": 4,
+   "item": "7.1",
+   "q": "Quais as fórmulas do montante em juros simples e compostos?",
+   "a": "Simples: M = C·(1 + i·n). Composto: M = C·(1 + i)^n. Com prazo menor que um período, o simples rende mais; maior que um, o composto."
+  },
+  {
+   "cap": 4,
+   "item": "7.1",
+   "q": "Como obter a taxa efetiva de uma taxa nominal como 24% ao ano com capitalização bimestral?",
+   "a": "Primeiro divida pelo número de capitalizações (24% / 6 = 4% ao bimestre), depois capitalize: (1,04)^6 − 1. Pegadinha: tratar a nominal como efetiva."
+  },
+  {
+   "cap": 4,
+   "item": "7.1",
+   "q": "O que são taxas equivalentes em juros compostos?",
+   "a": "São as que geram o mesmo montante no mesmo prazo: 1 + ia = (1 + is)^2 = (1 + it)^4 = (1 + im)^12. Em juros simples, taxas proporcionais são equivalentes."
+  },
+  {
+   "cap": 4,
+   "item": "7.1",
+   "q": "Qual a diferença entre as convenções linear e exponencial no prazo fracionário?",
+   "a": "Exponencial: C·(1 + i)^(k + f). Linear: C·(1 + i)^k·(1 + i·f), que dá montante maior. Sem menção à linear, use a exponencial."
+  },
+  {
+   "cap": 4,
+   "item": "7.1",
+   "q": "O que muda na escolha da data focal entre juros compostos e simples?",
+   "a": "Nos compostos, qualquer data focal dá a mesma equivalência. Nos simples, o resultado depende da data: use exatamente a informada no enunciado."
+  },
+  {
+   "cap": 4,
+   "item": "7.2",
+   "q": "Como calcular o desconto simples comercial (por fora) e racional (por dentro)?",
+   "a": "Comercial: D = N·i·n e A = N·(1 − i·n). Racional: A = N / (1 + i·n). Comercial é maior: Dc = Dr·(1 + i·n). O bancário é o comercial mais despesas sobre N."
+  },
+  {
+   "cap": 4,
+   "item": "7.2",
+   "q": "Como calcular a taxa efetiva no desconto comercial simples?",
+   "a": "i efetiva = i / (1 − i·n), maior que a taxa de desconto. Pegadinha: no desconto racional, a própria taxa de desconto já é a efetiva."
+  },
+  {
+   "cap": 4,
+   "item": "7.2",
+   "q": "Quais as fórmulas do desconto composto por fora e por dentro?",
+   "a": "Por fora: A = N·(1 − i)^n. Por dentro: A = N / (1 + i)^n. Pegadinha: não trocar o fator (1 − i)^n por 1 / (1 + i)^n."
+  },
+  {
+   "cap": 5,
+   "item": "7.3",
+   "q": "Como se calcula o valor presente das séries postecipada e antecipada?",
+   "a": "Postecipada (1ª um período depois): VP = PMT·a(n,i), com a(n,i) = [(1+i)^n − 1] / [i·(1+i)^n]. Antecipada (1ª no ato): multiplique por (1 + i)."
+  },
+  {
+   "cap": 5,
+   "item": "7.3",
+   "q": "Como tratar uma série diferida com a primeira parcela na data k, e uma perpetuidade?",
+   "a": "Diferida: VP = PMT·a(n,i) / (1+i)^(k − 1). Perpetuidade postecipada: VP = PMT / i (some PMT se a primeira for hoje). Pegadinha: descontar k períodos em vez de k − 1."
+  },
+  {
+   "cap": 5,
+   "item": "7.3",
+   "q": "Qual o valor futuro de uma série postecipada e como achar o prazo?",
+   "a": "VF = PMT·[(1+i)^n − 1] / i, na data do último pagamento; um período depois, multiplique por (1 + i). Para o prazo: (1+i)^n = 1 + VF·i / PMT."
+  },
+  {
+   "cap": 5,
+   "item": "7.4",
+   "q": "No SAC, o que é constante e como calcular a prestação?",
+   "a": "A amortização é constante: A = VP / n. Prestação = A + juros sobre o saldo anterior, caindo em progressão aritmética. Pegadinha: VP / n como prestação é isca."
+  },
+  {
+   "cap": 5,
+   "item": "7.4",
+   "q": "Na Tabela Price, como se comportam prestação, juros e amortização?",
+   "a": "Prestação constante (PMT = VP / a(n,i)), juros decrescentes e amortização crescente em progressão geométrica de razão (1 + i). Saldo: PMT·a(n − k, i)."
+  },
+  {
+   "cap": 5,
+   "item": "7.4",
+   "q": "O que é o SAM e como se comparam as primeiras e últimas prestações dos sistemas?",
+   "a": "SAM é a média das prestações do SAC e da Price. Primeira: SAC > SAM > Price. Última: Price > SAM > SAC. Total de juros: SAC < SAM < Price."
+  },
+  {
+   "cap": 5,
+   "item": "7.4",
+   "q": "Em qualquer sistema de amortização, como se calculam juros, prestação e saldo na carência?",
+   "a": "Juros da prestação k = i × saldo após k − 1 prestações; prestação = juros + amortização. Com juros capitalizados na carência, o saldo vira VP·(1+i)^m."
+  },
+  {
+   "cap": 6,
+   "item": "7.5",
+   "q": "O que é o VPL e quando aceitar o projeto?",
+   "a": "VPL = soma dos fluxos descontados pela TMA menos o investimento. Positivo: viável; zero: indiferente (rende a TMA); negativo: inviável."
+  },
+  {
+   "cap": 6,
+   "item": "7.5",
+   "q": "O que é a TIR e quais suas limitações?",
+   "a": "É a taxa que zera o VPL; aceita-se se TIR > TMA. Pode haver várias ou nenhuma, ignora a escala e não depende da TMA. Entre excludentes, vale o maior VPL."
+  },
+  {
+   "cap": 6,
+   "item": "7.5",
+   "q": "Qual a diferença entre payback simples e descontado?",
+   "a": "O simples mede o tempo de recuperação sem desconto; o descontado usa fluxos a valor presente e, com taxa positiva, demora mais. Ambos ignoram fluxos posteriores."
+  },
+  {
+   "cap": 6,
+   "item": "7.5",
+   "q": "Como comparar projetos independentes, excludentes, de vidas diferentes ou com cenários incertos?",
+   "a": "Independentes: todos com VPL > 0. Excludentes: maior VPL, não maior TIR. Vidas diferentes: VAUE. Com probabilidades: VPL esperado = soma de probabilidade × VPL."
+  },
+  {
+   "cap": 6,
+   "item": "7.6",
+   "q": "Como calcular a taxa real pela equação de Fisher?",
+   "a": "(1 + aparente) = (1 + real)·(1 + inflação), no mesmo período. O imposto incide antes, só sobre o rendimento. Pegadinha: nunca subtraia a inflação."
+  },
+  {
+   "cap": 6,
+   "item": "7.6",
+   "q": "Como acumular inflações e calcular a perda de poder de compra?",
+   "a": "Multiplique os fatores (10% e 10% = 21%). Perda de poder de compra = I / (1 + I): inflação de 25% reduz o poder de compra em 20%, não em 25%."
+  },
+  {
+   "cap": 6,
+   "item": "7.6",
+   "q": "Pela Lei 10.192/2001, qual o prazo mínimo para reajuste por índice de preços?",
+   "a": "Um ano. Reajuste ou correção por índice com periodicidade inferior é nulo (art. 2º, § 1º). Pegadinha: aceitar reajuste semestral ou trimestral."
+  },
+  {
+   "cap": 6,
+   "item": "7.6",
+   "q": "Como calcular o custo efetivo de um empréstimo e o que entra no CET?",
+   "a": "Custo efetivo = total pago / valor líquido recebido − 1 (num período). O CET (Res. CMN 4.881/2020) inclui juros, tarifas, tributos e seguros; índices variáveis ficam fora (art. 5º)."
+  }
+ ]
+}

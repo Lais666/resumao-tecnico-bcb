@@ -1,0 +1,366 @@
+{
+"id": "t9",
+"n": "Gestão Orçamentária e Financeira",
+"c": [
+{
+"cap": 1,
+"item": "1",
+"q": "Qual a diferença entre gestão orçamentária e gestão financeira?",
+"a": "Orçamentária cuida das autorizações (crédito, dotação), ligada à SOF; financeira cuida do dinheiro (cota, repasse), ligada à STN. Pegadinha: ter crédito não é ter dinheiro, e ter dinheiro não autoriza gastar."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Quais as três dimensões do orçamento público como instrumento?",
+"a": "Planejamento (prioridades e metas), gestão (execução e resultados) e controle (limites e fiscalização). O orçamento é a lei que prevê receitas e fixa despesas para um exercício."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Qual o órgão central da administração financeira federal e onde fica a Conta Única?",
+"a": "O órgão central é a STN. A Conta Única fica no Banco Central (CF, art. 164, § 3º), mas é gerida pela STN. Pegadinha: a SOF não é o órgão central financeiro e o BC é apenas órgão setorial."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Quais autonomias a LC 179/2021 confere ao Banco Central?",
+"a": "Técnica, operacional, administrativa e financeira. O BC é autarquia de natureza especial, sem vinculação a Ministério, sem tutela e sem subordinação. Pegadinha: não há autonomia orçamentária na lei."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Qual o objetivo fundamental do Banco Central na LC 179/2021?",
+"a": "Assegurar a estabilidade de preços. Sem prejuízo dele, zelar pela estabilidade e eficiência do sistema financeiro, suavizar flutuações da atividade e fomentar o pleno emprego. Pegadinha: é fomentar, não garantir, o emprego; o CMN fixa as metas."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Quais as regras de mandato e de exoneração por desempenho da diretoria do BC?",
+"a": "São 9 membros, aprovados pelo Senado, com mandato de 4 anos e 1 recondução; o do Presidente do BC começa em 1º/1 do 3º ano do mandato presidencial. Exoneração por desempenho: CMN propõe, Senado aprova por maioria absoluta."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "Quais despesas do BC vão no OGU e quem as aprova?",
+"a": "Pessoal, custeio administrativo (com benefícios) e investimentos (LRF, art. 5º, § 6º), nos Orçamentos Fiscal e da Seguridade, aprovados pelo Congresso. Pegadinha: investimento do BC não entra no orçamento de investimento das estatais."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "O que integra o orçamento de autoridade monetária (OAM) e quem o aprova?",
+"a": "Todas as receitas do BC e as despesas das políticas monetária e cambial, além do meio circulante (só despesa). É aprovado pelo CMN, submetido na 1ª quinzena de agosto. Pegadinha: não vai ao Congresso."
+},
+{
+"cap": 1,
+"item": "1",
+"q": "No OAM, como se tratam despesas primárias e financeiras, e quem remaneja?",
+"a": "Primárias exigem empenho prévio; financeiras são estimativas por competência e independem de dotação. O BC remaneja até 30%; acima disso ou com aumento do total, só o CMN."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "O que o PPA estabelece e qual sua vigência?",
+"a": "Diretrizes, objetivos e metas, de forma regionalizada, para despesas de capital, delas decorrentes e programas continuados. Vigora do 2º ano do mandato ao 1º ano do seguinte. Pegadinha: \"regionalizada\" é do PPA, não da LDO."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "O que cabe à LDO?",
+"a": "Definir metas e prioridades, metas fiscais, orientar a LOA, tratar de alterações tributárias e da política das agências de fomento. Traz o Anexo de Metas Fiscais e o Anexo de Riscos Fiscais (LRF, art. 4º)."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "Quais os prazos federais de envio e devolução de PPA, LDO e LOA?",
+"a": "LDO: envio até 15/4 e devolução até 17/7. PPA e LOA: envio até 31/8 e devolução até 22/12 (ADCT, art. 35, § 2º). Pegadinha: a banca troca os prazos da LDO com os da LOA."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "Quais são os três orçamentos da LOA?",
+"a": "Fiscal, de investimento das estatais e da seguridade social. A LOA prevê a receita e fixa a despesa. Pegadinha: três orçamentos na mesma lei não ferem a unidade, e não existe orçamento monetário na LOA."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "Diferencie universalidade, unidade e orçamento bruto.",
+"a": "Universalidade: todas as receitas e despesas. Unidade: uma só lei orçamentária por ente e exercício. Orçamento bruto: valores sem deduções. Pegadinha: receita registrada pelo valor líquido fere o orçamento bruto, não a universalidade."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "Quais as exceções ao princípio da exclusividade?",
+"a": "A LOA pode autorizar a abertura de créditos suplementares e a contratação de operações de crédito, inclusive ARO. Pegadinha: autorização para crédito especial na LOA não é permitida."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "Quais as etapas do ciclo orçamentário?",
+"a": "Elaboração (Executivo), discussão e aprovação (Legislativo, com CMO, emendas, sanção ou veto), execução e controle e avaliação. Pegadinha: o ciclo é maior que o exercício financeiro."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "Diferencie os créditos suplementar, especial e extraordinário.",
+"a": "Suplementar reforça dotação existente; especial cria despesa sem dotação específica; extraordinário atende despesa imprevisível e urgente, por medida provisória na União. Pegadinha: despesa apenas imprevista não justifica crédito extraordinário."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "Como se calculam o superávit financeiro e o excesso de arrecadação disponíveis para créditos adicionais?",
+"a": "Superávit financeiro (AF - PF) do balanço patrimonial anterior, deduzidos os créditos reabertos; excesso de arrecadação, deduzidos os extraordinários do exercício (Lei 4.320, art. 43). Pegadinha: só especial e extraordinário dos últimos 4 meses são reabertos, até o saldo."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "Como se distinguem contingenciamento e bloqueio, e o que é despesa obrigatória?",
+"a": "Contingenciamento ocorre quando a receita ameaça a meta (LRF, art. 9º); bloqueio, quando a despesa supera o limite da LC 200/2023. Obrigatórias decorrem da CF ou de lei e não são contingenciadas; discricionárias admitem escolha."
+},
+{
+"cap": 2,
+"item": "2",
+"q": "O que distingue o orçamento-programa do orçamento tradicional?",
+"a": "O orçamento-programa liga o gasto a programas, objetivos, metas e indicadores, com foco em resultados. O tradicional foca os meios e os objetos de gasto. Na despesa, correntes são GND 1 a 3 e capital, GND 4 a 6."
+},
+{
+"cap": 3,
+"item": "3",
+"q": "Qual o prazo para a programação financeira e o cronograma de desembolso?",
+"a": "Até 30 dias após a publicação dos orçamentos, o Executivo estabelece a programação financeira e o cronograma mensal de desembolso (LRF, art. 8º). Pegadinha: o cronograma da LRF é mensal, não trimestral."
+},
+{
+"cap": 3,
+"item": "3",
+"q": "Diferencie provisão, destaque, cota, repasse e sub-repasse.",
+"a": "Crédito: provisão (interna) e destaque (externa). Dinheiro: cota (STN para órgão setorial), repasse (externo) e sub-repasse (interno). Pegadinha: descentralização para autarquia vinculada é externa e não altera a LOA."
+},
+{
+"cap": 3,
+"item": "3",
+"q": "Quais os três estágios da execução da despesa, em ordem?",
+"a": "Empenho (cria a obrigação, art. 58), liquidação (verifica o direito do credor, art. 63) e pagamento, só após regular liquidação (art. 62). Pegadinha: o empenho é sempre prévio (art. 60); dispensa-se apenas a nota de empenho, e na urgência ele é contemporâneo."
+},
+{
+"cap": 3,
+"item": "3",
+"q": "Quando usar empenho ordinário, estimativo ou global?",
+"a": "Ordinário: valor certo e pagamento único. Estimativo: valor não determinável, como energia e água. Global: valor certo pago em parcelas, como aluguel. Pegadinha: energia é estimativo, não global."
+},
+{
+"cap": 3,
+"item": "3",
+"q": "Diferencie restos a pagar processados e não processados.",
+"a": "São despesas empenhadas e não pagas até 31/12. Processados já foram liquidados (L - P); não processados não foram (E - L). O pagamento no ano seguinte é extraorçamentário."
+},
+{
+"cap": 3,
+"item": "3",
+"q": "O que ocorre com restos a pagar não processados não liquidados em 30 de junho do 2º ano?",
+"a": "São bloqueados. Podem ser desbloqueados até 31/12 se a execução tiver começado; os desbloqueados são cancelados em 31/12 do ano seguinte ao bloqueio. Pegadinha: 30 de junho é bloqueio, não cancelamento."
+},
+{
+"cap": 3,
+"item": "3",
+"q": "Quais as três hipóteses de despesas de exercícios anteriores (DEA)?",
+"a": "Despesas não processadas na época própria, restos a pagar com prescrição interrompida e compromissos reconhecidos após o encerramento (Lei 4.320, art. 37). Exige novo empenho, despesa orçamentária, elemento 92."
+},
+{
+"cap": 3,
+"item": "3",
+"q": "A quem é vedado conceder suprimento de fundos?",
+"a": "A responsável por dois suprimentos, a quem guarda o material (salvo se não houver outro servidor), a quem não prestou contas no prazo e a servidor em alcance. Pegadinha: ter um suprimento não impede."
+},
+{
+"cap": 3,
+"item": "3",
+"q": "Quais as hipóteses, limites e prazo de comprovação do suprimento de fundos?",
+"a": "Despesas eventuais de pronto pagamento, sigilosas e de pequeno vulto, sempre com empenho prévio. Limites: 50% (concessão) e 5% (pequeno vulto) do art. 75 da Lei 14.133. Aplicado até 31/12, comprova-se até 15/1."
+},
+{
+"cap": 4,
+"item": "4",
+"q": "Diferencie despesa de custeio e investimento na Lei 4.320.",
+"a": "Custeio mantém serviços existentes, inclusive conservação e adaptação de imóveis. Investimento abrange planejamento e execução de obras, equipamentos e material permanente (art. 12). Pegadinha: conservar prédio é custeio."
+},
+{
+"cap": 4,
+"item": "4",
+"q": "Qual a ordem dos documentos no planejamento da contratação?",
+"a": "DFD, PCA, ETP, TR, estimativa de preços, edital e contrato. Pegadinha: quem fundamenta o PCA é o DFD, não o ETP."
+},
+{
+"cap": 4,
+"item": "4",
+"q": "O que é o PCA e é obrigatório elaborá-lo?",
+"a": "Plano anual que consolida as demandas do ano seguinte (Lei 14.133, art. 12, VII). A lei diz que os órgãos \"poderão\" elaborá-lo; feito, deve ser divulgado e observado. Aprovação até a 1ª quinzena de maio."
+},
+{
+"cap": 4,
+"item": "4",
+"q": "Quais elementos são sempre obrigatórios no ETP?",
+"a": "Necessidade, quantidades, estimativa de valor, justificativa do parcelamento e conclusão (art. 18, § 2º: incisos I, IV, VI, VIII e XIII). O ETP é a primeira etapa e busca a melhor solução."
+},
+{
+"cap": 4,
+"item": "4",
+"q": "O que diferencia o Termo de Referência, quanto a execução e gestão do contrato?",
+"a": "O TR serve a bens e serviços. O modelo de execução diz como a empresa produzirá os resultados; o modelo de gestão, como o órgão acompanhará e fiscalizará. Traz ainda critérios de medição e pagamento."
+},
+{
+"cap": 4,
+"item": "4",
+"q": "Quais as regras da pesquisa direta com fornecedores e do cálculo do preço estimado?",
+"a": "No mínimo 3 fornecedores, orçamentos de até 6 meses antes do edital e justificativa da escolha. Usa-se média, mediana ou menor valor, descartados preços inexequíveis, inconsistentes e excessivos. Pegadinha: nunca o maior."
+},
+{
+"cap": 4,
+"item": "4",
+"q": "Quanto duram os contratos de serviços contínuos e quais os limites de alteração unilateral?",
+"a": "Até 5 anos, prorrogáveis até 10. Acréscimos e supressões unilaterais de até 25%; acréscimo de até 50% só em reforma de edifício ou equipamento. Pegadinha: os 50% não valem para supressão."
+},
+{
+"cap": 4,
+"item": "4",
+"q": "Diferencie reajuste, repactuação e revisão.",
+"a": "Reajuste: índice, 1 ano do orçamento estimado, por apostila. Repactuação: mão de obra, por planilha, 1 ano da proposta ou convenção, por apostila. Revisão: fato extraordinário, sem interregno, por aditivo. Pegadinha: convenção coletiva é repactuação."
+},
+{
+"cap": 4,
+"item": "4",
+"q": "Se há divergência em parte da nota fiscal, o que a Administração faz?",
+"a": "Paga no prazo a parcela incontroversa (art. 143) e trata a parte controvertida. Certidão vencida não autoriza, por si só, reter pagamento: notifica-se a contratada. Glosa não é sanção."
+},
+{
+"cap": 4,
+"item": "4",
+"q": "Como se calculam o saldo contratual, o saldo de empenho e o saldo a pagar?",
+"a": "Contratual = contrato - executado; empenho = empenhado - liquidado; a pagar = liquidado - pago. Pegadinha: saldo contratual não garante orçamento; reforça-se o empenho antes de executar."
+},
+{
+"cap": 5,
+"item": "5",
+"q": "Quais os quatro sistemas contábeis clássicos?",
+"a": "Orçamentário (autorização e execução), financeiro (entradas e saídas de dinheiro), patrimonial (bens, direitos, obrigações e variações) e de compensação (atos potenciais). No PCASP há três naturezas: patrimonial, orçamentária e de controle."
+},
+{
+"cap": 5,
+"item": "5",
+"q": "Quais os regimes orçamentário e patrimonial na contabilidade pública?",
+"a": "Orçamentário: receita arrecadada e despesa legalmente empenhada (Lei 4.320, art. 35). Patrimonial: competência, pelo fato gerador. Pegadinha: não são receitas lançadas nem despesas pagas."
+},
+{
+"cap": 5,
+"item": "5",
+"q": "Diferencie variação patrimonial quantitativa e qualitativa.",
+"a": "A quantitativa altera o patrimônio líquido (VPA aumenta, VPD diminui); a qualitativa apenas troca elementos. Pegadinha: compra de veículo e operação de crédito são permutativas, não VPD nem VPA."
+},
+{
+"cap": 5,
+"item": "5",
+"q": "Como os estágios da despesa afetam o patrimônio?",
+"a": "O empenho só atinge orçamento e controle, sem gerar passivo. A liquidação, em regra, registra VPD e passivo; o pagamento baixa o passivo. Pegadinha: a VPD pode vir antes (13º) ou depois (suprimento de fundos)."
+},
+{
+"cap": 5,
+"item": "5",
+"q": "Quando começa a depreciação e como se calcula pelas cotas constantes?",
+"a": "Começa quando o bem está disponível para uso e não para com ociosidade. Quota anual = (custo - valor residual) / vida útil. Pegadinha: terreno e bem cultural não se depreciam."
+},
+{
+"cap": 5,
+"item": "5",
+"q": "Diferencie depreciação, amortização e exaustão.",
+"a": "Depreciação: bens tangíveis. Amortização: intangíveis com vida útil definida, como software. Exaustão: recursos naturais, como jazidas. Intangível de vida indefinida não é amortizado."
+},
+{
+"cap": 5,
+"item": "5",
+"q": "Quais demonstrações a Lei 4.320 exige e o que o MCASP acrescenta?",
+"a": "Lei 4.320 (art. 101): balanços orçamentário, financeiro e patrimonial e DVP. MCASP: DFC, DMPL (obrigatória só para estatais dependentes S.A.) e notas explicativas. Pegadinha: superávit financeiro se apura no balanço patrimonial."
+},
+{
+"cap": 5,
+"item": "5",
+"q": "O que é conciliar registros contábeis?",
+"a": "Comparar o saldo contábil com fonte independente e regularizar diferenças com documento. A conformidade de registros de gestão confere os documentos de suporte; a contábil verifica as demonstrações, por contador registrado no CRC."
+},
+{
+"cap": 6,
+"item": "6",
+"q": "Quais os aspectos da fiscalização no art. 70 da Constituição?",
+"a": "Contábil, financeira, orçamentária, operacional e patrimonial (COFOP), quanto à legalidade, legitimidade e economicidade. Há controle externo (Congresso com o TCU) e interno (art. 74), que comunica irregularidades ao TCU sob pena de responsabilidade solidária."
+},
+{
+"cap": 6,
+"item": "6",
+"q": "Quem julga as contas do Presidente e quem susta contratos?",
+"a": "O TCU dá parecer prévio em 60 dias e o Congresso julga. O TCU susta atos; contratos são sustados pelo Congresso, decidindo o TCU apenas após 90 dias de inércia."
+},
+{
+"cap": 6,
+"item": "6",
+"q": "Quais os pilares da LRF e a quais estatais se aplica?",
+"a": "Planejamento, transparência, controle e responsabilização (LC 101/2000, art. 1º). Alcança apenas as estatais dependentes. Pegadinha: não se aplica a todas as empresas estatais."
+},
+{
+"cap": 6,
+"item": "6",
+"q": "Quais os limites de despesa com pessoal na LRF e os patamares de alerta?",
+"a": "União: 50% da RCL; Estados e Municípios: 60%. Aos 90% do limite há alerta; aos 95%, vedações; acima de 100%, elimina-se o excesso em 2 quadrimestres, ao menos 1/3 no primeiro."
+},
+{
+"cap": 6,
+"item": "6",
+"q": "Qual a periodicidade e o prazo de publicação do RREO e do RGF?",
+"a": "RREO é bimestral e RGF é quadrimestral, publicados em até 30 dias após o período, como instrumentos de transparência (LRF, art. 48), com divulgação em tempo real da execução. Pegadinha: a banca inverte as periodicidades."
+},
+{
+"cap": 6,
+"item": "6",
+"q": "Como funciona a limitação de empenho na LRF?",
+"a": "Se ao fim do bimestre a receita ameaçar as metas, cada Poder e o MP, por ato próprio, limitam empenho em 30 dias (art. 9º). Pegadinha: o serviço da dívida e as obrigações legais não são limitados."
+},
+{
+"cap": 6,
+"item": "7",
+"q": "Como se calcula o custo total e o que diferencia custo fixo de variável?",
+"a": "CT = CF + cvu x q. O fixo não muda no total e cai por unidade; o variável cresce no total e é constante por unidade. Pegadinha: dobrar a produção não dobra o custo total se houver custo fixo."
+},
+{
+"cap": 6,
+"item": "7",
+"q": "Diferencie economicidade, eficiência, eficácia e efetividade.",
+"a": "Economicidade: obter insumos pelo menor custo com qualidade. Eficiência: relação produto por insumo. Eficácia: cumprir a meta. Efetividade: impacto na realidade. Pegadinha: atingir a meta não prova eficiência."
+},
+{
+"cap": 6,
+"item": "7",
+"q": "O que diferencia análise custo-benefício de custo-efetividade, e o custo irrecuperável pesa?",
+"a": "A custo-benefício mede custos e benefícios em moeda; a custo-efetividade mede o resultado em unidades físicas. Custo já incorrido (irrecuperável) não deve influenciar a decisão."
+},
+{
+"cap": 6,
+"item": "7",
+"q": "Como se decompõe o desvio entre orçado e realizado?",
+"a": "Desvio = realizado - orçado. Efeito preço = diferença de preço x quantidade real; efeito quantidade = diferença de quantidade x preço orçado. Pegadinha: gastar menos que o previsto nem sempre é economia."
+},
+{
+"cap": 6,
+"item": "8",
+"q": "Por que a segregação de funções é importante?",
+"a": "Separa autorizar, executar, registrar e controlar, reduzindo erros e fraudes (Lei 14.133, arts. 5º e 7º, § 1º). É controle preventivo, não detectivo; sem pessoal suficiente, usam-se controles compensatórios."
+},
+{
+"cap": 6,
+"item": "8",
+"q": "Quais as quatro respostas ao risco e as três linhas do modelo do IIA?",
+"a": "Evitar, mitigar, transferir ou aceitar. 1ª linha: gestão; 2ª: riscos e conformidade; 3ª: auditoria interna. Pegadinha: na Lei 14.133, art. 169, o tribunal de contas integra a 3ª linha."
+},
+{
+"cap": 6,
+"item": "8",
+"q": "O que são governança, programa de integridade e accountability?",
+"a": "Governança usa liderança, estratégia e controle para avaliar, direcionar e monitorar (Decreto 9.203). Integridade atua em prevenção, detecção e remediação. Accountability é prestar contas, justificar e responder. Pegadinha: transparência não é sinônimo."
+}
+]
+}

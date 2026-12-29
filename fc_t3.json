@@ -1,0 +1,366 @@
+{
+ "id": "t3",
+ "n": "Letramento em Tecnologia",
+ "c": [
+  {
+   "cap": 1,
+   "item": "1.1",
+   "q": "Qual a diferença entre dado, informação e metadado?",
+   "a": "Dado é o fato bruto; informação é o dado com contexto; metadado é o dado sobre o dado e fica no dicionário de dados."
+  },
+  {
+   "cap": 1,
+   "item": "1.1",
+   "q": "Banco de dados e SGBD são a mesma coisa?",
+   "a": "Não. Banco de dados é a coleção organizada de dados relacionados; SGBD é o software que define, manipula e protege o banco (ex.: Oracle, MySQL, PostgreSQL). Pegadinha: planilha não é SGBD."
+  },
+  {
+   "cap": 1,
+   "item": "1.1",
+   "q": "O que significam as propriedades ACID de uma transação?",
+   "a": "Atomicidade (tudo ou nada), Consistência (leva o banco de um estado válido a outro), Isolamento (ninguém vê o meio) e Durabilidade (o confirmado não se perde). Pegadinha: falha que deixa a operação pela metade fere a atomicidade, não o isolamento."
+  },
+  {
+   "cap": 1,
+   "item": "1.1",
+   "q": "Quais são os três níveis da arquitetura ANSI/SPARC?",
+   "a": "Externo (visões dos usuários), conceitual (o banco como um todo) e interno (armazenamento)."
+  },
+  {
+   "cap": 1,
+   "item": "1.1",
+   "q": "Qual a diferença entre independência física e lógica de dados?",
+   "a": "Física: mudar o armazenamento (ex.: criar índice) sem mexer no esquema. Lógica: mudar o esquema sem mexer nas visões, e é a mais difícil. Pegadinha: criar índice é independência física."
+  },
+  {
+   "cap": 1,
+   "item": "1.2",
+   "q": "Em uma tabela, o que são grau e cardinalidade?",
+   "a": "Grau é o número de colunas (atributos); cardinalidade é o número de linhas (registros ou tuplas). Pegadinha: a FGV troca um pelo outro."
+  },
+  {
+   "cap": 1,
+   "item": "1.3",
+   "q": "Qual a ordem das etapas de modelagem de dados?",
+   "a": "Conceitual (MER/DER, independe do SGBD), lógico (tabelas e chaves) e físico (índices e tipos, depende do SGBD). Pegadinha: índice não aparece no modelo conceitual."
+  },
+  {
+   "cap": 1,
+   "item": "1.3",
+   "q": "No DER de Chen, o que representam retângulo, losango e elipse?",
+   "a": "Retângulo é entidade, losango é relacionamento e elipse é atributo. Pegadinha: a banca inverte entidade e relacionamento."
+  },
+  {
+   "cap": 1,
+   "item": "1.3",
+   "q": "O que é uma entidade fraca?",
+   "a": "É a que não tem chave própria e depende de uma entidade forte; sua chave é a chave da forte mais uma chave parcial."
+  },
+  {
+   "cap": 1,
+   "item": "1.3",
+   "q": "Atributo composto, multivalorado e derivado: qual a diferença?",
+   "a": "Composto se divide em partes diferentes (endereço); multivalorado tem vários valores do mesmo tipo (telefones); derivado é calculado (idade). Pegadinha: endereço não é multivalorado."
+  },
+  {
+   "cap": 1,
+   "item": "1.3",
+   "q": "Como se representa um relacionamento N:N em tabelas?",
+   "a": "Com uma tabela associativa contendo as chaves estrangeiras dos dois lados. Em 1:N, a FK fica no lado N; em 1:1, usa-se FK com UNIQUE. Pegadinha: uma FK em cada tabela não resolve o N:N."
+  },
+  {
+   "cap": 1,
+   "item": "1.4",
+   "q": "Quais as regras da chave primária?",
+   "a": "Uma por tabela, com valores únicos e nunca nulos, podendo ser composta (integridade de entidade). Pegadinha: nem parte de uma PK composta pode ser nula."
+  },
+  {
+   "cap": 1,
+   "item": "1.4",
+   "q": "Superchave, chave candidata e chave alternativa: qual a diferença?",
+   "a": "Superchave identifica a linha, mesmo com atributos sobrando; candidata é a superchave mínima; alternativa é a candidata não escolhida como primária. Pegadinha: não se chama estrangeira."
+  },
+  {
+   "cap": 1,
+   "item": "1.4",
+   "q": "A chave estrangeira pode repetir ou ser nula?",
+   "a": "Sim. Pode repetir, pode ser nula se a coluna permitir e pode apontar para a própria tabela; se preenchida, o valor deve existir na tabela referenciada."
+  },
+  {
+   "cap": 1,
+   "item": "1.2",
+   "q": "O que é NULL em um banco de dados?",
+   "a": "É a ausência de valor (desconhecido ou não aplicável). Pegadinha: não é zero, nem espaço, nem texto vazio."
+  },
+  {
+   "cap": 2,
+   "item": "1.5",
+   "q": "Quais são as quatro operações CRUD e seus comandos SQL?",
+   "a": "Inclusão (INSERT), consulta (SELECT), atualização (UPDATE) e exclusão (DELETE). Pegadinha: UPDATE só altera linhas existentes, não insere."
+  },
+  {
+   "cap": 2,
+   "item": "1.6",
+   "q": "Quais comandos são DDL, DML, DCL e TCL?",
+   "a": "DDL (estrutura): CREATE, ALTER, DROP, TRUNCATE. DML (conteúdo): INSERT, UPDATE, DELETE. DCL (permissões): GRANT, REVOKE. TCL (transações): COMMIT, ROLLBACK, SAVEPOINT."
+  },
+  {
+   "cap": 2,
+   "item": "1.5",
+   "q": "O que ocorre em um UPDATE ou DELETE sem WHERE?",
+   "a": "Todas as linhas são alteradas ou excluídas. Pegadinha: a banca diz que dá erro, mas não dá."
+  },
+  {
+   "cap": 2,
+   "item": "1.5",
+   "q": "Qual a diferença entre DELETE, TRUNCATE e DROP?",
+   "a": "DELETE apaga linhas e aceita WHERE; TRUNCATE apaga todas as linhas e mantém a tabela; DROP elimina a tabela inteira. Pegadinha: TRUNCATE costuma ser classificado como DDL."
+  },
+  {
+   "cap": 2,
+   "item": "1.6",
+   "q": "Qual a diferença entre WHERE e HAVING?",
+   "a": "WHERE filtra linhas antes do agrupamento; HAVING filtra grupos depois. Condição com COUNT ou SUM vai no HAVING."
+  },
+  {
+   "cap": 2,
+   "item": "1.6",
+   "q": "No LIKE, o que significam os símbolos % e _?",
+   "a": "O % representa qualquer sequência de caracteres; o _ representa exatamente um caractere."
+  },
+  {
+   "cap": 2,
+   "item": "1.6",
+   "q": "Para que servem ORDER BY e DISTINCT?",
+   "a": "ORDER BY ordena o resultado (padrão ASC, crescente); DISTINCT remove repetidos do resultado. Pegadinha: DISTINCT não apaga duplicatas da tabela."
+  },
+  {
+   "cap": 2,
+   "item": "1.6",
+   "q": "COUNT(*) e COUNT(coluna) contam a mesma coisa?",
+   "a": "Não. COUNT(*) conta todas as linhas; COUNT(coluna) conta só os valores não nulos. SUM, AVG, MIN e MAX também ignoram NULL."
+  },
+  {
+   "cap": 2,
+   "item": "1.6",
+   "q": "Qual a diferença entre INNER JOIN e LEFT JOIN?",
+   "a": "INNER traz só os pares correspondentes; LEFT traz tudo da tabela da esquerda, com NULL onde não houver par. Sem condição de junção ocorre produto cartesiano."
+  },
+  {
+   "cap": 2,
+   "item": "1.7",
+   "q": "O que exige a integridade referencial e quais ações ela permite?",
+   "a": "A FK deve existir na tabela referenciada ou ser nula. Ao excluir ou alterar o pai: NO ACTION/RESTRICT impede, CASCADE propaga, SET NULL anula e SET DEFAULT usa o padrão."
+  },
+  {
+   "cap": 2,
+   "item": "1.7",
+   "q": "Que problemas a redundância não controlada causa?",
+   "a": "Desperdício, inconsistência e anomalias de inserção, atualização e exclusão. Redundância controlada (backup, réplica, índice, desnormalização) é aceitável."
+  },
+  {
+   "cap": 2,
+   "item": "1.7",
+   "q": "O que exigem a 1FN, a 2FN e a 3FN?",
+   "a": "1FN: valores atômicos. 2FN: 1FN sem dependência parcial da chave composta. 3FN: 2FN sem dependência transitiva. Pegadinha: a FGV troca parcial por transitiva."
+  },
+  {
+   "cap": 2,
+   "item": "1.7",
+   "q": "Qual o efeito da normalização sobre redundância e consultas?",
+   "a": "Reduz redundância e anomalias e aumenta a integridade, ao custo de mais tabelas e junções. Pegadinha: data warehouse costuma ser desnormalizado para ler rápido."
+  },
+  {
+   "cap": 2,
+   "item": "1.8",
+   "q": "Quais os quatro tipos principais de bancos NoSQL?",
+   "a": "Chave-valor, documentos, colunar e grafos. Em grafos, nós são entidades e arestas são relacionamentos, sem chave estrangeira."
+  },
+  {
+   "cap": 2,
+   "item": "1.8",
+   "q": "Como diferenciar banco relacional de NoSQL?",
+   "a": "Relacional: tabelas, esquema rígido, ACID e escala vertical típica. NoSQL (Not only SQL): esquema flexível, escala horizontal e muitas vezes consistência eventual (BASE). Pegadinha: NoSQL não substitui o relacional em todos os casos."
+  },
+  {
+   "cap": 3,
+   "item": "2.2",
+   "q": "O que significam os três princípios da tríade CID?",
+   "a": "Confidencialidade: só quem pode vê. Integridade: ninguém altera indevidamente. Disponibilidade: está acessível quando preciso. Dica: viu, mudou ou não consegue usar."
+  },
+  {
+   "cap": 3,
+   "item": "2.1",
+   "q": "Qual a diferença entre ameaça, vulnerabilidade e risco?",
+   "a": "A ameaça explora a vulnerabilidade (fraqueza); o risco combina probabilidade e impacto. Pegadinha: vulnerabilidade sozinha não é incidente."
+  },
+  {
+   "cap": 3,
+   "item": "2.3",
+   "q": "Autenticação e autorização: qual a diferença?",
+   "a": "Autenticação verifica quem é; autorização define o que pode fazer. A ordem é identificar, autenticar, autorizar e auditar. Pegadinha: a banca troca as definições."
+  },
+  {
+   "cap": 3,
+   "item": "2.3",
+   "q": "Privilégio mínimo e segregação de funções: o que exigem?",
+   "a": "Privilégio mínimo: só o acesso indispensável, revogado ao mudar de função. Segregação: quem pede ou cadastra não aprova nem libera o pagamento."
+  },
+  {
+   "cap": 3,
+   "item": "2.4",
+   "q": "Quando a autenticação é multifator (MFA)?",
+   "a": "Quando usa fatores de categorias diferentes: algo que se sabe, que se tem ou que se é. Pegadinha: senha mais PIN, ou digital mais rosto, não é MFA."
+  },
+  {
+   "cap": 3,
+   "item": "2.5",
+   "q": "Vírus, worm e trojan: como distinguir?",
+   "a": "Vírus precisa de hospedeiro e execução; worm se propaga sozinho pela rede; trojan se disfarça de programa legítimo."
+  },
+  {
+   "cap": 3,
+   "item": "2.5",
+   "q": "Ransomware, rootkit e backdoor: qual a marca de cada um?",
+   "a": "Ransomware cifra ou bloqueia e pede resgate; rootkit esconde a presença do invasor; backdoor deixa uma porta para ele voltar."
+  },
+  {
+   "cap": 3,
+   "item": "2.5",
+   "q": "Phishing, smishing, vishing e pharming: qual a diferença?",
+   "a": "Phishing é golpe que engana para obter dados; smishing usa SMS; vishing usa voz; pharming desvia o DNS para site falso mesmo com endereço digitado certo. Pegadinha: phishing não é vírus."
+  },
+  {
+   "cap": 3,
+   "item": "2.6",
+   "q": "Firewall e antivírus se substituem?",
+   "a": "Não. Firewall filtra o tráfego de rede; antivírus detecta e remove malware. Pegadinha: rodar vários antivírus ao mesmo tempo gera conflito."
+  },
+  {
+   "cap": 3,
+   "item": "2.6",
+   "q": "Na criptografia assimétrica, que chave garante sigilo e qual assina?",
+   "a": "Sigilo: cifra com a chave pública do destinatário. Assinatura: usa a chave privada do remetente. Já a simétrica usa uma só chave; o hash garante integridade, não sigilo."
+  },
+  {
+   "cap": 3,
+   "item": "2.6",
+   "q": "Backup incremental e diferencial: qual a diferença?",
+   "a": "Incremental copia o que mudou desde o último backup de qualquer tipo e restaura com o completo e todos os incrementais; diferencial copia desde o último completo e restaura com o completo e o último diferencial."
+  },
+  {
+   "cap": 3,
+   "item": "2.7",
+   "q": "Como transmitir um arquivo sigiloso com segurança?",
+   "a": "Use canal cifrado (HTTPS, SFTP, VPN), acesso nominal com permissão mínima e envie a senha por outro canal. Pegadinha: cadeado no site indica conexão cifrada, não site confiável."
+  },
+  {
+   "cap": 3,
+   "item": "2.8",
+   "q": "Quem são controlador, operador e encarregado na LGPD (Lei 13.709/2018)?",
+   "a": "Controlador decide sobre o tratamento; operador trata em nome do controlador; encarregado é o canal com titulares e ANPD."
+  },
+  {
+   "cap": 3,
+   "item": "2.8",
+   "q": "Quais são os dez princípios da LGPD (art. 6º)?",
+   "a": "Finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação e responsabilização, além da boa-fé. Necessidade é usar só o mínimo."
+  },
+  {
+   "cap": 3,
+   "item": "2.9",
+   "q": "Qual o prazo para comunicar incidente relevante à ANPD (Res. 15/2024)?",
+   "a": "O controlador comunica a ANPD e o titular em 3 dias úteis; complementa à ANPD em até 20 dias úteis e guarda o registro por 5 anos. Pegadinha: não são 72 horas."
+  },
+  {
+   "cap": 4,
+   "item": "3.2",
+   "q": "Qual a relação entre IA, Machine Learning e Deep Learning?",
+   "a": "IA contém ML, que contém DL. Deep learning usa redes neurais com muitas camadas. Pegadinha: nem toda IA aprende com dados (há IA por regras)."
+  },
+  {
+   "cap": 4,
+   "item": "3.1",
+   "q": "Automação (RPA) com regras fixas é inteligência artificial?",
+   "a": "Não: regras fixas não aprendem. Robô assistido é acionado pelo usuário; o não assistido roda sozinho, por agenda ou evento."
+  },
+  {
+   "cap": 4,
+   "item": "3.3",
+   "q": "Aprendizado supervisionado, não supervisionado e por reforço: como diferenciar?",
+   "a": "Supervisionado usa dados rotulados; não supervisionado acha padrões sem rótulos; reforço aprende por recompensas e penalidades."
+  },
+  {
+   "cap": 4,
+   "item": "3.3",
+   "q": "Classificação, regressão e agrupamento: qual a diferença?",
+   "a": "Classificação prevê categoria e regressão prevê número (supervisionados); agrupamento junta semelhantes sem rótulos. Pegadinha: regressão logística classifica."
+  },
+  {
+   "cap": 4,
+   "item": "3.4",
+   "q": "Para que servem os dados de treino, validação e teste?",
+   "a": "Treino ajusta o modelo; validação orienta as configurações; teste avalia no final com dados nunca vistos. Pegadinha: o teste não serve para ajustar."
+  },
+  {
+   "cap": 4,
+   "item": "3.4",
+   "q": "O que são overfitting e underfitting?",
+   "a": "Overfitting (sobreajuste): vai bem no treino e mal no teste. Underfitting (subajuste): vai mal nos dois."
+  },
+  {
+   "cap": 4,
+   "item": "3.8",
+   "q": "Em fraudes raras, por que a acurácia pode enganar?",
+   "a": "Com classes desbalanceadas, o modelo acerta muito só dizendo que não há fraude. Olhe a precisão e a revocação; falso negativo é a fraude que passou."
+  },
+  {
+   "cap": 4,
+   "item": "3.5",
+   "q": "Qual o papel da IA na tomada de decisão organizacional?",
+   "a": "Apoiar: automatiza, classifica, reconhece padrões e prevê, mas o humano decide e responde."
+  },
+  {
+   "cap": 4,
+   "item": "3.6",
+   "q": "O que é IA generativa e como difere da preditiva?",
+   "a": "A generativa cria conteúdo novo (texto, imagem, áudio); a preditiva classifica ou prevê. Conversar com o modelo é inferência, não treinamento."
+  },
+  {
+   "cap": 4,
+   "item": "3.7",
+   "q": "Como um LLM produz uma resposta?",
+   "a": "Prevê o próximo token mais provável a partir do contexto. Pegadinha: não é buscador nem base de fatos verificados, e temperatura baixa não garante verdade."
+  },
+  {
+   "cap": 4,
+   "item": "3.7",
+   "q": "RAG e ajuste fino: qual a diferença?",
+   "a": "RAG busca documentos e os coloca no prompt, sem mudar os parâmetros; ajuste fino retreina o modelo e muda os parâmetros."
+  },
+  {
+   "cap": 4,
+   "item": "3.7",
+   "q": "Quais elementos formam um bom prompt?",
+   "a": "Papel, tarefa, contexto, dados, formato, restrições e exemplos. Zero-shot não dá exemplos; few-shot dá alguns, sem retreinar o modelo."
+  },
+  {
+   "cap": 4,
+   "item": "3.8",
+   "q": "O que é alucinação e o que é viés algorítmico?",
+   "a": "Alucinação é conteúdo falso com aparência de verdade; viés é erro sistemático vindo de dados e escolhas humanas. Pegadinha: tirar a variável raça não elimina o viés, pois há proxies (CEP, nome)."
+  },
+  {
+   "cap": 4,
+   "item": "3.9",
+   "q": "O que garante o art. 20 da LGPD sobre decisões automatizadas?",
+   "a": "O direito de solicitar revisão de decisão unicamente automatizada e receber informações claras sobre os critérios, respeitado o segredo comercial e industrial. Pegadinha: o texto não exige revisor humano."
+  },
+  {
+   "cap": 4,
+   "item": "3.10",
+   "q": "Como usar criticamente uma resposta de ferramenta de IA?",
+   "a": "Conferir em fontes confiáveis e manter supervisão humana proporcional ao risco; a IA apoia, o humano responde. Pegadinha: desconfie de \"sempre\", \"garante\" e \"infalível\"."
+  }
+ ]
+}

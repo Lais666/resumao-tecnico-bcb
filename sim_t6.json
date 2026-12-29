@@ -1,0 +1,636 @@
+{
+ "id": "t6",
+ "n": "Gestão Pública",
+ "q": [
+  {
+   "n": "GP1",
+   "cap": 1,
+   "s": "No país Alfa, o rei, que ocupa o trono por sucessão hereditária, representa o Estado nas relações internacionais. O governo é chefiado por um primeiro-ministro apoiado pela maioria parlamentar, o qual perde o cargo se o Parlamento aprovar moção de censura. Alfa adota, quanto à forma de governo e ao sistema de governo, respectivamente:",
+   "o": [
+    "monarquia e parlamentarismo.",
+    "monarquia e presidencialismo.",
+    "parlamentarismo e monarquia.",
+    "república e parlamentarismo.",
+    "federação e semipresidencialismo."
+   ],
+   "a": 0,
+   "e": "Separe duas perguntas. A forma de governo diz como se chega à chefia do Estado: por herança é monarquia, por eleição e mandato é república. O sistema de governo diz como Executivo e Legislativo se relacionam: se o primeiro-ministro cai quando perde o apoio do Parlamento, é parlamentarismo. Repare na palavra 'respectivamente', que obriga a seguir a ordem forma e depois sistema.",
+   "x": [
+    "Correta: rei hereditário indica monarquia, e primeiro-ministro dependente da maioria parlamentar indica parlamentarismo.",
+    "Errada: a forma está certa, mas não é presidencialismo, pois há um primeiro-ministro que cai por moção de censura.",
+    "Errada: os dois conceitos estão na ordem trocada. Monarquia é a forma e parlamentarismo é o sistema.",
+    "Errada: não há república, porque o rei chega ao trono por herança e não por eleição. O sistema está certo, mas a forma não.",
+    "Errada: federação é forma de Estado, não de governo, e o semipresidencialismo exige um presidente eleito, não um rei."
+   ]
+  },
+  {
+   "n": "GP2",
+   "cap": 1,
+   "s": "Assinale a opção que apresenta característica própria do sistema presidencialista de governo.",
+   "o": [
+    "O chefe de governo pode ser destituído pelo Parlamento mediante aprovação de voto de desconfiança.",
+    "O chefe do Executivo exerce mandato por prazo determinado, independentemente da confiança parlamentar.",
+    "A chefia de Estado e a chefia de governo são exercidas por autoridades distintas.",
+    "O gabinete é politicamente responsável perante o Legislativo.",
+    "O chefe do Executivo pode dissolver o Parlamento e convocar novas eleições."
+   ],
+   "a": 1,
+   "e": "No presidencialismo, o presidente é ao mesmo tempo chefe de Estado e chefe de governo. Ele tem mandato com prazo certo e não cai só porque perdeu a maioria no Congresso. Voto de desconfiança, gabinete responsável perante o Parlamento e dissolução do Legislativo são marcas do parlamentarismo. O impeachment existe no presidencialismo, mas exige crime de responsabilidade.",
+   "x": [
+    "Errada: queda por voto de desconfiança é marca do parlamentarismo.",
+    "Correta: o mandato é fixo e não depende da confiança do Parlamento, o que define o presidencialismo.",
+    "Errada: separar chefia de Estado e chefia de governo é próprio do parlamentarismo. No presidencialismo, uma só pessoa exerce as duas.",
+    "Errada: gabinete que responde politicamente ao Legislativo é característica parlamentarista.",
+    "Errada: o poder de dissolver o Parlamento e chamar eleições aparece no parlamentarismo, não no presidencialismo."
+   ]
+  },
+  {
+   "n": "GP3",
+   "cap": 1,
+   "s": "Segundo o Plano Diretor da Reforma do Aparelho do Estado (1995), a principal diferença entre a administração pública burocrática e a administração pública gerencial está",
+   "o": [
+    "no abandono do critério de mérito para a admissão de servidores.",
+    "na substituição do interesse público pelo objetivo de lucro.",
+    "na forma de controle, que deixa de se basear nos processos para concentrar-se nos resultados.",
+    "na extinção das carreiras estruturadas do serviço público.",
+    "na eliminação do princípio da impessoalidade."
+   ],
+   "a": 2,
+   "e": "O Plano Diretor de 1995 compara o jeito burocrático com o gerencial principalmente pelo controle. A burocracia vigia cada passo do processo, antes de ele acontecer. O modelo gerencial cobra o resultado entregue, depois. O gerencial não joga fora o mérito, a impessoalidade nem as carreiras; ele aproveita essas bases e muda o foco.",
+   "x": [
+    "Errada: o mérito na admissão continua valendo no modelo gerencial.",
+    "Errada: a administração gerencial não busca lucro. O objetivo continua sendo o interesse público.",
+    "Correta: a diferença central é a forma de controle, que passa dos processos para os resultados.",
+    "Errada: o gerencial não extingue as carreiras estruturadas; o Plano Diretor propõe valorizá-las.",
+    "Errada: a impessoalidade é princípio constitucional e permanece em qualquer modelo."
+   ]
+  },
+  {
+   "n": "GP4",
+   "cap": 1,
+   "s": "Sobre o Decreto-Lei nº 200/1967, assinale a afirmativa correta.",
+   "o": [
+    "Criou o Departamento Administrativo do Serviço Público (DASP).",
+    "Instituiu o sistema parlamentarista de governo.",
+    "Aprovou o Plano Diretor da Reforma do Aparelho do Estado.",
+    "Estabeleceu como princípios fundamentais da Administração Federal o planejamento, a coordenação, a descentralização, a delegação de competência e o controle.",
+    "Determinou a centralização integral da execução das atividades da Administração Federal."
+   ],
+   "a": 3,
+   "e": "O Decreto-Lei 200/1967 organizou a Administração Federal e é visto como um primeiro ensaio de gestão mais flexível. Seu art. 6º traz cinco princípios: planejamento, coordenação, descentralização, delegação de competência e controle. Guarde as siglas do que ele não fez: o DASP é de 1938 e o Plano Diretor é de 1995.",
+   "x": [
+    "Errada: o DASP foi criado em 1938, na Era Vargas, muito antes do decreto-lei.",
+    "Errada: o decreto-lei não trata de sistema de governo. O parlamentarismo veio pela EC 4/1961.",
+    "Errada: o Plano Diretor da Reforma do Aparelho do Estado é de 1995 e não foi aprovado em 1967.",
+    "Correta: são exatamente os cinco princípios fundamentais listados no art. 6º do Decreto-Lei 200/1967.",
+    "Errada: o decreto-lei manda o contrário, ou seja, que a execução seja amplamente descentralizada."
+   ]
+  },
+  {
+   "n": "GP5",
+   "cap": 1,
+   "s": "Durante uma crise política com o governo federal, o governador do Estado-membro Gama declarou que o Estado poderia \"exercer sua soberania\" e desligar-se da Federação, caso a população local assim decidisse. À luz da Constituição Federal de 1988, a declaração é",
+   "o": [
+    "correta, pois os Estados-membros são soberanos e podem retirar-se da Federação a qualquer tempo.",
+    "correta, desde que a retirada seja aprovada em plebiscito estadual.",
+    "incorreta, pois o Brasil adota a forma de Estado unitário, sem entes autônomos.",
+    "incorreta, pois somente os Municípios podem desligar-se da Federação, mediante lei complementar.",
+    "incorreta, pois os Estados-membros possuem autonomia, e não soberania, e a Federação é formada pela união indissolúvel de seus entes."
+   ],
+   "a": 4,
+   "e": "Soberania é o poder máximo, que não reconhece outro acima; no Brasil, ela pertence à República Federativa como um todo. Estados, DF e Municípios têm autonomia, que é liberdade para se organizar dentro dos limites da Constituição. O art. 1º diz que a união dos entes é indissolúvel. Por isso não existe direito de secessão, nem com plebiscito.",
+   "x": [
+    "Errada: Estados-membros não são soberanos e não podem sair da Federação.",
+    "Errada: plebiscito estadual não autoriza separação, porque a união é indissolúvel.",
+    "Errada: o Brasil é uma federação, não um Estado unitário.",
+    "Errada: nenhum ente pode se desligar da Federação, nem os Municípios, com ou sem lei complementar.",
+    "Correta: os Estados têm apenas autonomia, e a Federação é formada pela união indissolúvel dos entes."
+   ]
+  },
+  {
+   "n": "GP6",
+   "cap": 1,
+   "s": "Sobre o Estado Social (ou Estado de Bem-Estar), analise as afirmativas a seguir.<br>I. As Constituições do México (1917) e de Weimar (1919) são consideradas marcos do constitucionalismo social.<br>II. Caracteriza-se pela busca da igualdade material, com a consagração de direitos sociais, econômicos e culturais.<br>III. Caracteriza-se pela intervenção mínima na economia, limitando-se o Estado a garantir a ordem, os contratos e a propriedade.<br>Está correto o que se afirma em",
+   "o": [
+    "I, apenas.",
+    "II, apenas.",
+    "III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "a": 3,
+   "e": "O Estado Social surge para corrigir as desigualdades que a igualdade só no papel não resolvia. Ele garante direitos sociais, econômicos e culturais e intervém na economia. México (1917) e Weimar (1919) são as constituições símbolo. A afirmativa III descreve o oposto, que é o Estado liberal.",
+   "x": [
+    "Errada: a I é verdadeira, mas a II também é.",
+    "Errada: a II é verdadeira, mas faltou a I.",
+    "Errada: a III é falsa, pois intervenção mínima é marca do Estado liberal.",
+    "Correta: I e II descrevem o Estado Social, e a III descreve o Estado liberal.",
+    "Errada: inclui a III, que é falsa por descrever o Estado liberal."
+   ]
+  },
+  {
+   "n": "GP7",
+   "cap": 1,
+   "s": "Relacione cada autor contratualista à ideia que lhe é característica.<br>1. Thomas Hobbes<br>2. John Locke<br>3. Jean-Jacques Rousseau<br>( ) Soberania popular expressa na vontade geral.<br>( ) Estado de natureza como guerra de todos contra todos, superado pela entrega do poder a um soberano forte.<br>( ) Estado limitado, instituído para proteger a vida, a liberdade e a propriedade, admitido o direito de resistência.<br>Assinale a opção que apresenta a sequência correta, de cima para baixo.",
+   "o": [
+    "3 – 1 – 2.",
+    "1 – 2 – 3.",
+    "3 – 2 – 1.",
+    "1 – 3 – 2.",
+    "2 – 3 – 1."
+   ],
+   "a": 0,
+   "e": "Associe cada autor a uma palavra. Hobbes: medo e soberano forte, porque sem Estado há guerra de todos contra todos. Locke: proteção da vida, da liberdade e da propriedade, com direito de resistência. Rousseau: vontade geral e soberania popular. Como os parênteses começam pela vontade geral, a sequência é 3, 1, 2.",
+   "x": [
+    "Correta: vontade geral é Rousseau (3), guerra de todos contra todos é Hobbes (1) e Estado limitado é Locke (2).",
+    "Errada: põe Hobbes na vontade geral, que é ideia de Rousseau.",
+    "Errada: acerta Rousseau no início, mas troca Hobbes com Locke.",
+    "Errada: atribui a vontade geral a Hobbes, quando ela pertence a Rousseau.",
+    "Errada: atribui a vontade geral a Locke e não acerta nenhuma das três posições."
+   ]
+  },
+  {
+   "n": "GP8",
+   "cap": 2,
+   "s": "O Estado Alfa criou, por lei, uma autarquia destinada a prestar serviços de saneamento básico em determinadas regiões de seu território. Na mesma época, o Município Beta, situado nesse Estado, celebrou, após licitação, contrato de concessão com sociedade empresária privada para a execução de serviços da mesma natureza, sob sua fiscalização.<br>Sobre as duas situações, assinale a afirmativa correta.",
+   "o": [
+    "Nos dois casos há desconcentração, pois o serviço permanece sob responsabilidade estatal.",
+    "A criação da autarquia configura descentralização por serviços (outorga), e a concessão configura descentralização por colaboração (delegação).",
+    "Ambos os casos configuram descentralização por outorga, pois em ambos se transfere a titularidade do serviço.",
+    "A concessão configura descentralização por outorga, e a autarquia integra a Administração direta estadual.",
+    "A autarquia e a concessionária são órgãos públicos, desprovidos de personalidade jurídica."
+   ],
+   "a": 1,
+   "e": "Há duas formas de descentralizar. Na outorga, o Estado cria por lei uma nova pessoa jurídica, como a autarquia, e passa a ela o serviço. Na delegação (ou colaboração), passa só a execução a um particular por contrato, como na concessão. Desconcentração é outra coisa: dividir tarefas entre órgãos da mesma pessoa.",
+   "x": [
+    "Errada: desconcentração ocorre dentro de uma só pessoa jurídica, e aqui há outras pessoas envolvidas.",
+    "Correta: a autarquia criada por lei é outorga, e a concessão por contrato é delegação.",
+    "Errada: a concessão não transfere a titularidade do serviço, só a execução.",
+    "Errada: inverte as modalidades, e a autarquia pertence à Administração indireta.",
+    "Errada: autarquia e concessionária têm personalidade jurídica própria. Quem não tem é o órgão."
+   ]
+  },
+  {
+   "n": "GP9",
+   "cap": 2,
+   "s": "Sobre a empresa pública, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).<br>I. Por integrar a Administração Pública indireta, é pessoa jurídica de direito público.<br>II. Sua criação é manifestação do fenômeno da desconcentração administrativa.<br>III. Sua instituição depende de autorização por lei específica.<br>As afirmativas são, respectivamente,",
+   "o": [
+    "V, V e V.",
+    "V, V e F.",
+    "F, V e F.",
+    "V, F e V.",
+    "F, F e V."
+   ],
+   "a": 4,
+   "e": "A empresa pública faz parte da Administração indireta, mas é pessoa jurídica de direito privado. Como é uma nova pessoa, sua criação é descentralização, e não desconcentração. E a Constituição (art. 37, XIX) exige lei específica que autorize sua instituição. A sequência é F, F, V.",
+   "x": [
+    "Errada: marca I e II como verdadeiras, e as duas são falsas.",
+    "Errada: troca tudo, pois I e II são falsas e III é verdadeira.",
+    "Errada: a II é falsa (é descentralização) e a III é verdadeira.",
+    "Errada: a I é falsa, porque empresa pública é de direito privado.",
+    "Correta: a I e a II são falsas, e a III é verdadeira."
+   ]
+  },
+  {
+   "n": "GP10",
+   "cap": 2,
+   "s": "À luz da Lei Complementar nº 179/2021, o Banco Central do Brasil é",
+   "o": [
+    "autarquia de natureza especial, caracterizada pela ausência de vinculação a Ministério, de tutela ou de subordinação hierárquica.",
+    "empresa pública vinculada ao Conselho Monetário Nacional.",
+    "fundação pública sujeita à tutela ministerial.",
+    "autarquia comum, hierarquicamente subordinada à Presidência da República.",
+    "órgão da Administração direta, subordinado ao Ministério da Fazenda."
+   ],
+   "a": 0,
+   "e": "A Lei Complementar 179/2021 deu autonomia ao Banco Central. O art. 6º o define como autarquia de natureza especial, sem vinculação a Ministério, sem tutela e sem subordinação hierárquica. Essa frase costuma ser cobrada quase palavra por palavra.",
+   "x": [
+    "Correta: é o que diz o art. 6º da LC 179/2021 sobre a natureza do Banco Central.",
+    "Errada: não é empresa pública, e sim autarquia, pessoa de direito público.",
+    "Errada: não é fundação e não está sujeito a tutela ministerial.",
+    "Errada: não é autarquia comum e não tem subordinação hierárquica à Presidência.",
+    "Errada: o Banco Central não é órgão; ele tem personalidade jurídica própria e não se subordina ao Ministério da Fazenda."
+   ]
+  },
+  {
+   "n": "GP11",
+   "cap": 2,
+   "s": "No diagnóstico estratégico de um órgão federal, foram identificados: (1) sistemas internos desatualizados e de difícil manutenção; e (2) a previsão de corte orçamentário a ser determinado pelo Poder central.<br>Na matriz SWOT, esses fatores correspondem, respectivamente, a",
+   "o": [
+    "ameaça e fraqueza.",
+    "força e oportunidade.",
+    "fraqueza e ameaça.",
+    "fraqueza e fraqueza.",
+    "ameaça e ameaça."
+   ],
+   "a": 2,
+   "e": "Na matriz SWOT, pergunte primeiro se o fator está dentro ou fora da organização. Dentro, é força (ajuda) ou fraqueza (atrapalha). Fora, é oportunidade (ajuda) ou ameaça (atrapalha). Sistema velho é problema interno, e corte de orçamento decidido por outro poder é problema externo.",
+   "x": [
+    "Errada: está invertido, pois o sistema desatualizado é interno e o corte é externo.",
+    "Errada: os dois fatores são negativos, então não podem ser força nem oportunidade.",
+    "Correta: sistema desatualizado é fraqueza (interno) e corte decidido fora do órgão é ameaça (externo).",
+    "Errada: o corte imposto de fora não é fraqueza, e sim ameaça.",
+    "Errada: o sistema desatualizado está dentro do órgão, logo é fraqueza e não ameaça."
+   ]
+  },
+  {
+   "n": "GP12",
+   "cap": 2,
+   "s": "Um programa de atendimento reduziu em 30% o custo por atendimento realizado, mas o número de reclamações efetivamente resolvidas permaneceu abaixo da meta estabelecida para o período.<br>Com base nesses dados, é correto afirmar que houve",
+   "o": [
+    "ganho de eficácia sem ganho de eficiência.",
+    "ganho de eficiência sem o alcance da eficácia esperada.",
+    "perda de economicidade.",
+    "eficácia e efetividade.",
+    "efetividade plena, em razão da queda de custos."
+   ],
+   "a": 1,
+   "e": "Eficiência é fazer mais com menos, olhando custo e recursos. Eficácia é alcançar a meta. Efetividade é transformar a realidade de quem recebe o serviço. O custo por atendimento caiu (houve eficiência), mas as reclamações resolvidas ficaram abaixo da meta (faltou eficácia).",
+   "x": [
+    "Errada: está invertido, porque houve ganho de eficiência e não de eficácia.",
+    "Correta: o custo menor mostra eficiência, e a meta não atingida mostra falta de eficácia.",
+    "Errada: o custo caiu, o que não indica perda de economicidade.",
+    "Errada: a meta não foi alcançada, então não se pode afirmar eficácia.",
+    "Errada: queda de custo não prova efetividade, que se mede pelo impacto gerado."
+   ]
+  },
+  {
+   "n": "GP13",
+   "cap": 2,
+   "s": "O titular de uma diretoria de autarquia federal pretende delegar a um subordinado as seguintes atribuições:<br>I. a edição de ato de caráter normativo;<br>II. a decisão de recursos administrativos;<br>III. a assinatura de ofícios de rotina, matéria que não é de sua competência exclusiva.<br>À luz da Lei nº 9.784/1999, pode ser objeto de delegação o que consta em",
+   "o": [
+    "I, apenas.",
+    "II, apenas.",
+    "I, II e III.",
+    "I e III, apenas.",
+    "III, apenas."
+   ],
+   "a": 4,
+   "e": "A Lei 9.784/1999 permite delegar parte da competência, mas o art. 13 proíbe três coisas. São elas: editar atos normativos, decidir recursos administrativos e tratar de matérias de competência exclusiva. O macete é NO-RE-EX: normativo, recurso, exclusiva. Sobra apenas a assinatura de ofícios de rotina.",
+   "x": [
+    "Errada: ato normativo não pode ser delegado.",
+    "Errada: decisão de recurso administrativo não pode ser delegada.",
+    "Errada: inclui I e II, ambas proibidas pelo art. 13.",
+    "Errada: inclui o ato normativo (I), que é indelegável.",
+    "Correta: apenas a III pode ser delegada, pois não é ato normativo, recurso nem competência exclusiva."
+   ]
+  },
+  {
+   "n": "GP14",
+   "cap": 2,
+   "s": "O Presidente da República pretende, por meio de decreto:<br>I. reorganizar atribuições entre secretarias de um Ministério, sem aumento de despesa e sem criação ou extinção de órgãos;<br>II. criar um novo Ministério;<br>III. extinguir cargos públicos que se encontram vagos.<br>À luz do art. 84, VI, da Constituição Federal, pode ser feito por decreto o que consta em",
+   "o": [
+    "I e III, apenas.",
+    "I, apenas.",
+    "II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 0,
+   "e": "O art. 84, VI, permite o chamado decreto autônomo em duas hipóteses. A primeira é organizar a administração federal, desde que não aumente despesa nem crie ou extinga órgãos. A segunda é extinguir funções ou cargos públicos quando vagos. Criar Ministério exige lei.",
+   "x": [
+    "Correta: a reorganização interna sem despesa e a extinção de cargos vagos podem ser feitas por decreto.",
+    "Errada: a III também pode ser feita por decreto.",
+    "Errada: criar Ministério depende de lei, não de decreto.",
+    "Errada: a III está certa, mas a II exige lei.",
+    "Errada: inclui a criação de Ministério, que o decreto não pode fazer."
+   ]
+  },
+  {
+   "n": "GP15",
+   "cap": 3,
+   "s": "Joana soube que uma colega de trabalho atribuiu ao ouvidor de determinado órgão público, à luz da Lei nº 13.460/2017, as seguintes funções: (1) receber as manifestações dos usuários e encaminhá-las à autoridade competente, sem poder analisá-las; (2) acompanhar o tratamento e a efetiva conclusão das manifestações perante o órgão; e (3) promover a adoção de mediação e conciliação entre o usuário e o órgão. Joana concluiu corretamente que",
+   "o": [
+    "todas as informações estão corretas.",
+    "há erro apenas quanto à mediação e à conciliação, que não são atribuições da ouvidoria.",
+    "há erro apenas ao afirmar que o ouvidor não pode analisar as manifestações antes de encaminhá-las.",
+    "há erro apenas quanto ao acompanhamento da efetiva conclusão das manifestações.",
+    "há erro apenas quanto ao acompanhamento do tratamento das manifestações, por se tratar de processo interno do órgão."
+   ],
+   "a": 2,
+   "e": "O art. 13 da Lei 13.460/2017 lista as atribuições da ouvidoria. Ela recebe, analisa e encaminha as manifestações, acompanha o tratamento até a conclusão e promove mediação e conciliação. O erro está só em dizer que ela não pode analisar.",
+   "x": [
+    "Errada: a função (1) está errada, porque a ouvidoria pode e deve analisar.",
+    "Errada: mediação e conciliação são atribuições expressas da ouvidoria (art. 13, VII).",
+    "Correta: o único erro é negar a análise, que o art. 13, VI, prevê junto com o recebimento e o encaminhamento.",
+    "Errada: acompanhar a efetiva conclusão é atribuição expressa da ouvidoria.",
+    "Errada: acompanhar o tratamento também está na lei."
+   ]
+  },
+  {
+   "n": "GP16",
+   "cap": 3,
+   "s": "Pedro apresentou reclamação à ouvidoria de uma autarquia federal acerca da demora na prestação de um serviço. Nos termos da Lei nº 13.460/2017, a ouvidoria encaminhará a decisão administrativa final ao usuário no prazo de",
+   "o": [
+    "vinte dias, improrrogáveis.",
+    "vinte dias, prorrogável uma única vez, por igual período.",
+    "trinta dias, prorrogável sucessivamente, enquanto durar a instrução.",
+    "trinta dias, prorrogável de forma justificada uma única vez, por igual período.",
+    "sessenta dias, improrrogáveis."
+   ],
+   "a": 3,
+   "e": "Há dois prazos que a banca mistura. A ouvidoria dá a decisão final ao usuário em 30 dias, prorrogáveis uma única vez por igual período, com justificativa (art. 16). Já os agentes internos respondem à ouvidoria em 20 dias, também prorrogáveis uma vez.",
+   "x": [
+    "Errada: vinte dias é o prazo dos agentes internos, e ele não é improrrogável.",
+    "Errada: esse é o prazo para o servidor responder à ouvidoria, não o da decisão final.",
+    "Errada: o prazo é de 30 dias, mas só admite uma prorrogação, não várias.",
+    "Correta: o art. 16 prevê 30 dias, prorrogáveis de forma justificada uma única vez, por igual período.",
+    "Errada: a lei não prevê 60 dias improrrogáveis. O que existe é 30 mais 30, com justificativa."
+   ]
+  },
+  {
+   "n": "GP17",
+   "cap": 3,
+   "s": "Maria, servidora lotada no setor de atendimento de um órgão público federal, recusou-se a registrar a reclamação que um cidadão pretendia formular verbalmente, sob o argumento de que ele não quis declarar os motivos que o levavam a reclamar. À luz da Lei nº 13.460/2017, a conduta de Maria está",
+   "o": [
+    "correta, caso o órgão não disponha de formulário simplificado para manifestações.",
+    "correta, pois a manifestação deve ser obrigatoriamente apresentada por escrito, em formulário próprio.",
+    "correta, pois a indicação dos motivos determinantes é requisito de admissibilidade da manifestação.",
+    "incorreta apenas quanto à forma verbal, já que a exigência de motivação é legítima.",
+    "incorreta, pois a manifestação pode ser apresentada verbalmente, hipótese em que será reduzida a termo, e são vedadas quaisquer exigências relativas aos motivos determinantes de sua apresentação."
+   ],
+   "a": 4,
+   "e": "A Lei 13.460/2017 facilita a vida de quem quer reclamar. A manifestação pode ser feita por escrito, por meio eletrônico ou falando, e a fala é reduzida a termo (passada para o papel). É proibido exigir os motivos, e o recebimento não pode ser recusado.",
+   "x": [
+    "Errada: a falta de formulário não autoriza recusar o recebimento.",
+    "Errada: não há obrigação de escrever, pois a manifestação verbal é aceita.",
+    "Errada: os motivos não são requisito; a lei veda exigir isso.",
+    "Errada: a conduta é incorreta também quanto aos motivos, que não podem ser exigidos.",
+    "Correta: a forma verbal é permitida e não se pode exigir os motivos da manifestação."
+   ]
+  },
+  {
+   "n": "GP18",
+   "cap": 3,
+   "s": "Paulo, servidor público estável, foi demitido e, posteriormente, teve sua demissão invalidada por sentença judicial. O cargo que ocupava está atualmente provido por Ana, também servidora estável. À luz da Constituição Federal, assinale a afirmativa correta.",
+   "o": [
+    "Paulo será aproveitado em outro cargo, e Ana permanecerá no cargo.",
+    "Paulo será reintegrado, e Ana será reconduzida ao cargo de origem, sem direito a indenização, aproveitada em outro cargo ou posta em disponibilidade.",
+    "Paulo será reconduzido, e Ana será indenizada.",
+    "Paulo receberá apenas indenização, mantida Ana no cargo.",
+    "Paulo será readaptado, e Ana será exonerada."
+   ],
+   "a": 1,
+   "e": "Quando a demissão do servidor estável é anulada pela Justiça, ele volta ao cargo: é a reintegração (art. 41, § 2º). Quem estava ocupando a vaga, se estável, é reconduzido ao cargo de origem sem indenização, ou aproveitado em outro, ou posto em disponibilidade.",
+   "x": [
+    "Errada: quem tem direito ao cargo anterior é Paulo; Ana é quem se desloca.",
+    "Correta: Paulo é reintegrado, e Ana tem os destinos previstos no art. 41, § 2º, sem indenização.",
+    "Errada: recondução é o retorno do ocupante ao cargo de origem, e não há indenização.",
+    "Errada: a invalidação da demissão garante a volta ao cargo, não só dinheiro.",
+    "Errada: readaptação é para quem sofre limitação de capacidade, e Ana estável não é exonerada."
+   ]
+  },
+  {
+   "n": "GP19",
+   "cap": 3,
+   "s": "Acerca das funções de confiança e dos cargos em comissão, à luz da Constituição Federal, é correto afirmar que",
+   "o": [
+    "ambos são privativos de servidores ocupantes de cargo efetivo.",
+    "as funções de confiança podem ser exercidas por particulares sem vínculo com a administração.",
+    "os cargos em comissão dependem de prévia aprovação em concurso público de provas e títulos.",
+    "as funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo, e ambos destinam-se apenas às atribuições de direção, chefia e assessoramento.",
+    "os cargos em comissão destinam-se ao desempenho de atividades operacionais permanentes."
+   ],
+   "a": 3,
+   "e": "O art. 37, V, separa as duas figuras. Função de confiança é só para quem já tem cargo efetivo. Cargo em comissão pode ser ocupado também por quem não é concursado, respeitados os percentuais mínimos de servidores de carreira. As duas servem apenas para direção, chefia e assessoramento.",
+   "x": [
+    "Errada: cargo em comissão não é privativo de servidor efetivo.",
+    "Errada: particular sem vínculo não pode exercer função de confiança.",
+    "Errada: cargo em comissão é de livre nomeação e exoneração, sem concurso.",
+    "Correta: a função de confiança é exclusiva de efetivos, e ambas se destinam a direção, chefia e assessoramento.",
+    "Errada: cargo em comissão não serve para atividades operacionais permanentes."
+   ]
+  },
+  {
+   "n": "GP20",
+   "cap": 3,
+   "s": "Lucas é professor em uma universidade estadual e foi aprovado em concurso para o cargo de Técnico em um órgão federal, cargo que não possui natureza técnica ou científica. Há compatibilidade de horários e a soma das remunerações respeita o teto constitucional. Considerando a redação vigente da Constituição Federal, a acumulação é",
+   "o": [
+    "permitida, pois a Constituição admite a acumulação de um cargo de professor com outro de qualquer natureza, havendo compatibilidade de horários e observado o teto.",
+    "vedada, pois a acumulação com cargo de professor exige que o outro cargo seja técnico ou científico.",
+    "vedada, pois os cargos pertencem a esferas federativas distintas.",
+    "permitida independentemente da compatibilidade de horários, por se tratar de cargo de professor.",
+    "permitida apenas se ambos os cargos forem da mesma esfera de governo."
+   ],
+   "a": 0,
+   "e": "A regra é não acumular cargos públicos, mas há exceções quando os horários são compatíveis. Com a EC 138/2025, um cargo de professor pode ser acumulado com outro de qualquer natureza. Antes, o outro precisava ser técnico ou científico, por isso cuidado com material antigo. O teto constitucional continua valendo.",
+   "x": [
+    "Correta: professor mais outro cargo de qualquer natureza é permitido pela EC 138/2025, com horários compatíveis e respeito ao teto.",
+    "Errada: essa era a redação antiga. Hoje o outro cargo pode ser de qualquer natureza.",
+    "Errada: a Constituição não exige que os cargos sejam da mesma esfera.",
+    "Errada: a compatibilidade de horários é sempre exigida.",
+    "Errada: não existe exigência de mesma esfera de governo."
+   ]
+  },
+  {
+   "n": "GP21",
+   "cap": 3,
+   "s": "Ao comparecer a uma unidade de atendimento de um órgão estadual para obter um serviço, Helena apresentou documento de identificação com fé pública no qual consta seu número de inscrição no Cadastro de Pessoas Físicas (CPF). O atendente exigiu, ainda, título de eleitor e certidão de nascimento para fins de identificação. Nos termos da Lei nº 13.460/2017, sem considerar eventuais casos excepcionais previstos em ato do ente, é correto afirmar que",
+   "o": [
+    "a exigência é válida, pois a identificação do cidadão requer a apresentação de, no mínimo, três documentos.",
+    "a exigência é válida, pois é vedado aos órgãos públicos utilizar o número do CPF para identificação.",
+    "a exigência é indevida, pois o documento de identificação com fé pública em que conste o número do CPF é suficiente para a identificação do cidadão, dispensada a apresentação de qualquer outro documento.",
+    "a exigência é indevida apenas porque a regra de suficiência do CPF aplica-se exclusivamente a órgãos federais.",
+    "a exigência é válida, desde que Helena declare por escrito os motivos de sua solicitação."
+   ],
+   "a": 2,
+   "e": "A Lei 13.460/2017 foi alterada para simplificar a identificação do cidadão. O número do CPF é suficiente, e o documento com fé pública que traga esse número dispensa outros. Pedir título de eleitor e certidão de nascimento só para identificar é exigência indevida.",
+   "x": [
+    "Errada: não existe mínimo de três documentos.",
+    "Errada: o uso do CPF não é proibido; a lei manda usá-lo como identificação suficiente.",
+    "Correta: o documento com fé pública contendo o CPF basta para identificar o cidadão.",
+    "Errada: a regra não se limita a órgãos federais; a lei vale para todos os entes.",
+    "Errada: não se exige declaração de motivos para se identificar ou ser atendido."
+   ]
+  },
+  {
+   "n": "GP22",
+   "cap": 3,
+   "s": "Um servidor do Banco Central do Brasil, conduzindo veículo oficial a serviço da autarquia, causou acidente que danificou o automóvel de um particular. À luz da Constituição Federal, é correto afirmar que",
+   "o": [
+    "apenas o servidor responde pelos danos, pessoalmente, por ter sido o causador direto do acidente.",
+    "o Banco Central somente responderá se o particular comprovar que o servidor agiu com dolo.",
+    "o particular deve acionar primeiro o servidor, respondendo a autarquia apenas de forma subsidiária.",
+    "o Banco Central não responde pelos danos, por ser autarquia de natureza especial, sem vinculação a Ministério.",
+    "o Banco Central responde pelos danos que seu agente, nessa qualidade, causou a terceiro, assegurado o direito de regresso contra o servidor nos casos de dolo ou culpa."
+   ],
+   "a": 4,
+   "e": "O art. 37, § 6º, traz a responsabilidade objetiva do Estado. A entidade paga o dano causado por seu agente, sem que a vítima precise provar culpa. Depois, a entidade pode cobrar do servidor (direito de regresso), mas só se ele agiu com dolo ou culpa. O Banco Central, como autarquia, segue essa regra.",
+   "x": [
+    "Errada: quem responde perante o particular é a autarquia; o servidor responde depois, em regresso.",
+    "Errada: a vítima não precisa provar dolo, pois a responsabilidade é objetiva.",
+    "Errada: não há essa ordem; a ação é dirigida contra a pessoa jurídica.",
+    "Errada: a natureza especial não afasta a responsabilidade civil do Banco Central.",
+    "Correta: a autarquia responde objetivamente e tem regresso contra o servidor em caso de dolo ou culpa."
+   ]
+  },
+  {
+   "n": "GP23",
+   "cap": 4,
+   "s": "Marta, chefe de uma divisão do Departamento de Administração, consolida os relatórios mensais elaborados por sua equipe antes de encaminhá-los à diretoria. Ao fazê-lo, suprime as informações sobre atrasos no cumprimento de prazos, para que a divisão seja percebida como mais eficiente.<br>A barreira à comunicação eficaz caracterizada na conduta de Marta é a",
+   "o": [
+    "percepção seletiva.",
+    "filtragem.",
+    "sobrecarga de informação.",
+    "apreensão comunicativa.",
+    "barreira física."
+   ],
+   "a": 1,
+   "e": "Filtragem é quando quem envia a mensagem a modifica de propósito para agradar ou parecer melhor a quem recebe. Marta tirou os atrasos do relatório antes de mandá-lo à diretoria. Não confunda com percepção seletiva, que acontece na cabeça de quem recebe.",
+   "x": [
+    "Errada: percepção seletiva é do receptor, que vê o que quer ver. Aqui quem distorce é a emissora.",
+    "Correta: Marta manipulou a informação para que a divisão parecesse mais eficiente, o que é filtragem.",
+    "Errada: sobrecarga é excesso de informação para processar, o que não ocorreu.",
+    "Errada: apreensão comunicativa é ansiedade para falar ou escrever, e não há sinal disso.",
+    "Errada: barreira física é ruído, distância ou falha de equipamento."
+   ]
+  },
+  {
+   "n": "GP24",
+   "cap": 4,
+   "s": "Uma equipe multifuncional foi criada recentemente para implantar um novo sistema. Nas últimas reuniões, seus membros vêm disputando quem deve liderar cada frente de trabalho, e alguns resistem às regras de funcionamento propostas pela coordenação.<br>Segundo o modelo de Tuckman, a equipe encontra-se no estágio de",
+   "o": [
+    "formação.",
+    "normatização.",
+    "desempenho.",
+    "tormenta.",
+    "interrupção."
+   ],
+   "a": 3,
+   "e": "Tuckman descreve a vida de uma equipe: formação, tormenta, normatização, desempenho e interrupção. A tormenta é a fase das brigas por liderança e da resistência às regras. Depois dela vêm os acordos (normatização) e a produção plena (desempenho).",
+   "x": [
+    "Errada: na formação predomina a incerteza e os membros ainda estão se conhecendo.",
+    "Errada: na normatização as regras já são aceitas e a coesão cresce.",
+    "Errada: no desempenho a equipe funciona bem e concentra energia na tarefa.",
+    "Correta: disputa por liderança e resistência às regras são sinais da tormenta.",
+    "Errada: a interrupção é o encerramento do grupo temporário."
+   ]
+  },
+  {
+   "n": "GP25",
+   "cap": 4,
+   "s": "Dois analistas divergem sobre qual indicador deve ser adotado para medir a qualidade do atendimento prestado por sua unidade. O debate é respeitoso, centrado no conteúdo do trabalho, e resulta na escolha de um indicador mais adequado do que os inicialmente propostos.<br>O conflito descrito é classificado como",
+   "o": [
+    "de tarefa e funcional.",
+    "intrapessoal e latente.",
+    "de relacionamento e disfuncional.",
+    "intergrupal e disfuncional.",
+    "de relacionamento e funcional."
+   ],
+   "a": 0,
+   "e": "O conflito de tarefa é sobre o conteúdo do trabalho; o de relacionamento é sobre as pessoas. Ele é funcional quando ajuda o grupo e disfuncional quando atrapalha. Aqui o debate foi respeitoso, sobre um indicador, e melhorou o resultado.",
+   "x": [
+    "Correta: o debate era sobre o trabalho (tarefa) e produziu um resultado melhor (funcional).",
+    "Errada: intrapessoal é o conflito dentro de uma só pessoa, e latente é o que ainda não apareceu.",
+    "Errada: não houve briga pessoal, e o resultado foi positivo.",
+    "Errada: não há dois grupos em disputa nem prejuízo ao desempenho.",
+    "Errada: é funcional, mas não é de relacionamento, pois o foco era o conteúdo."
+   ]
+  },
+  {
+   "n": "GP26",
+   "cap": 4,
+   "s": "Em uma divergência sobre a ordem de execução de tarefas, Renata percebe que a questão é muito mais importante para seu colega do que para ela e que, além disso, ele tem razão em seus argumentos. Renata, então, cede integralmente à proposta do colega, para preservar a harmonia.<br>O estilo de administração de conflitos adotado por Renata foi",
+   "o": [
+    "competição.",
+    "colaboração.",
+    "acomodação.",
+    "compromisso.",
+    "evitação."
+   ],
+   "a": 2,
+   "e": "Thomas-Kilmann mede duas coisas: quanto você defende o seu interesse e quanto atende o do outro. Na acomodação, a pessoa abre mão do próprio interesse e atende o do colega. Costuma ser adequada quando o assunto importa mais ao outro ou quando ele tem razão.",
+   "x": [
+    "Errada: competição é impor a própria vontade, o contrário do que Renata fez.",
+    "Errada: colaboração busca uma solução que atenda totalmente os dois lados.",
+    "Correta: ceder integralmente para preservar a harmonia é acomodação.",
+    "Errada: no compromisso cada um cede um pouco, mas Renata cedeu tudo.",
+    "Errada: evitação é fugir ou adiar o conflito, sem decidir. Renata resolveu a questão."
+   ]
+  },
+  {
+   "n": "GP27",
+   "cap": 4,
+   "s": "Nos termos do Decreto nº 9.203/2017, são mecanismos para o exercício da governança pública:",
+   "o": [
+    "planejamento, execução e controle.",
+    "integridade, transparência e confiabilidade.",
+    "avaliação, direcionamento e monitoramento.",
+    "liderança, estratégia e controle.",
+    "liderança, gestão e auditoria."
+   ],
+   "a": 3,
+   "e": "O art. 5º do Decreto 9.203/2017 traz três mecanismos de governança: liderança, estratégia e controle. A banca costuma trocar por avaliar, direcionar e monitorar, que são funções da governança, e não mecanismos. Também troca por princípios, como integridade e transparência.",
+   "x": [
+    "Errada: planejamento, execução e controle são funções ligadas à gestão.",
+    "Errada: integridade e confiabilidade são princípios, e transparência também está no rol de princípios.",
+    "Errada: avaliar, direcionar e monitorar são ações da governança, citadas na definição, e não os mecanismos.",
+    "Correta: são os três mecanismos do art. 5º.",
+    "Errada: só liderança é mecanismo; gestão e auditoria não integram o rol."
+   ]
+  },
+  {
+   "n": "GP28",
+   "cap": 4,
+   "s": "Assinale a opção que apresenta apenas princípios da governança pública expressamente previstos no Decreto nº 9.203/2017.",
+   "o": [
+    "Economicidade, eficácia e transparência.",
+    "Legalidade, impessoalidade e eficiência.",
+    "Equidade, participação e integridade.",
+    "Liderança, competência e motivação.",
+    "Capacidade de resposta, confiabilidade e melhoria regulatória."
+   ],
+   "a": 4,
+   "e": "O art. 3º do Decreto 9.203/2017 lista seis princípios. São eles: capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência. A banca mistura com princípios da Constituição ou do Referencial do TCU.",
+   "x": [
+    "Errada: transparência está no rol, mas economicidade e eficácia não.",
+    "Errada: legalidade, impessoalidade e eficiência são princípios do art. 37 da Constituição.",
+    "Errada: integridade está no decreto, mas equidade e participação é princípio do Referencial do TCU.",
+    "Errada: liderança é mecanismo, e competência e motivação não são princípios do decreto.",
+    "Correta: os três constam expressamente no art. 3º do decreto."
+   ]
+  },
+  {
+   "n": "GP29",
+   "cap": 4,
+   "s": "Em determinada autarquia federal, observam-se as seguintes atividades:<br>I. A diretoria analisa o cenário externo e define as prioridades institucionais para o biênio.<br>II. Um departamento elabora o cronograma de contratações e conduz os respectivos procedimentos licitatórios.<br>III. A diretoria acompanha, trimestralmente, um painel de indicadores de resultados institucionais.<br>Segundo o Referencial Básico de Governança Organizacional do TCU, constituem atividades próprias da governança o que se descreve em",
+   "o": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 2,
+   "e": "Governança avalia, direciona e monitora: ela decide o rumo e confere se está sendo seguido. Gestão planeja a execução, faz e controla o dia a dia. Definir prioridades e acompanhar indicadores de resultado é governança. Montar cronograma e conduzir licitações é gestão.",
+   "x": [
+    "Errada: a III também é governança, pois é monitoramento.",
+    "Errada: a II é atividade de gestão, porque é execução.",
+    "Correta: I é direcionar e III é monitorar, funções próprias da governança.",
+    "Errada: inclui a II, que é gestão, e deixa de fora a I.",
+    "Errada: a II não é governança, e sim gestão."
+   ]
+  },
+  {
+   "n": "GP30",
+   "cap": 4,
+   "s": "Lúcia, técnica de um órgão federal, descobre que um colega de sua equipe, muito querido por todos, vem registrando horas extras não trabalhadas. Os demais membros da equipe sugerem silenciar, para preservar o bom clima e o espírito de equipe.<br>À luz da Lei nº 8.112/1990 e do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, a conduta adequada de Lúcia é",
+   "o": [
+    "silenciar, pois o trabalho em equipe exige solidariedade entre os colegas.",
+    "levar a irregularidade ao conhecimento da autoridade superior ou, havendo suspeita de envolvimento desta, ao de outra autoridade competente para apuração.",
+    "corrigir os registros de ponto às escondidas, sem comunicar ninguém.",
+    "tratar o fato como mero conflito interpessoal e propor uma mediação informal entre os colegas.",
+    "expor o colega nas redes sociais, em nome da transparência."
+   ],
+   "a": 1,
+   "e": "O bom trabalho em equipe não inclui esconder irregularidades. A Lei 8.112/1990 (art. 116) manda o servidor levar as irregularidades à autoridade superior. Se houver suspeita de que ela está envolvida, deve procurar outra autoridade competente. Registrar hora extra não trabalhada é irregularidade, não um simples desentendimento.",
+   "x": [
+    "Errada: silenciar descumpre o dever legal, e solidariedade não cobre irregularidade.",
+    "Correta: é o que determina o dever de levar as irregularidades ao conhecimento da autoridade competente.",
+    "Errada: alterar registros às escondidas seria outra conduta irregular.",
+    "Errada: não é conflito interpessoal, e sim irregularidade que precisa ser apurada.",
+    "Errada: expor nas redes não é o caminho legal e fere o dever de discrição."
+   ]
+  }
+ ]
+}

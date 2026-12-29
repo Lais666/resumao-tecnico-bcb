@@ -1,0 +1,246 @@
+{
+ "id": "t10",
+ "n": "Segurança Institucional",
+ "c": [
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Qual a diferença entre ameaça e vulnerabilidade?",
+   "a": "Ameaça é o que tem potencial de causar dano; vulnerabilidade é a fraqueza explorável, que sozinha não causa dano. Pegadinha: incêndio é a ameaça, falta de extintor é a vulnerabilidade."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "O que é risco operacional segundo a Resolução CMN 4.557/2017?",
+   "a": "Possibilidade de perdas por eventos externos ou por falha, deficiência ou inadequação de processos internos, pessoas ou sistemas (art. 32). Pegadinha: inclui o risco legal."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Na ISO 31000, quais etapas formam o processo de avaliação de riscos?",
+   "a": "Identificação, análise e avaliação. A análise determina o nível do risco e a avaliação compara com os critérios para decidir. Pegadinha: o tratamento fica fora da avaliação."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Quem decide a classificação de um ativo: proprietário, custodiante ou usuário?",
+   "a": "O proprietário decide, o custodiante guarda e aplica a proteção, e o usuário usa. Pegadinha: a FGV põe o custodiante decidindo a classificação."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Qual a diferença entre risco inerente e risco residual? Como o TCU calcula o residual?",
+   "a": "Inerente é o risco antes dos controles; residual é o que sobra depois. Residual = inerente × (1 − nível de confiança no controle). Pegadinha: não se multiplica pelo nível de confiança."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Quais são as quatro respostas ao risco no modelo TCU/COSO?",
+   "a": "Evitar, reduzir (mitigar), compartilhar e aceitar. Pegadinha: aceitar não é ignorar, pois é decisão consciente, registrada e monitorada."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Ao contratar um seguro, o que acontece com o risco?",
+   "a": "Há compartilhamento, que afeta as consequências financeiras, não a probabilidade. Pegadinha: transferir não elimina o risco nem toda a responsabilidade do órgão."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Controle preventivo e controle corretivo atuam sobre o quê?",
+   "a": "O preventivo age antes e reduz principalmente a probabilidade; o corretivo age depois e reduz o impacto. Existem ainda os controles detectivos e dissuasórios."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Quais as faixas de nível de risco no método do TCU?",
+   "a": "Com P e I nas notas 1, 2, 5, 8 e 10: baixo abaixo de 10; médio de 10 a 39,99; alto de 40 a 79,99; extremo de 80 a 100."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Como se calcula o risco no método Mosler?",
+   "a": "I = F × S; D = P × E; PB = A × V; C = I + D; ER = C × PB. Pegadinha: em C, os fatores I e D são somados, não multiplicados."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "Qual a diferença entre RTO e RPO?",
+   "a": "RTO é o prazo para retomar a atividade; RPO é o ponto até onde se admite perder dados e define a frequência do backup. Pegadinha: a FGV troca um pelo outro."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "O que são MTPD e MBCO, e como o RTO se relaciona com o MTPD?",
+   "a": "MTPD é o tempo máximo tolerável de interrupção; MBCO é o mínimo a entregar durante a crise. O RTO deve ser menor que o MTPD."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "O que a análise de impacto nos negócios (BIA) mede e em que ordem entra?",
+   "a": "Mede o impacto da interrupção ao longo do tempo e define prioridades e prazos. Ordem: BIA, estratégia, plano e teste. Pegadinha: calcular probabilidade de ameaças é avaliação de riscos."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "Como se diferenciam hot site, warm site e cold site?",
+   "a": "Hot site é de recuperação rápida e cara; warm site é intermediário; cold site é lento e barato. Menor RTO e RPO significam maior custo."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "No Banco Central, o que significam as classes D0, D1, D5 e D21?",
+   "a": "Retomada no mesmo dia, em 1 dia útil, em 5 dias úteis e tolerância de até 21 dias úteis. Pegadinha: só o D21 não passa pela BIA."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "Segundo a IN GSI/PR 3/2021, com que frequência o plano de continuidade é testado e revisado?",
+   "a": "Testes regulares e revisão no mínimo anual. Pegadinha: já a Resolução CMN 4.557 (art. 20) fala em periodicidade adequada para testes e revisões."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "Quais são as três características essenciais de uma crise na doutrina policial?",
+   "a": "Compressão de tempo, ameaça à vida e não rotina (exige postura e planejamento não rotineiros e considerações legais)."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "Quais os objetivos do gerenciamento de crises, em ordem de prioridade?",
+   "a": "Primeiro preservar vidas, inclusive a do causador; depois aplicar a lei. Pegadinha: a banca inverte a ordem ou exclui o causador."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "Quais as alternativas táticas na gestão de uma crise?",
+   "a": "Negociação (preferencial), técnicas não letais, tiro de comprometimento e invasão tática. Pegadinha: invasão nunca é a primeira alternativa, e o negociador não decide."
+  },
+  {
+   "cap": 3,
+   "item": "3",
+   "q": "Quais os vértices do triângulo da fraude e o que o diamante acrescenta?",
+   "a": "Pressão, oportunidade e racionalização; o diamante acrescenta a capacidade. Os controles internos atuam sobretudo sobre a oportunidade."
+  },
+  {
+   "cap": 3,
+   "item": "3",
+   "q": "Na ACFE, qual fraude é mais frequente e qual causa maior perda mediana?",
+   "a": "A apropriação indevida de ativos é a mais frequente e de menor perda; a fraude em demonstrações é a menos frequente e de maior perda. A denúncia é o principal meio de detecção."
+  },
+  {
+   "cap": 3,
+   "item": "3",
+   "q": "Controles internos eliminam a fraude? Quem é o responsável primário pela prevenção?",
+   "a": "Não: dão segurança razoável, limitada por conluio, sobreposição da administração e custo-benefício. A responsabilidade primária é da administração; a auditoria interna (3ª linha) avalia com independência."
+  },
+  {
+   "cap": 3,
+   "item": "3",
+   "q": "Pela Lei 13.608/2018, quando a identidade do denunciante pode ser revelada?",
+   "a": "Só em caso de relevante interesse público ou interesse concreto para a apuração, com comunicação prévia e concordância formal do informante (art. 4º-B). Pegadinha: decisão da autoridade não basta."
+  },
+  {
+   "cap": 3,
+   "item": "3",
+   "q": "Quais valores a Lei 13.608/2018 prevê para ressarcimento e recompensa ao informante?",
+   "a": "Ressarcimento em dobro dos danos materiais causados por retaliação e recompensa de até 5% do valor recuperado (art. 4º-C). Pegadinha: a recompensa poderá ser fixada, não é obrigatória."
+  },
+  {
+   "cap": 3,
+   "item": "3",
+   "q": "Diferencie concussão e corrupção passiva.",
+   "a": "Concussão (art. 316 do CP) é exigir vantagem; corrupção passiva (art. 317) é solicitar, receber ou aceitar promessa. Pegadinha: o verbo exigir define a concussão."
+  },
+  {
+   "cap": 3,
+   "item": "3",
+   "q": "Peculato-apropriação e peculato-furto: qual o critério de distinção?",
+   "a": "A posse: se o funcionário já tinha o bem em razão do cargo, é apropriação; se não tinha, mas usou a facilidade do cargo, é furto (art. 312 do CP)."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Qual a diferença entre inteligência e contrainteligência?",
+   "a": "Inteligência obtém, analisa e dissemina conhecimento para a decisão; contrainteligência previne, detecta, obstrui e neutraliza a inteligência adversa."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "O que distingue inteligência competitiva de espionagem?",
+   "a": "A inteligência competitiva usa apenas meios lícitos e éticos. Suborno de empregado do concorrente ou uso de segredo é concorrência desleal (Lei 9.279/1996, art. 195). Dado público segue sujeito à LGPD."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "No ciclo de inteligência, qual fase agrega valor? O que são KIT e KIQ?",
+   "a": "A análise transforma informação em inteligência. KIT é o tema-chave de inteligência e KIQ é a pergunta-chave. O número de fases do ciclo varia conforme o autor."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Na matriz SWOT, quais fatores são internos e quais são externos?",
+   "a": "Forças e fraquezas são internas; oportunidades e ameaças são externas. Pegadinha: falta de treinamento da equipe é fraqueza, não ameaça."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "O que garantem disponibilidade, integridade, confidencialidade, autenticidade e irretratabilidade?",
+   "a": "Acesso quando preciso; ausência de alteração indevida; acesso só por autorizados; autoria verdadeira; impossibilidade de negar o ato. Pegadinha: assinatura digital não garante confidencialidade."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Diferencie necessidade de conhecer e privilégio mínimo.",
+   "a": "Necessidade de conhecer: informação restrita só a quem precisa dela para o cargo. Privilégio mínimo: apenas o conjunto mínimo de permissões. Pegadinha: a banca troca os dois."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Quando há autenticação em dois fatores de verdade?",
+   "a": "Quando se combinam famílias diferentes: algo que se sabe, algo que se tem e algo que se é. Pegadinha: senha mais pergunta secreta não é 2FA."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Na IN GSI/PR 3/2021, quem elabora e quem aprova os documentos de gestão de riscos?",
+   "a": "O agente elabora e o gestor aprova. O relatório de identificação, análise e avaliação é atualizado anualmente e sempre que houver alteração em fator de risco."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Quais as opções de tratamento de risco em segurança da informação?",
+   "a": "Modificar (reduzir), reter (aceitar), evitar e compartilhar (transferir). Pegadinha: compartilhar não transfere a responsabilidade legal, e sempre resta risco residual."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Qual a diferença entre vírus, worm e ransomware?",
+   "a": "Vírus precisa de um hospedeiro; worm se propaga sozinho pela rede; ransomware cifra os dados e pede resgate. Pegadinha: e-mail falso é a porta de entrada (phishing), não o malware."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Qual a diferença entre phishing e pharming?",
+   "a": "No phishing, a vítima é enganada por mensagem ou link falso; no pharming, mesmo digitando o endereço correto, é levada a um site falso. HTTPS não prova que o site é legítimo."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Suspeitou de infecção ou incidente no computador do Banco Central: o que fazer?",
+   "a": "Parar e comunicar imediatamente à Etir e à chefia (PSIBC, art. 49), preservando evidências. Pegadinha: não formatar por conta própria nem esconder; a suspeita também deve ser comunicada."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Pela LGPD, a quem e em que prazo comunicar um incidente com dados pessoais?",
+   "a": "À ANPD e ao titular, quando houver risco ou dano relevante (art. 48). A regra da Resolução CD/ANPD 15/2024 é de três dias úteis."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "O crime de invasão de dispositivo (CP, art. 154-A) exige violar mecanismo de segurança ou causar prejuízo?",
+   "a": "Não. Vale para dispositivo conectado ou não; a pena é de reclusão de 1 a 4 anos e o prejuízo econômico apenas aumenta a pena."
+  }
+ ]
+}

@@ -1,0 +1,636 @@
+{
+ "id": "t3",
+ "n": "Letramento em Tecnologia",
+ "q": [
+  {
+   "n": "T1",
+   "cap": 1,
+   "s": "Com a utilização de um sistema gerenciador de banco de dados, é possível alterar a estrutura de armazenamento dos dados sem que seja necessário, obrigatoriamente, modificar os programas que os acessam. A característica do SGBD que possibilita essa situação é denominada",
+   "o": [
+    "controle de concorrência.",
+    "controle de redundância.",
+    "independência de dados.",
+    "múltiplas interfaces.",
+    "recuperação de falhas."
+   ],
+   "a": 2,
+   "e": "O enunciado diz que se muda a forma de guardar os dados e os programas continuam funcionando. Isso é independência de dados: o SGBD fica no meio e esconde os detalhes de armazenamento. Mais precisamente, quando a mudança é só na estrutura física, fala-se em independência física. Guarde a ideia: mexeu no porão, a sala não precisa mudar.",
+   "x": [
+    "Errada: controle de concorrência organiza o acesso de vários usuários ao mesmo tempo, sem relação com mudar o armazenamento.",
+    "Errada: controle de redundância evita repetir dados sem necessidade, mas não protege os programas de mudanças na estrutura.",
+    "Correta: a independência de dados permite alterar a estrutura de armazenamento sem precisar reescrever os programas.",
+    "Errada: múltiplas interfaces são as várias formas de o usuário interagir com o SGBD, como telas e linguagem de consulta.",
+    "Errada: recuperação de falhas serve para restaurar o banco depois de um problema, como queda de energia."
+   ]
+  },
+  {
+   "n": "T2",
+   "cap": 1,
+   "s": "Em uma instituição de ensino, cada aluno cursa uma ou mais disciplinas; cada disciplina é ministrada por um único professor e aceita um ou mais alunos; e um professor pode ministrar mais de uma disciplina. Considere as afirmativas a seguir.<br>I. Alunos e professores possuem, entre si, relação do tipo N:M.<br>II. Professores e disciplinas possuem, entre si, relação do tipo 1:N.<br>III. Cada professor ministra, necessariamente, uma única disciplina.<br>Está correto o que se afirma em",
+   "o": [
+    "I, apenas.",
+    "II, apenas.",
+    "III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "a": 3,
+   "e": "Monte as ligações com calma. Um aluno cursa várias disciplinas, que podem ter professores diferentes, e cada professor tem vários alunos: entre aluno e professor a relação é N:M. Um professor dá várias disciplinas e cada disciplina tem um só professor: relação 1:N. A afirmativa III contradiz o texto, que permite ao professor ministrar mais de uma disciplina.",
+   "x": [
+    "Errada: a I é verdadeira, mas a II também é.",
+    "Errada: a II é verdadeira, mas a I também é, pois aluno e professor se ligam muitos para muitos por meio das disciplinas.",
+    "Errada: a III é falsa, porque o enunciado diz que um professor pode ministrar mais de uma disciplina.",
+    "Correta: aluno e professor têm relação N:M e professor e disciplina têm relação 1:N.",
+    "Errada: inclui a III, que é falsa."
+   ]
+  },
+  {
+   "n": "T3",
+   "cap": 1,
+   "s": "Considere as tabelas T1(A, B), cuja chave primária é A, e T2(C, D), cuja chave primária é C, sendo D chave estrangeira que referencia T1. Deseja-se que o relacionamento entre T1 e T2 passe a ser do tipo 1:1, sem criação de novas tabelas e mantendo a estrutura normalizada. Para isso, deve-se",
+   "o": [
+    "criar uma terceira tabela contendo as colunas A e C.",
+    "definir a coluna B como UNIQUE em T1.",
+    "excluir a restrição de chave primária de T2.",
+    "definir a coluna D como UNIQUE em T2.",
+    "incluir a coluna D na chave primária de T2."
+   ],
+   "a": 3,
+   "e": "Hoje, como D é chave estrangeira comum, várias linhas de T2 podem apontar para a mesma linha de T1, o que é 1:N. Para virar 1:1, cada valor de A só pode aparecer uma vez em D. A restrição UNIQUE faz exatamente isso, sem criar tabela e sem estragar a normalização.",
+   "x": [
+    "Errada: uma terceira tabela é proibida pelo enunciado e, sem restrições de unicidade, serviria para N:M.",
+    "Errada: tornar B único não limita quantas linhas de T2 apontam para a mesma linha de T1.",
+    "Errada: retirar a chave primária de T2 elimina a identificação das linhas e não garante 1:1.",
+    "Correta: com D declarada UNIQUE, cada registro de T1 é referenciado por no máximo um registro de T2.",
+    "Errada: a chave composta (C, D) só impede repetir o par, então o mesmo D ainda pode aparecer várias vezes."
+   ]
+  },
+  {
+   "n": "T4",
+   "cap": 1,
+   "s": "No sistema de protocolo de um órgão público, cada processo é autuado por uma única unidade administrativa, e uma unidade pode autuar vários processos ou nenhum. Na implementação desse relacionamento em um banco de dados relacional, o procedimento correto é",
+   "o": [
+    "incluir o número do processo como chave estrangeira na tabela UNIDADE.",
+    "incluir o código da unidade como chave estrangeira na tabela PROCESSO.",
+    "criar, obrigatoriamente, uma tabela associativa entre UNIDADE e PROCESSO.",
+    "unir as tabelas UNIDADE e PROCESSO em uma única tabela.",
+    "declarar o código da unidade como chave primária da tabela PROCESSO."
+   ],
+   "a": 1,
+   "e": "Uma unidade autua vários processos e cada processo tem uma só unidade: é relacionamento 1:N. A regra é simples: a chave estrangeira vai no lado N, ou seja, no lado dos muitos. Então a tabela PROCESSO recebe o código da unidade.",
+   "x": [
+    "Errada: pôr o número do processo em UNIDADE só permitiria um processo por unidade ou obrigaria a repetir a unidade.",
+    "Correta: em relacionamento 1:N, a chave do lado 1 (unidade) vira chave estrangeira no lado N (processo).",
+    "Errada: tabela associativa é obrigatória em relacionamento N:M, não em 1:N.",
+    "Errada: juntar as tabelas repetiria os dados da unidade em cada processo, gerando redundância.",
+    "Errada: se o código da unidade fosse chave primária de PROCESSO, cada unidade só poderia ter um processo."
+   ]
+  },
+  {
+   "n": "T5",
+   "cap": 1,
+   "s": "Em um banco de dados implementado no PostgreSQL, a tabela SERVIDOR possui a coluna cod_setor, opcional, definida como chave estrangeira que referencia a tabela SETOR, sem declaração de ação referencial. Ao se tentar excluir um registro de SETOR ao qual estão vinculados servidores,",
+   "o": [
+    "os servidores vinculados são excluídos automaticamente.",
+    "a coluna cod_setor dos servidores vinculados passa a conter valor nulo.",
+    "a operação é rejeitada, com mensagem de erro.",
+    "o setor é excluído, e os servidores mantêm o código do setor excluído.",
+    "o SGBD cria automaticamente um setor substituto."
+   ],
+   "a": 2,
+   "e": "Quando a chave estrangeira é criada sem dizer o que fazer na exclusão, o PostgreSQL usa o padrão NO ACTION. Na prática, ele não deixa apagar um setor que ainda tem servidores ligados a ele e mostra um erro. Excluir em cascata ou deixar nulo só acontece se isso for declarado.",
+   "x": [
+    "Errada: a exclusão automática dos servidores exige a cláusula ON DELETE CASCADE.",
+    "Errada: deixar o campo nulo exige a cláusula ON DELETE SET NULL, mesmo que a coluna seja opcional.",
+    "Correta: sem ação declarada, o padrão é impedir a exclusão do registro referenciado e emitir erro.",
+    "Errada: isso deixaria servidores apontando para um setor inexistente, o que viola a integridade referencial.",
+    "Errada: o SGBD nunca inventa registros substitutos por conta própria."
+   ]
+  },
+  {
+   "n": "T6",
+   "cap": 1,
+   "s": "A tabela PROTOCOLO de um banco de dados relacional possui as colunas numero, data_entrada, assunto, interessado, cod_unidade, situacao e prazo, e armazena, atualmente, 350 registros. O grau e a cardinalidade dessa relação são, respectivamente,",
+   "o": [
+    "350 e 7.",
+    "7 e 7.",
+    "350 e 350.",
+    "7 e 350.",
+    "6 e 350."
+   ],
+   "a": 3,
+   "e": "Grau é o número de colunas (atributos) e cardinalidade é o número de linhas (tuplas) da tabela. Conte as colunas do enunciado: são 7. A tabela tem 350 registros, logo a cardinalidade é 350. A ordem pedida é grau primeiro.",
+   "x": [
+    "Errada: inverte os conceitos, pois 350 é a cardinalidade e 7 é o grau.",
+    "Errada: a cardinalidade é o número de linhas, 350, e não 7.",
+    "Errada: o grau é o número de colunas, 7, e não 350.",
+    "Correta: são 7 colunas (grau) e 350 linhas (cardinalidade).",
+    "Errada: há 7 colunas; 6 é erro de contagem."
+   ]
+  },
+  {
+   "n": "T7",
+   "cap": 1,
+   "s": "Na modelagem do cadastro de servidores de uma autarquia, verificou-se que cada servidor pode informar um ou mais números de telefone. À luz do modelo relacional, a forma mais adequada de representar essa situação é",
+   "o": [
+    "armazenar todos os telefones em uma única coluna da tabela SERVIDOR, separados por vírgula.",
+    "criar, na tabela SERVIDOR, as colunas telefone1, telefone2 e telefone3.",
+    "tratar o telefone como atributo derivado, calculado a partir da matrícula.",
+    "definir o telefone como chave primária da tabela SERVIDOR.",
+    "criar uma tabela de telefones, com chave estrangeira que referencia a tabela SERVIDOR."
+   ],
+   "a": 4,
+   "e": "Telefone é um atributo multivalorado, porque a mesma pessoa pode ter vários. No modelo relacional, cada célula guarda um só valor. A solução é criar uma tabela própria de telefones, com uma linha para cada número, ligada ao servidor por chave estrangeira.",
+   "x": [
+    "Errada: vários números numa só célula ferem a primeira forma normal, que exige valores atômicos.",
+    "Errada: colunas numeradas limitam a quantidade de telefones e deixam muitos campos vazios.",
+    "Errada: atributo derivado é calculado a partir de outros, e telefone não se calcula pela matrícula.",
+    "Errada: telefone não identifica o servidor, pois pode mudar, faltar ou ser compartilhado.",
+    "Correta: a tabela separada aceita qualquer quantidade de telefones e mantém a ligação com o servidor."
+   ]
+  },
+  {
+   "n": "T8",
+   "cap": 2,
+   "s": "<blockquote>Considere o banco de dados relacional composto pelas tabelas a seguir.<br><b>DEPARTAMENTO</b><table><tr><th>id_depto (PK)</th><th>nome</th></tr><tr><td>10</td><td>Logística</td></tr><tr><td>20</td><td>Pessoal</td></tr><tr><td>30</td><td>Segurança</td></tr></table><b>SERVIDOR</b><table><tr><th>matricula (PK)</th><th>nome</th><th>salario</th><th>cidade</th><th>id_depto (FK)</th></tr><tr><td>1</td><td>Ana</td><td>5000</td><td>Brasília</td><td>10</td></tr><tr><td>2</td><td>Bruno</td><td>6500</td><td>Recife</td><td>20</td></tr><tr><td>3</td><td>Carla</td><td>7200</td><td>Brasília</td><td>10</td></tr><tr><td>4</td><td>Davi</td><td>4800</td><td>Belém</td><td>NULL</td></tr></table></blockquote>Considere a consulta a seguir.<pre><code>SELECT nome FROM servidor WHERE nome LIKE '_a%';</code></pre>O resultado obtido é",
+   "o": [
+    "Ana.",
+    "Ana e Carla.",
+    "Bruno.",
+    "Ana, Carla e Davi.",
+    "Carla e Davi."
+   ],
+   "a": 4,
+   "e": "No operador LIKE, o sublinhado vale exatamente um caractere e o símbolo % vale qualquer quantidade, inclusive nenhuma. O padrão '_a%' pede, portanto, nomes cuja segunda letra seja 'a'. Carla e Davi atendem; Ana tem 'n' na segunda posição e Bruno tem 'r'.",
+   "x": [
+    "Errada: em Ana a segunda letra é 'n', não 'a'.",
+    "Errada: Carla atende, mas Ana não.",
+    "Errada: em Bruno a segunda letra é 'r'.",
+    "Errada: Carla e Davi atendem, mas Ana não.",
+    "Correta: apenas Carla e Davi têm 'a' como segunda letra."
+   ]
+  },
+  {
+   "n": "T9",
+   "cap": 2,
+   "s": "<blockquote>Considere o banco de dados relacional composto pelas tabelas a seguir.<br><b>DEPARTAMENTO</b><table><tr><th>id_depto (PK)</th><th>nome</th></tr><tr><td>10</td><td>Logística</td></tr><tr><td>20</td><td>Pessoal</td></tr><tr><td>30</td><td>Segurança</td></tr></table><b>SERVIDOR</b><table><tr><th>matricula (PK)</th><th>nome</th><th>salario</th><th>cidade</th><th>id_depto (FK)</th></tr><tr><td>1</td><td>Ana</td><td>5000</td><td>Brasília</td><td>10</td></tr><tr><td>2</td><td>Bruno</td><td>6500</td><td>Recife</td><td>20</td></tr><tr><td>3</td><td>Carla</td><td>7200</td><td>Brasília</td><td>10</td></tr><tr><td>4</td><td>Davi</td><td>4800</td><td>Belém</td><td>NULL</td></tr></table></blockquote>Um analista deseja listar os servidores ainda sem lotação e escreve a consulta a seguir.<pre><code>SELECT nome FROM servidor WHERE id_depto = NULL;</code></pre>Considerando o comportamento padrão da linguagem SQL, a consulta retorna",
+   "o": [
+    "Davi.",
+    "nenhuma linha, pois a comparação com NULL por meio do operador de igualdade não resulta em verdadeiro.",
+    "Ana, Bruno e Carla.",
+    "todas as quatro linhas da tabela.",
+    "Davi e Bruno."
+   ],
+   "a": 1,
+   "e": "NULL significa valor desconhecido ou ausente. Comparar qualquer coisa com NULL usando o sinal de igual resulta em desconhecido, e o WHERE só devolve linhas em que a condição é verdadeira. Para achar os servidores sem lotação, o certo é escrever id_depto IS NULL.",
+   "x": [
+    "Errada: Davi só apareceria se a condição fosse id_depto IS NULL.",
+    "Correta: a comparação com = NULL nunca é verdadeira, então nenhuma linha é retornada.",
+    "Errada: esses três seriam o resultado de id_depto IS NOT NULL.",
+    "Errada: uma condição que nunca é verdadeira não devolve todas as linhas.",
+    "Errada: Bruno tem departamento (20) e, de todo modo, = NULL não retorna nada."
+   ]
+  },
+  {
+   "n": "T10",
+   "cap": 2,
+   "s": "Em uma tabela de acompanhamento de processos, deseja-se que o sistema verifique se o valor inserido em determinado campo de data preserva a cronologia das etapas, isto é, que não seja anterior à data da etapa precedente. A cláusula SQL que implementa essa restrição é",
+   "o": [
+    "CHECK.",
+    "FOREIGN KEY.",
+    "NOT NULL.",
+    "PRIMARY KEY.",
+    "UNIQUE."
+   ],
+   "a": 0,
+   "e": "A questão pede uma regra que confira se o valor digitado respeita uma condição, no caso uma data que não pode ser anterior a outra. Quem faz validação de condição é a restrição CHECK. As demais restrições cuidam de ligação entre tabelas, preenchimento obrigatório ou unicidade.",
+   "x": [
+    "Correta: CHECK define uma condição que os valores precisam satisfazer para serem aceitos.",
+    "Errada: FOREIGN KEY garante que o valor exista na tabela referenciada, não compara datas.",
+    "Errada: NOT NULL apenas obriga o preenchimento do campo.",
+    "Errada: PRIMARY KEY identifica cada linha de forma única e não nula.",
+    "Errada: UNIQUE só impede valores repetidos."
+   ]
+  },
+  {
+   "n": "T11",
+   "cap": 2,
+   "s": "No modelo relacional, as restrições de integridade de entidade e de integridade referencial significam, respectivamente, que",
+   "o": [
+    "nenhum atributo que participa da chave primária pode assumir valor nulo; os valores da chave estrangeira, quando diferentes de nulo, devem existir na tabela em que são chave primária.",
+    "os valores da chave estrangeira, quando diferentes de nulo, devem existir na tabela em que são chave primária; nenhum atributo que participa da chave primária pode assumir valor nulo.",
+    "nenhum atributo que participa da chave primária pode assumir valor nulo; a chave estrangeira deve existir na tabela referenciada somente quando for nula.",
+    "a chave estrangeira deve existir na tabela referenciada somente quando for nula; nenhum atributo que participa da chave primária pode assumir valor nulo.",
+    "a chave primária deve ser sempre não nula; a chave estrangeira deve existir somente quando seu valor for igual a nulo."
+   ],
+   "a": 0,
+   "e": "São duas regras clássicas. Integridade de entidade: nada que faça parte da chave primária pode ser nulo, senão a linha fica sem identificação. Integridade referencial: a chave estrangeira preenchida precisa apontar para um valor que exista. A palavra respectivamente exige essa ordem.",
+   "x": [
+    "Correta: apresenta primeiro a integridade de entidade e depois a referencial, ambas bem definidas.",
+    "Errada: as duas definições estão certas, mas na ordem invertida.",
+    "Errada: a chave estrangeira precisa existir na tabela referenciada quando não é nula, e não quando é nula.",
+    "Errada: inverte a ordem e ainda erra a regra da chave estrangeira.",
+    "Errada: um valor nulo não aponta para nada, então a exigência de existência vale para valores não nulos."
+   ]
+  },
+  {
+   "n": "T12",
+   "cap": 2,
+   "s": "<blockquote>Considere o banco de dados relacional composto pelas tabelas a seguir.<br><b>DEPARTAMENTO</b><table><tr><th>id_depto (PK)</th><th>nome</th></tr><tr><td>10</td><td>Logística</td></tr><tr><td>20</td><td>Pessoal</td></tr><tr><td>30</td><td>Segurança</td></tr></table><b>SERVIDOR</b><table><tr><th>matricula (PK)</th><th>nome</th><th>salario</th><th>cidade</th><th>id_depto (FK)</th></tr><tr><td>1</td><td>Ana</td><td>5000</td><td>Brasília</td><td>10</td></tr><tr><td>2</td><td>Bruno</td><td>6500</td><td>Recife</td><td>20</td></tr><tr><td>3</td><td>Carla</td><td>7200</td><td>Brasília</td><td>10</td></tr><tr><td>4</td><td>Davi</td><td>4800</td><td>Belém</td><td>NULL</td></tr></table></blockquote>A chave estrangeira id_depto da tabela SERVIDOR foi definida com a cláusula ON DELETE CASCADE. Ao executar o comando <code>DELETE FROM departamento WHERE id_depto = 10;</code>,",
+   "o": [
+    "a exclusão é rejeitada, pois há servidores vinculados ao departamento.",
+    "o departamento é excluído e Ana e Carla passam a ter id_depto nulo.",
+    "apenas os servidores Ana e Carla são excluídos, permanecendo o departamento.",
+    "o departamento 10 e os servidores Ana e Carla são excluídos.",
+    "a tabela SERVIDOR é removida do banco de dados."
+   ],
+   "a": 3,
+   "e": "ON DELETE CASCADE significa exclusão em cascata: ao apagar o registro pai, os registros filhos que apontam para ele são apagados junto. O departamento 10 tem Ana e Carla vinculadas. Assim, saem o departamento e as duas servidoras.",
+   "x": [
+    "Errada: a rejeição ocorreria no padrão NO ACTION ou com RESTRICT, não com CASCADE.",
+    "Errada: deixar o campo nulo é o efeito de ON DELETE SET NULL.",
+    "Errada: o departamento também é excluído, pois ele é o alvo do comando DELETE.",
+    "Correta: a cascata apaga o departamento 10 e os servidores ligados a ele, Ana e Carla.",
+    "Errada: a cascata apaga linhas, nunca a tabela inteira."
+   ]
+  },
+  {
+   "n": "T13",
+   "cap": 2,
+   "s": "A tabela Pedido possui chave primária composta pelas colunas ID_PEDIDO e ID_CLIENTE. Todos os seus atributos são atômicos, e a coluna não chave NOME_CLIENTE depende funcionalmente apenas de ID_CLIENTE. Essa tabela está normalizada, no máximo, na",
+   "o": [
+    "1FN.",
+    "2FN.",
+    "3FN.",
+    "4FN.",
+    "5FN."
+   ],
+   "a": 0,
+   "e": "Valores atômicos já garantem a 1FN. Para estar na 2FN, nenhuma coluna fora da chave pode depender de apenas um pedaço da chave composta. NOME_CLIENTE depende só de ID_CLIENTE, que é parte da chave. É dependência parcial, e a tabela para na 1FN.",
+   "x": [
+    "Correta: a dependência parcial de NOME_CLIENTE impede a 2FN, então o máximo é 1FN.",
+    "Errada: a 2FN proíbe a dependência parcial que existe nessa tabela.",
+    "Errada: a 3FN exige estar antes na 2FN.",
+    "Errada: a 4FN exige cumprir as formas anteriores e a tabela falha já na 2FN.",
+    "Errada: a 5FN é a mais exigente e também depende das formas anteriores."
+   ]
+  },
+  {
+   "n": "T14",
+   "cap": 2,
+   "s": "Em um sistema gerenciador de banco de dados, uma transação não deve sofrer interferência de outras transações executadas simultaneamente, e o seu resultado parcial não deve ser acessado por outras transações até a sua efetivação. Essa propriedade é denominada",
+   "o": [
+    "atomicidade.",
+    "consistência.",
+    "isolamento.",
+    "durabilidade.",
+    "normalização."
+   ],
+   "a": 2,
+   "e": "A propriedade que impede uma transação de atrapalhar ou enxergar o resultado parcial de outra é o isolamento. Ele é o I da sigla ACID. Pense em cada transação trabalhando em uma sala fechada até terminar.",
+   "x": [
+    "Errada: atomicidade é o tudo ou nada da própria transação.",
+    "Errada: consistência é levar o banco de um estado válido a outro estado válido.",
+    "Correta: o isolamento impede que transações simultâneas interfiram umas nas outras ou vejam resultados não efetivados.",
+    "Errada: durabilidade garante que o que foi efetivado não se perde, mesmo com falhas.",
+    "Errada: normalização é técnica de organização de tabelas, não propriedade de transação."
+   ]
+  },
+  {
+   "n": "T15",
+   "cap": 2,
+   "s": "Uma unidade de inteligência de um órgão público pretende mapear as relações entre pessoas, empresas e contas bancárias, a fim de identificar caminhos suspeitos de movimentação entre elas. O modelo de banco de dados NoSQL mais adequado a essa finalidade é o",
+   "o": [
+    "chave-valor.",
+    "orientado a grafos.",
+    "orientado a documentos.",
+    "colunar (família de colunas).",
+    "relacional normalizado."
+   ],
+   "a": 1,
+   "e": "Quando o que interessa são as ligações entre coisas, como pessoas, empresas e contas, o banco de grafos é o indicado. Ele guarda os elementos como nós e as relações como arestas. Assim, seguir um caminho de movimentações fica natural e rápido.",
+   "x": [
+    "Errada: chave-valor é ótimo para buscar um item pela chave, mas não para percorrer relações.",
+    "Correta: o banco orientado a grafos foi feito para mapear conexões e caminhos entre entidades.",
+    "Errada: o banco de documentos agrupa informações em documentos, como JSON, sem foco em caminhos.",
+    "Errada: o colunar é voltado a grandes volumes e consultas por colunas, não a redes de relações.",
+    "Errada: o relacional não é um modelo NoSQL, e o enunciado pede um modelo NoSQL."
+   ]
+  },
+  {
+   "n": "T16",
+   "cap": 3,
+   "s": "O gestor de uma unidade determinou que fosse realizada, diariamente, a cópia de segurança apenas dos arquivos de determinada pasta que tenham sido alterados em relação ao último backup completo dessa pasta.<br>O tipo de backup solicitado é o:",
+   "o": [
+    "de imagem da máquina virtual.",
+    "diferencial.",
+    "completo.",
+    "incremental.",
+    "offline."
+   ],
+   "a": 1,
+   "e": "O backup diferencial copia tudo o que mudou desde o último backup completo. O incremental copia só o que mudou desde o último backup, de qualquer tipo. A frase do enunciado, em relação ao último backup completo, entrega a resposta.",
+   "x": [
+    "Errada: imagem de máquina virtual copia o sistema inteiro, não apenas os arquivos alterados de uma pasta.",
+    "Correta: o diferencial guarda as alterações feitas desde o último backup completo.",
+    "Errada: o completo copia todos os arquivos, alterados ou não.",
+    "Errada: o incremental tem como referência o último backup realizado, que pode ser outro incremental.",
+    "Errada: offline indica que a cópia fica desconectada, não qual conteúdo é copiado."
+   ]
+  },
+  {
+   "n": "T17",
+   "cap": 3,
+   "s": "Uma cliente solicitou empréstimo a um banco e recebeu proposta com taxa de juros muito superior à praticada no mercado. Verificou-se que a decisão, tomada de forma automatizada, utilizara informações cadastrais de uma homônima, com histórico de inadimplência.<br>À luz da LGPD, o princípio violado na situação é o da:",
+   "o": [
+    "finalidade.",
+    "não discriminação.",
+    "segurança.",
+    "adequação.",
+    "qualidade dos dados."
+   ],
+   "a": 4,
+   "e": "A decisão foi tomada com dados de outra pessoa, que tinha o mesmo nome. Ou seja, os dados usados eram errados. O princípio da qualidade dos dados garante ao titular exatidão, clareza, relevância e atualização das informações tratadas.",
+   "x": [
+    "Errada: finalidade exige propósito legítimo e informado, e o problema não foi o propósito.",
+    "Errada: não discriminação proíbe tratamento para fins discriminatórios ilícitos ou abusivos; aqui houve erro de cadastro.",
+    "Errada: segurança trata da proteção contra acessos não autorizados e incidentes.",
+    "Errada: adequação é a compatibilidade do tratamento com a finalidade informada ao titular.",
+    "Correta: usar informações de uma homônima viola a exatidão exigida pela qualidade dos dados."
+   ]
+  },
+  {
+   "n": "T18",
+   "cap": 3,
+   "s": "Um órgão público realiza backup completo de seus arquivos todos os domingos à noite e backup incremental de segunda-feira a sábado, também à noite. Na manhã de quinta-feira, antes da rotina de backup desse dia, o servidor de arquivos sofre falha irrecuperável de disco.<br>Para restaurar os dados no estado mais recente possível, serão necessários os backups de:",
+   "o": [
+    "quarta-feira, apenas.",
+    "domingo e quarta-feira.",
+    "domingo, segunda-feira, terça-feira e quarta-feira.",
+    "domingo, apenas.",
+    "segunda-feira, terça-feira e quarta-feira."
+   ],
+   "a": 2,
+   "e": "O incremental copia apenas o que mudou desde o backup anterior. Por isso, para reconstruir tudo, é preciso o completo de domingo e todos os incrementais feitos depois dele, na ordem. A falha foi na quinta antes da rotina, então o último é o de quarta.",
+   "x": [
+    "Errada: o incremental de quarta traz só as mudanças daquele dia.",
+    "Errada: essa seria a combinação do backup diferencial, não do incremental.",
+    "Correta: completo de domingo mais os incrementais de segunda, terça e quarta.",
+    "Errada: só o de domingo perderia as alterações dos dias seguintes.",
+    "Errada: sem o completo de domingo não há base para restaurar."
+   ]
+  },
+  {
+   "n": "T19",
+   "cap": 3,
+   "s": "Lúcia deseja enviar a Marcos um documento eletrônico de modo que apenas Marcos consiga lê-lo. Ambos possuem pares de chaves válidos de criptografia assimétrica.<br>Para atingir esse objetivo, Lúcia deve cifrar o documento com:",
+   "o": [
+    "a sua própria chave privada.",
+    "a sua própria chave pública.",
+    "a chave privada de Marcos.",
+    "a chave pública de Marcos.",
+    "o hash do documento."
+   ],
+   "a": 3,
+   "e": "Na criptografia assimétrica, o que se cifra com a chave pública só se abre com a privada correspondente. Para só Marcos ler, Lúcia usa a chave pública de Marcos. Como apenas ele tem a chave privada, apenas ele decifra.",
+   "x": [
+    "Errada: qualquer pessoa com a chave pública de Lúcia abriria o documento; isso serve para assinatura, não para sigilo.",
+    "Errada: só a própria Lúcia, com sua chave privada, conseguiria abrir.",
+    "Errada: Lúcia não tem e não deve ter a chave privada de Marcos.",
+    "Correta: somente a chave privada de Marcos decifra o que foi cifrado com a chave pública dele.",
+    "Errada: hash é um resumo para conferir integridade, não serve como chave de cifragem."
+   ]
+  },
+  {
+   "n": "T20",
+   "cap": 3,
+   "s": "A empresa contratada por uma autarquia para operar um sistema de atendimento ao público descobriu que uma falha de configuração expôs, na internet, as senhas de acesso de milhares de usuários do sistema.<br>De acordo com a LGPD e com a Resolução CD/ANPD nº 15/2024, é correto afirmar que:",
+   "o": [
+    "a empresa contratada deve comunicar diretamente os titulares em até cinco dias corridos, dispensada a comunicação à ANPD.",
+    "cabe à autarquia, na qualidade de controladora, comunicar o incidente à ANPD e aos titulares no prazo de três dias úteis, por haver risco ou dano relevante.",
+    "não há dever de comunicação, pois senhas não são dados pessoais sensíveis.",
+    "compete ao encarregado decidir, de forma discricionária, se a LGPD se aplica ao caso.",
+    "a comunicação à ANPD somente pode ser feita após a conclusão completa da investigação, qualquer que seja sua duração."
+   ],
+   "a": 1,
+   "e": "Na LGPD, a autarquia decide sobre o tratamento, então é a controladora; a empresa contratada é a operadora. Vazamento de senhas envolve dados de autenticação e pode causar risco ou dano relevante. A Resolução nº 15/2024 manda o controlador comunicar a ANPD e os titulares em três dias úteis.",
+   "x": [
+    "Errada: o dever é da controladora, o prazo é de três dias úteis e a ANPD não é dispensada.",
+    "Correta: a autarquia, como controladora, deve comunicar a ANPD e os titulares em três dias úteis.",
+    "Errada: o dever de comunicar não se limita a dados sensíveis, e dados de autenticação estão entre os critérios de relevância.",
+    "Errada: a aplicação da LGPD decorre da lei, não da vontade do encarregado.",
+    "Errada: a comunicação não espera o fim da investigação; informações podem ser complementadas depois."
+   ]
+  },
+  {
+   "n": "T21",
+   "cap": 3,
+   "s": "Assinale a opção que configura, efetivamente, autenticação multifator.",
+   "o": [
+    "Crachá com chip e senha pessoal.",
+    "Senha alfanumérica e PIN de quatro dígitos.",
+    "Impressão digital e reconhecimento facial.",
+    "Senha e resposta a pergunta de segurança.",
+    "Frase secreta e senha numérica."
+   ],
+   "a": 0,
+   "e": "Multifator exige fatores de categorias diferentes: algo que você sabe, algo que você tem e algo que você é. Crachá é algo que se tem, e senha é algo que se sabe. Duas senhas, ou duas biometrias, continuam sendo um fator só.",
+   "x": [
+    "Correta: combina posse (crachá com chip) e conhecimento (senha).",
+    "Errada: senha e PIN são duas coisas que se sabem.",
+    "Errada: impressão digital e rosto são ambos do fator biométrico.",
+    "Errada: senha e pergunta de segurança são ambas do fator conhecimento.",
+    "Errada: frase secreta e senha numérica são ambas do fator conhecimento."
+   ]
+  },
+  {
+   "n": "T22",
+   "cap": 3,
+   "s": "Durante a madrugada, um código malicioso espalhou-se por todos os computadores da rede de uma instituição, explorando uma vulnerabilidade do sistema operacional e enviando cópias de si mesmo, sem que nenhum usuário abrisse arquivos ou executasse programas. Pela manhã, a rede apresentava lentidão extrema.<br>O código malicioso descrito é um:",
+   "o": [
+    "vírus.",
+    "cavalo de Troia.",
+    "spyware.",
+    "backdoor.",
+    "worm."
+   ],
+   "a": 4,
+   "e": "O detalhe decisivo é que o código se espalhou sozinho, sem ninguém abrir arquivo. Essa é a marca do worm, ou verme, que explora falhas e envia cópias de si pela rede. O vírus precisa de um arquivo hospedeiro e, em regra, de uma ação do usuário.",
+   "x": [
+    "Errada: o vírus depende de um arquivo hospedeiro que precisa ser executado.",
+    "Errada: o cavalo de Troia se disfarça de programa útil e não se replica sozinho.",
+    "Errada: o spyware espiona o usuário, sem ter como marca a propagação automática.",
+    "Errada: backdoor é uma porta de acesso escondida para o invasor voltar.",
+    "Correta: o worm se replica e se propaga pela rede de forma autônoma."
+   ]
+  },
+  {
+   "n": "T23",
+   "cap": 3,
+   "s": "A procuradoria de uma autarquia precisa enviar a outro órgão um parecer eletrônico, garantindo que o documento não seja alterado sem que isso seja percebido e que o procurador signatário não possa negar a autoria. O conteúdo do parecer é público, não havendo necessidade de sigilo.<br>O recurso mais adequado para atender a essas exigências é:",
+   "o": [
+    "assinar digitalmente o parecer com a chave privada do procurador, cuja verificação se faz com a chave pública correspondente.",
+    "cifrar o parecer com criptografia simétrica, usando chave compartilhada entre os dois órgãos.",
+    "calcular o hash do parecer e enviá-lo junto com o documento, sem qualquer outro mecanismo.",
+    "inserir no arquivo a imagem digitalizada da assinatura manuscrita do procurador.",
+    "cifrar o parecer com a chave pública do órgão destinatário."
+   ],
+   "a": 0,
+   "e": "O pedido tem duas exigências: perceber qualquer alteração (integridade) e impedir que o autor negue a autoria (não repúdio). Não há pedido de sigilo. A assinatura digital, feita com a chave privada do signatário, atende às duas, e qualquer um confere com a chave pública.",
+   "x": [
+    "Correta: a assinatura digital garante integridade, autenticidade e não repúdio.",
+    "Errada: a chave compartilhada protege o sigilo, mas não prova qual dos dois lados produziu o documento.",
+    "Errada: um hash sozinho pode ser recalculado por quem alterar o documento e não identifica o autor.",
+    "Errada: a imagem da assinatura pode ser copiada e não detecta alterações.",
+    "Errada: cifrar com a chave pública do destinatário dá sigilo, mas qualquer pessoa poderia fazer isso."
+   ]
+  },
+  {
+   "n": "T24",
+   "cap": 4,
+   "s": "Acerca do uso da inteligência artificial generativa na comunicação institucional, sob a perspectiva ética, analise as afirmativas a seguir.<br>I. O uso de dados gerados por IA deve respeitar a regulamentação vigente, sendo um desafio o fato de a tecnologia costumar avançar mais rapidamente do que as leis.<br>II. O uso da IA deve respeitar a privacidade e a proteção de dados, sendo um desafio defender-se de usos indevidos da tecnologia.<br>III. O uso da IA deve pautar-se pela autonomia da IA em relação à supervisão humana, sendo um desafio comunicar os resultados com clareza.<br>Está correto o que se afirma em",
+   "o": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 1,
+   "e": "Ética no uso de IA significa cumprir as regras, proteger dados pessoais e manter pessoas no controle. As afirmativas I e II dizem exatamente isso. A III defende que a IA seja autônoma em relação à supervisão humana, o que é o contrário do correto.",
+   "x": [
+    "Errada: a I é verdadeira, mas a II também é.",
+    "Correta: I e II refletem o respeito à regulamentação, à privacidade e à proteção de dados.",
+    "Errada: a III é falsa, pois a IA deve ficar sob supervisão humana.",
+    "Errada: a III é falsa e a I, que é verdadeira, ficou de fora.",
+    "Errada: inclui a III, que dispensa indevidamente a supervisão humana."
+   ]
+  },
+  {
+   "n": "T25",
+   "cap": 4,
+   "s": "Durante o desenvolvimento de um modelo de classificação de documentos, a equipe observou taxa de acerto de 99% sobre os dados de treinamento e de 58% sobre dados que o modelo nunca havia processado.<br>Essa situação indica, mais provavelmente, a ocorrência de",
+   "o": [
+    "subajuste (underfitting).",
+    "excelente capacidade de generalização.",
+    "aprendizado por reforço.",
+    "sobreajuste (overfitting).",
+    "alucinação."
+   ],
+   "a": 3,
+   "e": "O modelo vai muito bem nos dados que já viu e mal nos dados novos. Isso é sobreajuste: ele decorou os exemplos em vez de aprender a regra geral. É como o aluno que decora o simulado e se perde na prova.",
+   "x": [
+    "Errada: no subajuste o desempenho é ruim até nos dados de treinamento.",
+    "Errada: boa generalização seria ter bom resultado também nos dados novos.",
+    "Errada: aprendizado por reforço é um tipo de treinamento por recompensas, não um sintoma de erro.",
+    "Correta: a grande diferença entre 99% no treino e 58% em dados novos indica sobreajuste.",
+    "Errada: alucinação é a IA generativa inventar informações com aparência de verdade."
+   ]
+  },
+  {
+   "n": "T26",
+   "cap": 4,
+   "s": "A respeito dos conjuntos de dados utilizados no desenvolvimento de modelos de aprendizado de máquina, analise as afirmativas a seguir.<br>I. O conjunto de treinamento é utilizado para ajustar os parâmetros do modelo.<br>II. O conjunto de validação apoia a comparação de modelos e a escolha de configurações durante o desenvolvimento.<br>III. O conjunto de teste deve ser utilizado repetidamente para ajustar o modelo até que se atinja o melhor resultado possível.<br>Está correto o que se afirma em",
+   "o": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 2,
+   "e": "Pense em estudo, simulado e prova. O treinamento ajusta o modelo, a validação ajuda a escolher a melhor configuração e o teste mede o resultado final. Se o teste for usado várias vezes para ajustar, ele vira treino e a medida deixa de ser confiável.",
+   "x": [
+    "Errada: a I é verdadeira, mas a II também é.",
+    "Errada: a II é verdadeira, mas a I também é.",
+    "Correta: I e II descrevem bem os papéis do treinamento e da validação.",
+    "Errada: a III é falsa, pois o teste deve ficar reservado para a avaliação final.",
+    "Errada: inclui a III, que contamina o conjunto de teste."
+   ]
+  },
+  {
+   "n": "T27",
+   "cap": 4,
+   "s": "Um setor deseja que um assistente de IA generativa responda às dúvidas dos servidores com base nas normas internas, que são atualizadas com frequência, indicando o trecho normativo utilizado e sem a necessidade de retreinar o modelo a cada alteração.<br>A técnica mais adequada para atender a esses requisitos é o(a)",
+   "o": [
+    "geração aumentada por recuperação (RAG).",
+    "aumento da temperatura do modelo.",
+    "aprendizado não supervisionado.",
+    "ajuste fino (fine-tuning) diário obrigatório.",
+    "exclusão do conjunto de teste."
+   ],
+   "a": 0,
+   "e": "Os requisitos são três: usar as normas internas, mostrar o trecho usado e não retreinar a cada mudança. A RAG busca os documentos relevantes na hora da pergunta e entrega esse texto ao modelo para montar a resposta. Basta atualizar a base de documentos.",
+   "x": [
+    "Correta: a RAG consulta a base atualizada, permite indicar a fonte e dispensa retreinar o modelo.",
+    "Errada: aumentar a temperatura só deixa as respostas mais variadas, sem trazer as normas.",
+    "Errada: aprendizado não supervisionado busca padrões em dados sem rótulo e não resolve consulta a normas.",
+    "Errada: ajuste fino diário é retreinamento, justamente o que o enunciado quer evitar.",
+    "Errada: excluir o conjunto de teste só prejudica a avaliação do modelo."
+   ]
+  },
+  {
+   "n": "T28",
+   "cap": 4,
+   "s": "Nos termos do Art. 20 da Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais), o titular dos dados tem direito a",
+   "o": [
+    "exigir do controlador o código-fonte completo do sistema que tomou a decisão.",
+    "proibir qualquer utilização de inteligência artificial por órgãos públicos.",
+    "obter a revisão apenas de decisões automatizadas relativas à concessão de crédito.",
+    "receber todas as informações sobre o tratamento, inclusive as protegidas por segredo comercial e industrial.",
+    "solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem seus interesses."
+   ],
+   "a": 4,
+   "e": "O artigo 20 da LGPD dá ao titular o direito de pedir revisão de decisões tomadas unicamente por tratamento automatizado que afetem seus interesses. O controlador também deve explicar critérios e procedimentos, respeitados os segredos comercial e industrial. O direito não se limita a crédito.",
+   "x": [
+    "Errada: a lei não garante acesso ao código-fonte; fala em informações sobre critérios e procedimentos.",
+    "Errada: a LGPD não proíbe o uso de inteligência artificial pelo poder público.",
+    "Errada: o crédito é um exemplo, mas o direito vale para outras decisões automatizadas que afetem interesses.",
+    "Errada: os segredos comercial e industrial são resguardados pela própria lei.",
+    "Correta: é o direito de revisão previsto no artigo 20."
+   ]
+  },
+  {
+   "n": "T29",
+   "cap": 4,
+   "s": "Em um conjunto de 1.000 transações, 10 são fraudulentas. Um modelo classifica todas as 1.000 transações como legítimas. Considerando \"fraude\" como classe positiva, a acurácia e a revocação (recall) desse modelo são, respectivamente,",
+   "o": [
+    "1% e 100%.",
+    "99% e 99%.",
+    "90% e 10%.",
+    "0% e 99%.",
+    "99% e 0%."
+   ],
+   "a": 4,
+   "e": "Acurácia é a proporção total de acertos: o modelo acerta as 990 legítimas em 1.000, ou seja, 99%. Revocação é quanto das fraudes reais ele encontrou: nenhuma das 10, ou seja, 0%. A lição é que, com classes desbalanceadas, a acurácia engana.",
+   "x": [
+    "Errada: os valores não correspondem a nenhuma das duas medidas, pois os acertos são 99%.",
+    "Errada: a acurácia é 99%, mas a revocação é 0%, já que nenhuma fraude foi detectada.",
+    "Errada: foram 990 acertos em 1.000 (99%) e zero fraudes encontradas.",
+    "Errada: troca os valores das duas medidas.",
+    "Correta: 990 de 1.000 acertos dão 99% de acurácia e 0 de 10 fraudes dão 0% de revocação."
+   ]
+  },
+  {
+   "n": "T30",
+   "cap": 4,
+   "s": "Em um órgão público, um sistema de inteligência artificial sugere o deferimento ou o indeferimento de pedidos, mas nenhuma decisão produz efeitos sem que um servidor a analise e a aprove individualmente.<br>Esse arranjo corresponde ao modelo de supervisão humana denominado",
+   "o": [
+    "human-on-the-loop.",
+    "human-in-command.",
+    "aprendizado por reforço com feedback humano (RLHF).",
+    "human-in-the-loop.",
+    "automação não assistida."
+   ],
+   "a": 3,
+   "e": "No modelo human-in-the-loop, o humano está dentro do ciclo: nada acontece sem a análise e aprovação dele. No human-on-the-loop, o sistema age sozinho e o humano vigia, podendo intervir. A frase aprove individualmente mostra que é o primeiro caso.",
+   "x": [
+    "Errada: no human-on-the-loop o sistema decide e a pessoa apenas monitora e intervém quando preciso.",
+    "Errada: human-in-command é o controle geral sobre se, quando e como usar o sistema, não a aprovação caso a caso.",
+    "Errada: RLHF é uma técnica de treinamento de modelos com avaliações humanas.",
+    "Correta: cada decisão depende de análise e aprovação humana antes de produzir efeitos.",
+    "Errada: automação não assistida funciona sem participação humana na execução."
+   ]
+  }
+ ]
+}

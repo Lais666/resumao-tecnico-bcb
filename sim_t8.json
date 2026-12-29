@@ -1,0 +1,636 @@
+{
+ "id": "t8",
+ "n": "Gestão Logística e Patrimonial",
+ "q": [
+  {
+   "n": "L1",
+   "cap": 1,
+   "s": "Um técnico recém-empossado foi incumbido de explicar à sua equipe o objetivo central da administração de materiais em uma autarquia federal. A formulação mais adequada é:",
+   "o": [
+    "suprir o material certo, na quantidade, qualidade, local e momento adequados, com o menor custo total compatível com o serviço exigido.",
+    "adquirir sempre o item de menor preço unitário, independentemente do prazo de entrega e da durabilidade.",
+    "registrar contabilmente os bens permanentes após a sua baixa patrimonial.",
+    "reduzir a zero os estoques, de modo a eliminar todo o capital imobilizado.",
+    "manter o maior estoque possível, para que nenhuma requisição deixe de ser atendida."
+   ],
+   "a": 0,
+   "e": "A administração de materiais existe para que o material certo esteja disponível quando alguém precisar, sem gastar mais do que o necessário. A ideia clássica junta quantidade, qualidade, local, momento e custo. A FGV costuma trocar esse equilíbrio por um extremo, como estocar o máximo, zerar o estoque ou olhar só o preço. Quando aparecer um extremo desses, desconfie.",
+   "x": [
+    "Correta: resume o objetivo da área: suprir o material certo, na hora e no lugar certos, com o menor custo total compatível com o nível de serviço.",
+    "Errada: o menor preço unitário pode sair caro se o item durar pouco ou chegar atrasado. O que importa é o menor custo total com o serviço exigido.",
+    "Errada: registro contábil depois da baixa é uma rotina pontual de controle patrimonial, não o objetivo central da administração de materiais.",
+    "Errada: zerar os estoques deixaria o órgão exposto a faltas. O estoque deve ser o necessário, e não nulo.",
+    "Errada: estoque máximo imobiliza dinheiro e gera perdas por vencimento e obsolescência. O objetivo é equilibrar disponibilidade e custo."
+   ]
+  },
+  {
+   "n": "L2",
+   "cap": 1,
+   "s": "No mês de referência, o almoxarifado de um órgão recebeu 800 requisições e atendeu integralmente 736 delas. O nível de atendimento e o índice de não atendimento do período foram, respectivamente,",
+   "o": [
+    "90% e 10%.",
+    "92% e 8%.",
+    "93,6% e 6,4%.",
+    "94% e 6%.",
+    "108,7% e 8,7%."
+   ],
+   "a": 1,
+   "e": "O nível de atendimento é a parte das requisições que foi atendida. Basta dividir as atendidas pelo total: 736 dividido por 800 dá 0,92, ou 92%. O que falta para 100% é o índice de não atendimento, 8%. A conta é sempre sobre o total pedido, e não sobre o que foi atendido.",
+   "x": [
+    "Errada: 90% corresponderia a 720 requisições atendidas, e foram 736.",
+    "Correta: 736 / 800 = 92% de atendimento, e 100% menos 92% dá 8% de não atendimento.",
+    "Errada: 93,6% não resulta de 736 / 800. A divisão correta dá 92%.",
+    "Errada: 94% corresponderia a 752 requisições atendidas.",
+    "Errada: a conta foi invertida (800 / 736). O atendimento não pode passar de 100% do que foi pedido."
+   ]
+  },
+  {
+   "n": "L3",
+   "cap": 1,
+   "s": "Sobre a relação entre nível de serviço e estoques, analise as afirmativas a seguir.<br>I. Elevar o nível de serviço tende a exigir maior estoque de segurança, mantidas as demais condições.<br>II. O custo de manutenção de estoques cresce de forma linear com o nível de serviço.<br>III. Reduzir a variabilidade do prazo de entrega pode permitir o mesmo nível de serviço com menor estoque.<br>Está correto o que se afirma em",
+   "o": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 3,
+   "e": "Nível de serviço é a capacidade de atender o usuário. Para atender mais, normalmente se guarda uma reserva maior, o estoque de segurança. Só que o custo não sobe em linha reta: os últimos pontos perto de 100% são muito mais caros. Já um fornecedor mais regular reduz a incerteza e permite manter o mesmo atendimento com menos estoque.",
+   "x": [
+    "Errada: a afirmativa I está certa, mas a III também está.",
+    "Errada: a afirmativa II é falsa, porque o custo cresce de forma não linear, cada vez mais depressa perto de 100%.",
+    "Errada: inclui a II, que é falsa, e deixa de fora a III, que é verdadeira.",
+    "Correta: a I está certa porque mais serviço pede mais reserva, e a III está certa porque menos variabilidade reduz a necessidade de reserva.",
+    "Errada: a II é falsa: a relação entre nível de serviço e custo de estoque não é linear."
+   ]
+  },
+  {
+   "n": "L4",
+   "cap": 1,
+   "s": "Um órgão adquiriu peças de reposição de valor elevado que serão instaladas em equipamentos de climatização e que não podem ser retiradas sem prejuízo das características do equipamento. De acordo com os parâmetros de classificação da despesa adotados pela Portaria STN nº 448/2002, essas peças devem ser classificadas como",
+   "o": [
+    "material permanente, em razão do valor elevado.",
+    "material de consumo, pelo critério da perecibilidade.",
+    "material permanente, pois o critério da durabilidade sempre prevalece sobre os demais.",
+    "material de consumo, pelo critério da incorporabilidade.",
+    "bem imóvel, por se incorporarem ao equipamento."
+   ],
+   "a": 3,
+   "e": "A Portaria STN 448/2002 usa critérios para separar material de consumo de material permanente: durabilidade, fragilidade, perecibilidade, incorporabilidade e transformabilidade. Pelo critério da incorporabilidade, a peça que passa a fazer parte de outro bem e não pode ser retirada sem prejudicá-lo é material de consumo. O preço alto, sozinho, não muda essa classificação.",
+   "x": [
+    "Errada: o valor elevado não é um dos critérios da Portaria para definir material permanente.",
+    "Errada: perecibilidade trata do material que se deteriora ou perde suas características. O caso descrito é de incorporação a outro bem.",
+    "Errada: a durabilidade não prevalece sempre. Basta um critério de exclusão, como a incorporabilidade, para o item ser de consumo.",
+    "Correta: a peça incorporada ao equipamento, que não pode ser retirada sem prejuízo, é material de consumo pela incorporabilidade.",
+    "Errada: peça de climatização instalada em equipamento não vira bem imóvel."
+   ]
+  },
+  {
+   "n": "L5",
+   "cap": 1,
+   "s": "Em licitação promovida por órgão federal, constatou-se que o sobrinho do servidor designado para fiscalizar o futuro contrato é sócio de uma das licitantes. À luz do art. 14, IV, da Lei nº 14.133/2021, é correto afirmar que",
+   "o": [
+    "não há impedimento, pois o vínculo de parentesco é colateral.",
+    "há impedimento somente se for comprovado o recebimento de vantagem pelo fiscal.",
+    "não há impedimento, pois a vedação alcança apenas parentes em linha reta.",
+    "há impedimento somente se o sobrinho detiver mais de 5% do capital da licitante.",
+    "há impedimento, pois o parentesco colateral até o terceiro grau está abrangido, devendo essa proibição constar expressamente do edital."
+   ],
+   "a": 4,
+   "e": "A Lei 14.133/2021 impede que participe da licitação quem tenha parentesco com agentes que atuam nela ou que vão fiscalizar ou gerir o contrato. Alcança cônjuge, companheiro e parentes em linha reta, colateral ou por afinidade até o terceiro grau. Sobrinho é parente colateral de terceiro grau, portanto está incluído. A própria lei manda que a proibição apareça no edital.",
+   "x": [
+    "Errada: o parentesco colateral também está incluído, até o terceiro grau.",
+    "Errada: o impedimento é objetivo e não depende de prova de vantagem recebida.",
+    "Errada: a vedação não se limita à linha reta, pois inclui colaterais e parentes por afinidade.",
+    "Errada: a lei não condiciona o impedimento por parentesco a um percentual de participação no capital.",
+    "Correta: sobrinho é colateral de terceiro grau, e o art. 14, IV, exige que a proibição conste expressamente do edital."
+   ]
+  },
+  {
+   "n": "L6",
+   "cap": 1,
+   "s": "Ao longo de um exercício, o almoxarifado de um órgão não registrou nenhuma falta de material. Para isso, porém, manteve estoques cerca de três vezes superiores ao necessário, o que provocou perdas por vencimento de validade e elevado capital imobilizado. Com base nos conceitos de eficiência e eficácia, a gestão desse almoxarifado foi",
+   "o": [
+    "eficiente e eficaz.",
+    "eficaz, mas pouco eficiente.",
+    "eficiente, mas não eficaz.",
+    "nem eficiente nem eficaz.",
+    "eficiente, pois atingiu integralmente o resultado esperado."
+   ],
+   "a": 1,
+   "e": "Eficácia é alcançar o resultado desejado. Eficiência é alcançar o resultado usando bem os recursos, sem desperdício. O almoxarifado não deixou faltar nada, então foi eficaz. Mas gastou muito além do preciso e perdeu material por validade, então foi pouco eficiente.",
+   "x": [
+    "Errada: houve eficácia, mas o desperdício e o capital parado mostram falta de eficiência.",
+    "Correta: atingiu o objetivo de não faltar material (eficácia), porém com excesso de estoque e perdas (baixa eficiência).",
+    "Errada: inverte os conceitos: o resultado foi alcançado, e o problema está no uso dos recursos.",
+    "Errada: o resultado de não haver faltas foi alcançado, logo houve eficácia.",
+    "Errada: atingir o resultado esperado é eficácia, e não eficiência."
+   ]
+  },
+  {
+   "n": "L7",
+   "cap": 2,
+   "s": "A série histórica do consumo mensal de determinado material utilizado por uma empresa é dada pelos meses de M1 a M6, conforme a sequência: M1 = 5.500, M2 = 5.800, M3 = 5.200, M4 = 5.400, M5 = 6.000 e M6 = 5.400. A previsão de demanda para o período M7, utilizando a média móvel para os últimos 3 meses, será de:",
+   "o": [
+    "5.400 unidades;",
+    "5.450 unidades;",
+    "5.500 unidades;",
+    "5.550 unidades;",
+    "5.600 unidades."
+   ],
+   "a": 4,
+   "e": "Média móvel usa apenas os últimos períodos, na quantidade que o enunciado mandar. Aqui são os três últimos: M4, M5 e M6. Some 5.400, 6.000 e 5.400, que dá 16.800, e divida por 3. O resultado é 5.600.",
+   "x": [
+    "Errada: 5.400 é só o consumo do último mês, o que seria o método do último período.",
+    "Errada: 5.450 não é a média dos três últimos meses, que somam 16.800.",
+    "Errada: 5.500 não usa os meses pedidos. A média móvel de 3 meses considera M4, M5 e M6.",
+    "Errada: 5.550 não resulta da soma dos três últimos meses dividida por 3.",
+    "Correta: (5.400 + 6.000 + 5.400) / 3 = 5.600 unidades."
+   ]
+  },
+  {
+   "n": "L8",
+   "cap": 2,
+   "s": "Uma firma de advocacia consome semanalmente, em média, 30 resmas de 500 folhas de papel. A firma compra as resmas de papel de um fornecedor em lotes de 120 resmas, a um preço de R$ 5,00 por resma. Um pedido leva, em média, 2 semanas para ser recebido, a um custo de R$ 1,50 por pedido. A firma mantém um estoque de segurança de 10 resmas. Os estoques máximo e médio de resmas na firma são, respectivamente:",
+   "o": [
+    "150 e 70;",
+    "250 e 90;",
+    "250 e 80;",
+    "130 e 80;",
+    "130 e 70."
+   ],
+   "a": 4,
+   "e": "Quando há estoque de segurança, o estoque máximo é a segurança mais o lote comprado. O estoque médio é a segurança mais metade do lote. Então o máximo é 10 + 120 = 130 e o médio é 10 + 60 = 70. O preço, o custo do pedido e o prazo aparecem só para distrair.",
+   "x": [
+    "Errada: 150 e 70 erra o máximo, que é o lote de 120 mais a segurança de 10, ou seja, 130.",
+    "Errada: 250 e 90 usa números que não saem dos dados de lote e segurança.",
+    "Errada: 250 e 80 erra as duas medidas: o máximo é 130 e o médio é 70.",
+    "Errada: o máximo de 130 está certo, mas o médio é 10 + 120/2 = 70, e não 80.",
+    "Correta: máximo = 10 + 120 = 130 resmas, e médio = 10 + 60 = 70 resmas."
+   ]
+  },
+  {
+   "n": "L9",
+   "cap": 2,
+   "s": "O almoxarifado de uma autarquia federal consome, em média, 40 cartuchos de toner por dia útil. Cada pedido leva 2 dias úteis para ser processado internamente e 8 dias úteis para ser entregue pelo fornecedor. O estoque de segurança fixado para o item é de 120 cartuchos. O ponto de pedido do item é de:",
+   "o": [
+    "320 cartuchos;",
+    "400 cartuchos;",
+    "440 cartuchos;",
+    "520 cartuchos;",
+    "600 cartuchos."
+   ],
+   "a": 3,
+   "e": "O ponto de pedido é o saldo que avisa que está na hora de comprar de novo. Ele precisa cobrir o consumo durante toda a espera e ainda a reserva de segurança. A espera é o tempo interno mais o do fornecedor: 2 + 8 = 10 dias úteis. Assim, 40 x 10 + 120 = 520.",
+   "x": [
+    "Errada: 320 considera só os 8 dias do fornecedor e esquece o estoque de segurança.",
+    "Errada: 400 é o consumo nos 10 dias, mas falta somar os 120 de segurança.",
+    "Errada: 440 soma a segurança, mas usa só os 8 dias do fornecedor e esquece o processamento interno.",
+    "Correta: 40 cartuchos x 10 dias + 120 de segurança = 520 cartuchos.",
+    "Errada: 600 supera a soma do consumo no tempo de reposição com a segurança."
+   ]
+  },
+  {
+   "n": "L10",
+   "cap": 2,
+   "s": "Um almoxarifado utiliza o método da média com ponderação exponencial para prever o consumo mensal de papel. A previsão para abril era de 500 resmas, o consumo real de abril foi de 600 resmas e a constante de suavização adotada é 0,3. A previsão para maio é de:",
+   "o": [
+    "570 resmas;",
+    "550 resmas;",
+    "600 resmas;",
+    "530 resmas;",
+    "500 resmas."
+   ],
+   "a": 3,
+   "e": "Na suavização exponencial, a nova previsão é a previsão anterior corrigida por uma parte do erro. O erro de abril foi 600 - 500 = 100 resmas. Aplica-se a constante 0,3, o que dá 30. A previsão de maio é 500 + 30 = 530.",
+   "x": [
+    "Errada: 570 resulta de inverter os pesos, dando 0,7 ao consumo real e 0,3 à previsão anterior.",
+    "Errada: 550 é a média simples dos dois valores, como se a constante fosse 0,5.",
+    "Errada: 600 apenas repete o consumo real, o que só ocorreria com constante igual a 1.",
+    "Correta: 500 + 0,3 x (600 - 500) = 530 resmas.",
+    "Errada: 500 mantém a previsão antiga, o que só ocorreria com constante igual a zero."
+   ]
+  },
+  {
+   "n": "L11",
+   "cap": 2,
+   "s": "Determinado setor de uma autarquia passou a adotar o sistema de revisão periódica de estoques, com revisões a cada 30 dias, em substituição ao sistema de ponto de pedido. É característica do sistema adotado:",
+   "o": [
+    "emitir pedido sempre que o saldo atingir o nível de ressuprimento previamente calculado;",
+    "adquirir quantidades sempre iguais, em datas variáveis;",
+    "adquirir, em datas fixas, a quantidade necessária para recompor o nível máximo de estoque;",
+    "dispensar o estoque de segurança, uma vez que as datas de compra são conhecidas;",
+    "controlar o saldo apenas quando o estoque se esgota."
+   ],
+   "a": 2,
+   "e": "Há dois sistemas clássicos de reposição. No ponto de pedido, a quantidade é fixa e a data varia. Na revisão periódica, a data é fixa e a quantidade varia, comprando-se o que falta para chegar ao estoque máximo. Aqui o setor passou a revisar a cada 30 dias, logo usa a revisão periódica.",
+   "x": [
+    "Errada: pedir quando o saldo atinge um nível é o sistema de ponto de pedido, justamente o que foi abandonado.",
+    "Errada: quantidades iguais em datas variáveis também descrevem o ponto de pedido.",
+    "Correta: na revisão periódica as datas são fixas e se compra o necessário para recompor o nível máximo.",
+    "Errada: o estoque de segurança continua necessário, pois o consumo e o prazo podem variar entre as revisões.",
+    "Errada: o saldo é verificado nas datas de revisão, sem esperar o estoque acabar."
+   ]
+  },
+  {
+   "n": "L12",
+   "cap": 2,
+   "s": "Um item apresenta demanda anual de 7.200 unidades, custo por pedido de R$ 100,00 e custo anual de manutenção de R$ 4,00 por unidade. Considerando o modelo clássico do lote econômico de compra, o lote econômico e o número de pedidos por ano são, respectivamente:",
+   "o": [
+    "300 e 24;",
+    "600 e 6;",
+    "900 e 8;",
+    "1.200 e 6;",
+    "600 e 12."
+   ],
+   "a": 4,
+   "e": "O lote econômico é a quantidade que equilibra o custo de fazer pedidos com o custo de guardar. A fórmula é a raiz de (2 x demanda x custo do pedido) dividido pelo custo de manter. Fica a raiz de (2 x 7.200 x 100 / 4), isto é, a raiz de 360.000, que é 600. Depois, divida a demanda pelo lote: 7.200 / 600 = 12 pedidos.",
+   "x": [
+    "Errada: 300 não é o lote econômico, e 24 pedidos gerariam custo de pedir maior que o de guardar.",
+    "Errada: o lote 600 está certo, mas o número de pedidos é 7.200 / 600 = 12, e não 6.",
+    "Errada: 900 e 8 multiplicam 7.200, mas 900 não é o resultado da fórmula.",
+    "Errada: 1.200 e 6 fecham a demanda, mas 1.200 não é o lote econômico.",
+    "Correta: o lote é 600 unidades e são feitos 12 pedidos por ano."
+   ]
+  },
+  {
+   "n": "L13",
+   "cap": 3,
+   "s": "O Departamento de Infraestrutura e Gestão Patrimonial de uma autarquia federal pretende adquirir 800 notebooks cujos padrões de desempenho e qualidade podem ser objetivamente definidos no edital por meio de especificações usuais de mercado. O valor estimado da contratação supera R$ 6.000.000,00. Nos termos da Lei nº 14.133/2021, a modalidade de licitação a ser adotada é",
+   "o": [
+    "o pregão, com critério de julgamento de menor preço ou de maior desconto.",
+    "a concorrência, obrigatória em razão do vulto da contratação.",
+    "o pregão, com critério de julgamento de técnica e preço.",
+    "a tomada de preços, com critério de julgamento de menor preço.",
+    "o diálogo competitivo, em razão do valor estimado."
+   ],
+   "a": 0,
+   "e": "A escolha da modalidade depende do tipo de objeto, não do valor. Se o padrão de qualidade pode ser descrito de forma objetiva com especificações de mercado, o bem é comum. Para bens e serviços comuns, o pregão é obrigatório, com menor preço ou maior desconto. Um valor alto não transforma o pregão em concorrência.",
+   "x": [
+    "Correta: bem comum exige pregão, cujos critérios possíveis são menor preço ou maior desconto.",
+    "Errada: na Lei 14.133/2021 o vulto da contratação não define a modalidade. Notebook padronizado é bem comum e vai por pregão.",
+    "Errada: o pregão não admite o critério de técnica e preço.",
+    "Errada: a tomada de preços deixou de existir na Lei 14.133/2021.",
+    "Errada: o diálogo competitivo serve para soluções complexas ou inovadoras, e não é escolhido pelo valor."
+   ]
+  },
+  {
+   "n": "L14",
+   "cap": 3,
+   "s": "Em licitação realizada na modalidade pregão, sem que o edital tenha previsto a inversão de fases, a sequência correta das fases do processo licitatório, nos termos do art. 17 da Lei nº 14.133/2021, é:",
+   "o": [
+    "preparatória; divulgação do edital; apresentação de propostas e lances; julgamento; habilitação; recursal; homologação.",
+    "preparatória; divulgação do edital; habilitação; apresentação de propostas e lances; julgamento; recursal; homologação.",
+    "divulgação do edital; preparatória; apresentação de propostas; julgamento; habilitação; homologação; recursal.",
+    "preparatória; divulgação do edital; julgamento; apresentação de propostas; habilitação; homologação.",
+    "preparatória; habilitação; divulgação do edital; julgamento; recursal; homologação."
+   ],
+   "a": 0,
+   "e": "A lei segue uma ordem padrão: primeiro se planeja, depois se divulga o edital, depois vêm as propostas e lances, o julgamento, a habilitação, os recursos e a homologação. O detalhe que mais cai é que o julgamento vem antes da habilitação. Assim, só se examinam os documentos de quem venceu. A ordem pode ser invertida apenas se o edital previr e houver justificativa.",
+   "x": [
+    "Correta: é a sequência do art. 17: preparatória, divulgação, propostas e lances, julgamento, habilitação, recursal e homologação.",
+    "Errada: coloca a habilitação antes das propostas, o que só ocorre com inversão de fases prevista no edital.",
+    "Errada: o processo começa pela fase preparatória, e a homologação é a última fase, depois da recursal.",
+    "Errada: não há julgamento antes da apresentação das propostas, e falta a fase recursal.",
+    "Errada: a habilitação não vem antes do edital, e falta a apresentação de propostas e lances."
+   ]
+  },
+  {
+   "n": "L15",
+   "cap": 3,
+   "s": "Determinado órgão federal gerencia ata de registro de preços na qual foram registradas 2.000 unidades de certo item, somados os quantitativos do órgão gerenciador e dos órgãos participantes. Três órgãos não participantes manifestaram interesse em aderir à ata. De acordo com a Lei nº 14.133/2021, é correto afirmar que",
+   "o": [
+    "cada órgão não participante poderá adquirir até 2.000 unidades, inexistindo limite para o somatório das adesões.",
+    "cada órgão não participante poderá adquirir até 500 unidades, e o somatório das adesões não poderá exceder 2.000 unidades.",
+    "cada órgão não participante poderá adquirir até 1.000 unidades, e o somatório das adesões não poderá exceder 4.000 unidades.",
+    "a adesão independe de aceitação do fornecedor beneficiário da ata, bastando a anuência do órgão gerenciador.",
+    "o somatório das adesões não poderá exceder 1.000 unidades, correspondentes a 50% do quantitativo registrado."
+   ],
+   "a": 2,
+   "e": "Quem não participou do registro de preços pode pegar carona na ata, mas com limites. Cada órgão aderente pode adquirir até 50% do quantitativo registrado para o gerenciador e participantes. Somadas, todas as adesões não podem passar do dobro desse quantitativo. Com 2.000 unidades, o limite é 1.000 por órgão e 4.000 no total.",
+   "x": [
+    "Errada: há dois limites: 50% por órgão e o dobro do quantitativo na soma das adesões.",
+    "Errada: 500 e 2.000 reduzem os limites pela metade. O correto é 1.000 por órgão e 4.000 no total.",
+    "Correta: 50% de 2.000 são 1.000 por órgão, e o dobro de 2.000 são 4.000 no conjunto das adesões.",
+    "Errada: a adesão também depende de consulta e aceitação do fornecedor, além do órgão gerenciador.",
+    "Errada: 1.000 unidades é o limite de cada aderente, e não da soma das adesões."
+   ]
+  },
+  {
+   "n": "L16",
+   "cap": 3,
+   "s": "Um órgão pretende contratar o treinamento de seus servidores em tema altamente específico, ministrado por profissional cuja notória especialização permite inferir que seu trabalho é essencial e o mais adequado ao objeto, sendo inviável a competição. Nos termos da Lei nº 14.133/2021, trata-se de hipótese de",
+   "o": [
+    "inexigibilidade de licitação.",
+    "licitação na modalidade concurso.",
+    "licitação dispensada, por se tratar de serviço intelectual.",
+    "licitação obrigatória na modalidade pregão.",
+    "dispensa de licitação em razão do valor."
+   ],
+   "a": 0,
+   "e": "Quando a competição é impossível, a licitação é inexigível. Um dos casos é o serviço técnico especializado de natureza predominantemente intelectual prestado por quem tem notória especialização, e o treinamento de pessoal está nessa lista. Já na dispensa a competição até seria possível, mas a lei permite não licitar. Memorize: inviável competir é inexigibilidade.",
+   "x": [
+    "Correta: notória especialização com competição inviável é hipótese de inexigibilidade (art. 74).",
+    "Errada: o concurso é modalidade para escolher trabalho técnico, científico ou artístico mediante prêmio, o que não é o caso.",
+    "Errada: licitação dispensada se refere a certas alienações de bens. Ser serviço intelectual não a justifica.",
+    "Errada: o pregão é para bens e serviços comuns, e o treinamento descrito é especializado e sem competição viável.",
+    "Errada: o caso não se apoia no valor, e sim na impossibilidade de competição."
+   ]
+  },
+  {
+   "n": "L17",
+   "cap": 3,
+   "s": "O estudo técnico preliminar de uma autarquia demonstrou que a contratação pretendida envolve inovação tecnológica, que a necessidade não pode ser satisfeita sem a adaptação de soluções disponíveis no mercado e que as especificações técnicas não podem ser definidas com precisão suficiente pela Administração. Nesse caso, a modalidade de licitação adequada é",
+   "o": [
+    "o pregão.",
+    "o leilão.",
+    "o diálogo competitivo.",
+    "o concurso.",
+    "o credenciamento."
+   ],
+   "a": 2,
+   "e": "O diálogo competitivo é usado quando o órgão sabe qual problema quer resolver, mas não consegue definir sozinho a solução. A lei cita inovação tecnológica, necessidade de adaptar soluções do mercado e impossibilidade de especificar com precisão. A Administração conversa com licitantes selecionados e, depois, recebe as propostas finais. O enunciado repete exatamente esses três sinais.",
+   "x": [
+    "Errada: o pregão exige especificações objetivas e usuais de mercado, o contrário do caso.",
+    "Errada: o leilão serve para vender bens, e não para contratar solução inovadora.",
+    "Correta: inovação, necessidade de adaptação e especificação imprecisa são as condições típicas do diálogo competitivo.",
+    "Errada: o concurso escolhe um trabalho técnico, científico ou artístico mediante prêmio ou remuneração.",
+    "Errada: o credenciamento é procedimento auxiliar, e não modalidade de licitação."
+   ]
+  },
+  {
+   "n": "L18",
+   "cap": 3,
+   "s": "Em pregão eletrônico para aquisição de bens comuns, com critério de menor preço, encerrada a etapa de lances, a classificação foi a seguinte: empresa Alfa (grande porte), R$ 100.000,00; empresa Beta (empresa de pequeno porte), R$ 104.000,00; empresa Gama (microempresa), R$ 108.000,00. Considerando o tratamento diferenciado previsto na Lei Complementar nº 123/2006, é correto afirmar que",
+   "o": [
+    "Beta e Gama encontram-se em situação de empate ficto, pois o intervalo aplicável é de 10%.",
+    "apenas Beta encontra-se em situação de empate ficto, podendo apresentar proposta de preço inferior à de Alfa.",
+    "Beta encontra-se em situação de empate ficto e poderá ser adjudicatária se apenas igualar o preço de Alfa.",
+    "não há empate ficto, pois este somente ocorre quando as propostas forem idênticas.",
+    "Gama tem preferência sobre Beta, por se tratar de microempresa."
+   ],
+   "a": 1,
+   "e": "Microempresas e empresas de pequeno porte têm empate ficto: mesmo um pouco mais caras, são consideradas empatadas com a vencedora de grande porte. No pregão, a margem é de até 5%. Com o melhor preço em R$ 100.000, o limite é R$ 105.000. Só a Beta está dentro, e para vencer precisa oferecer preço inferior ao da Alfa.",
+   "x": [
+    "Errada: no pregão o intervalo é de 5%. A margem de 10% vale para as demais modalidades.",
+    "Correta: Beta está a 4% de Alfa, dentro do limite de 5%, e pode apresentar proposta menor.",
+    "Errada: igualar não basta: a lei exige preço inferior ao da primeira colocada.",
+    "Errada: o empate ficto existe justamente quando os preços são diferentes, mas próximos.",
+    "Errada: Gama está 8% acima, fora do intervalo do pregão. Ser microempresa não lhe dá preferência sobre Beta nesse caso."
+   ]
+  },
+  {
+   "n": "L19",
+   "cap": 4,
+   "s": "Os dados anuais de consumo de cinco itens de um almoxarifado são os seguintes: item P, 100 unidades a R$ 500,00; item Q, 10.000 unidades a R$ 1,00; item R, 20 unidades a R$ 900,00; item S, 5.000 unidades a R$ 0,40; item T, 30 unidades a R$ 100,00. Ordenando-se os itens segundo a lógica da classificação ABC, o primeiro e o segundo colocados são, respectivamente,",
+   "o": [
+    "R e P.",
+    "Q e S.",
+    "P e R.",
+    "P e Q.",
+    "Q e P."
+   ],
+   "a": 2,
+   "e": "A curva ABC ordena os itens pelo valor do consumo anual, que é a quantidade multiplicada pelo preço. Nem o preço sozinho nem a quantidade sozinha resolvem. As contas são: P = 50.000, Q = 10.000, R = 18.000, S = 2.000 e T = 3.000. Os dois maiores são P e R.",
+   "x": [
+    "Errada: R tem o maior preço unitário, mas o critério é o valor anual consumido, no qual P lidera.",
+    "Errada: Q e S têm grandes quantidades, mas quantidade sozinha não ordena a curva ABC.",
+    "Correta: P soma R$ 50.000 por ano e R soma R$ 18.000, os dois maiores valores.",
+    "Errada: Q soma R$ 10.000 e fica atrás de R, com R$ 18.000.",
+    "Errada: Q não é o primeiro, pois P movimenta cinco vezes mais valor."
+   ]
+  },
+  {
+   "n": "L20",
+   "cap": 4,
+   "s": "Um item de baixíssimo valor de consumo anual, sem substituto no mercado, cuja falta paralisa o atendimento ao público de uma unidade, deve ser enquadrado, respectivamente, nas classificações ABC e XYZ como",
+   "o": [
+    "A e X.",
+    "C e Z.",
+    "C e X.",
+    "A e Z.",
+    "B e Y."
+   ],
+   "a": 1,
+   "e": "São duas classificações que olham coisas diferentes. A ABC olha o valor do consumo: pouco valor é classe C. A XYZ olha a criticidade: X é pouco crítico e Z é o imprescindível, sem substituto, cuja falta para o serviço. Logo, o item é C e Z.",
+   "x": [
+    "Errada: A indicaria alto valor de consumo, e X indicaria baixa criticidade. O item é o oposto nas duas.",
+    "Correta: valor de consumo baixíssimo é classe C, e item sem substituto que paralisa o serviço é classe Z.",
+    "Errada: o C está certo, mas X é o item de baixa criticidade, que pode faltar sem grande prejuízo.",
+    "Errada: o Z está certo, mas A é para itens de alto valor de consumo.",
+    "Errada: B e Y representam valor e criticidade intermediários, o que não descreve o item."
+   ]
+  },
+  {
+   "n": "L21",
+   "cap": 4,
+   "s": "Considerando os principais cuidados na armazenagem previstos na IN SEDAP nº 205/1988, assinale a afirmativa correta.",
+   "o": [
+    "Os materiais de grande movimentação devem ser estocados na parte mais afastada das áreas de expedição.",
+    "Os materiais pesados e volumosos devem ser estocados nas partes superiores das estantes, para liberar espaço de circulação.",
+    "As embalagens originais devem ser abertas no ato do recebimento e descartadas, para facilitar a inspeção.",
+    "No empilhamento, deve-se manter distância aproximada de 50 cm do teto e de 70 cm das paredes.",
+    "Os materiais da mesma classe devem ser concentrados em locais adjacentes, a fim de facilitar a movimentação e o inventário."
+   ],
+   "a": 4,
+   "e": "A IN SEDAP 205/1988 traz cuidados práticos para guardar material com segurança e rapidez. O que sai muito fica perto da expedição, e o que é pesado fica embaixo. As embalagens originais devem ser preservadas. Materiais da mesma classe ficam próximos, o que facilita movimentar e contar.",
+   "x": [
+    "Errada: os materiais de grande movimentação devem ficar em local de fácil acesso, próximo das áreas de expedição.",
+    "Errada: os materiais pesados e volumosos devem ficar nas partes inferiores, para evitar acidentes.",
+    "Errada: as embalagens originais devem ser conservadas, para proteger o material.",
+    "Errada: os valores estão trocados: a distância é de cerca de 70 cm do teto e 50 cm das paredes.",
+    "Correta: concentrar materiais da mesma classe em locais adjacentes facilita a movimentação e o inventário."
+   ]
+  },
+  {
+   "n": "L22",
+   "cap": 4,
+   "s": "Em uma contagem física de 250 itens de um almoxarifado, 220 apresentaram saldo físico igual ao registrado no sistema; 18 apresentaram sobras e 12 apresentaram faltas, sendo que o valor total das sobras foi igual ao valor total das faltas. A acurácia do estoque, medida pela quantidade de itens, é de",
+   "o": [
+    "100%.",
+    "95,2%.",
+    "92,8%.",
+    "88%.",
+    "12%."
+   ],
+   "a": 3,
+   "e": "Acurácia mostra quanto o registro do sistema bate com a realidade. Pela quantidade de itens, divide-se o número de itens certos pelo total contado: 220 / 250 = 88%. Sobra e falta são ambas erros. Mesmo que os valores se compensem, os itens continuam errados.",
+   "x": [
+    "Errada: as sobras não anulam as faltas. Há 30 itens com diferença.",
+    "Errada: 95,2% desconta apenas as 12 faltas, mas as 18 sobras também são erros.",
+    "Errada: 92,8% desconta apenas as 18 sobras e ignora as 12 faltas.",
+    "Correta: 220 itens corretos em 250 contados dão 88%.",
+    "Errada: 12% é o percentual de itens com divergência, o contrário da acurácia."
+   ]
+  },
+  {
+   "n": "L23",
+   "cap": 4,
+   "s": "Um item apresentava saldo inicial de 50 unidades ao custo unitário de R$ 8,00. Em seguida, foram adquiridas 150 unidades ao custo unitário de R$ 12,00 e, depois, houve saída de 80 unidades. Pelo critério do custo médio ponderado móvel, o valor do estoque final é de",
+   "o": [
+    "R$ 960,00.",
+    "R$ 1.200,00.",
+    "R$ 1.320,00.",
+    "R$ 1.440,00.",
+    "R$ 880,00."
+   ],
+   "a": 2,
+   "e": "No custo médio ponderado móvel, a cada compra se calcula um novo preço médio. São 50 x 8 = 400 mais 150 x 12 = 1.800, total de R$ 2.200 para 200 unidades, ou R$ 11 cada. Depois da saída de 80, sobram 120 unidades. O estoque final é 120 x 11 = R$ 1.320.",
+   "x": [
+    "Errada: R$ 960 avalia as 120 unidades a R$ 8, o preço mais antigo.",
+    "Errada: R$ 1.200 usa a média simples de R$ 10, sem ponderar pelas quantidades.",
+    "Correta: o preço médio é R$ 11, e 120 unidades x 11 = R$ 1.320.",
+    "Errada: R$ 1.440 avalia tudo a R$ 12, resultado que corresponde ao PEPS.",
+    "Errada: R$ 880 é o valor das 80 unidades que saíram, e não do que ficou."
+   ]
+  },
+  {
+   "n": "L24",
+   "cap": 4,
+   "s": "Um órgão possui 9.000 itens cadastrados em seu almoxarifado. A análise do consumo anual revelou que 720 itens respondem por 70% do valor consumido, 1.800 itens respondem por 20% e os 6.480 itens restantes, por 10%. Com base na classificação ABC, é correto afirmar que",
+   "o": [
+    "a classe A é formada pelos 6.480 itens, por representarem a maior parte da quantidade de itens.",
+    "a classe A corresponde a 8% dos itens e deve receber controle mais rigoroso.",
+    "a classe B corresponde a 25% dos itens do almoxarifado.",
+    "os itens da classe C, por seu baixo valor, devem deixar de ser controlados.",
+    "a classificação foi feita com base na criticidade operacional dos itens."
+   ],
+   "a": 1,
+   "e": "Na curva ABC, a classe A reúne poucos itens que concentram a maior parte do valor. Aqui, 720 itens em 9.000 são 8% e respondem por 70% do consumo, portanto são a classe A. A classe B tem 1.800 itens, ou 20%. A classe C tem muitos itens de pouco valor, que continuam controlados, só que de forma mais simples.",
+   "x": [
+    "Errada: os 6.480 itens representam só 10% do valor e formam a classe C.",
+    "Correta: 720 / 9.000 = 8% dos itens, com 70% do valor, o que pede controle mais rigoroso.",
+    "Errada: a classe B tem 1.800 itens, que são 20% do total, e não 25%.",
+    "Errada: itens da classe C têm controle simplificado, mas não deixam de ser controlados.",
+    "Errada: a ABC se baseia no valor de consumo. A criticidade é o critério da classificação XYZ."
+   ]
+  },
+  {
+   "n": "L25",
+   "cap": 5,
+   "s": "O instrumento que deve ser aprovado pela autoridade competente e registra o ciclo de vida documental do órgão é denominado",
+   "o": [
+    "Livro de Protocolo.",
+    "Tabela de Equivalência.",
+    "Quadro de Arranjo.",
+    "Plano de Classificação.",
+    "Tabela de Temporalidade."
+   ],
+   "a": 4,
+   "e": "A Tabela de Temporalidade diz por quanto tempo cada documento fica em cada fase do arquivo e qual será o seu destino: eliminação ou guarda permanente. Por isso ela registra o ciclo de vida documental. Deve ser aprovada pela autoridade competente antes de ser usada. Não confunda com o plano de classificação, que só organiza os documentos por assunto ou função.",
+   "x": [
+    "Errada: o livro de protocolo registra a entrada e a tramitação dos documentos, e não o ciclo de vida.",
+    "Errada: tabela de equivalência não é o instrumento que define prazos de guarda e destinação.",
+    "Errada: o quadro de arranjo organiza os fundos no arquivo permanente.",
+    "Errada: o plano de classificação agrupa os documentos por assunto ou função, sem fixar o ciclo de vida.",
+    "Correta: a tabela de temporalidade define prazos de guarda e destinação final, após aprovação pela autoridade competente."
+   ]
+  },
+  {
+   "n": "L26",
+   "cap": 5,
+   "s": "Uma autarquia federal adquiriu um gerador por R$ 46.000,00, pagando ainda R$ 4.000,00 pela sua instalação. A vida útil estimada do bem é de 8 anos e o valor residual, de R$ 10.000,00. Pelo método das quotas constantes, a depreciação anual do gerador é de",
+   "o": [
+    "R$ 1.250,00.",
+    "R$ 4.500,00.",
+    "R$ 5.000,00.",
+    "R$ 5.750,00.",
+    "R$ 6.250,00."
+   ],
+   "a": 2,
+   "e": "No método linear, a depreciação é igual em todos os anos. O custo do bem inclui o preço e o gasto para instalá-lo: 46.000 + 4.000 = 50.000. Tira-se o valor residual, ficando 40.000. Dividindo por 8 anos, dá R$ 5.000 por ano.",
+   "x": [
+    "Errada: R$ 1.250 é apenas o residual de 10.000 dividido por 8.",
+    "Errada: R$ 4.500 deixa a instalação fora do custo: (46.000 - 10.000) / 8.",
+    "Correta: (46.000 + 4.000 - 10.000) / 8 = R$ 5.000 por ano.",
+    "Errada: R$ 5.750 não desconta o residual do preço de compra e ignora a instalação.",
+    "Errada: R$ 6.250 divide o custo de 50.000 por 8, sem descontar o valor residual."
+   ]
+  },
+  {
+   "n": "L27",
+   "cap": 5,
+   "s": "A equipe de manutenção predial de uma unidade do Banco Central passou a medir periodicamente a temperatura dos quadros elétricos com câmera termográfica, programando intervenções apenas quando as leituras indicam aquecimento anormal dos componentes. A estratégia adotada caracteriza manutenção",
+   "o": [
+    "preditiva.",
+    "corretiva planejada.",
+    "preventiva, por ser realizada periodicamente.",
+    "corretiva não planejada.",
+    "detectiva."
+   ],
+   "a": 0,
+   "e": "Manutenção preditiva acompanha o estado real do equipamento com medições e só intervém quando os sinais mostram problema. A preventiva troca ou revisa em intervalos programados, mesmo que tudo esteja bem. A corretiva age depois da falha ou do defeito. A câmera termográfica é um exemplo clássico de preditiva.",
+   "x": [
+    "Correta: a intervenção depende do que a medição indica sobre a condição dos componentes, o que define a preditiva.",
+    "Errada: na corretiva planejada o defeito já existe e o reparo é agendado. Aqui se monitora a condição para antecipar a falha.",
+    "Errada: medir periodicamente não a torna preventiva, porque a intervenção não é feita por calendário, e sim pela condição.",
+    "Errada: não houve falha inesperada que exigisse reparo de urgência.",
+    "Errada: a detectiva procura falhas ocultas em sistemas de proteção, o que não é o caso descrito."
+   ]
+  },
+  {
+   "n": "L28",
+   "cap": 5,
+   "s": "Processos de pagamento já encerrados, raramente consultados pela unidade que os produziu, foram enviados ao depósito central do órgão, onde aguardarão o término do prazo de guarda para eliminação. A operação descrita e a fase em que os documentos passam a se encontrar são, respectivamente,",
+   "o": [
+    "recolhimento e permanente.",
+    "expedição e corrente.",
+    "recolhimento e intermediária.",
+    "transferência e intermediária.",
+    "transferência e permanente."
+   ],
+   "a": 3,
+   "e": "O arquivo tem três idades: corrente (uso frequente), intermediária (pouco uso, aguardando destino) e permanente (guardado para sempre). A passagem do corrente para o intermediário chama-se transferência. A passagem para o permanente chama-se recolhimento. Processos encerrados, pouco consultados e à espera de eliminação estão na fase intermediária.",
+   "x": [
+    "Errada: recolhimento é o envio para guarda permanente, e os processos aguardam eliminação.",
+    "Errada: expedição é o envio de documento para fora, e a fase corrente é a de uso frequente.",
+    "Errada: a fase está certa, mas o nome da operação é transferência, e não recolhimento.",
+    "Correta: é uma transferência para o arquivo intermediário, onde os documentos esperam o fim do prazo.",
+    "Errada: documentos que serão eliminados não passam para a fase permanente."
+   ]
+  },
+  {
+   "n": "L29",
+   "cap": 5,
+   "s": "Uma informação produzida em 10 de março de 2027 foi classificada em 10 de maio de 2027, no grau secreto, pelo prazo máximo previsto em lei, sem estabelecimento de evento como termo final. De acordo com a Lei nº 12.527/2011, a restrição de acesso se encerrará em",
+   "o": [
+    "10 de março de 2032.",
+    "10 de maio de 2032.",
+    "10 de março de 2042.",
+    "10 de maio de 2042.",
+    "10 de março de 2052."
+   ],
+   "a": 2,
+   "e": "Na Lei de Acesso à Informação, o grau secreto tem prazo máximo de 15 anos. O ponto que derruba muita gente é o início da contagem: o prazo corre da data de produção da informação, e não da classificação. Produzida em 10 de março de 2027, a restrição termina em 10 de março de 2042. Os outros prazos são 5 anos no reservado e 25 no ultrassecreto.",
+   "x": [
+    "Errada: 5 anos é o prazo do grau reservado.",
+    "Errada: usa o prazo do reservado e ainda conta da data de classificação.",
+    "Correta: são 15 anos contados da produção, em 10 de março de 2027.",
+    "Errada: o prazo de 15 anos está certo, mas a contagem começa na produção, e não na classificação.",
+    "Errada: 25 anos é o prazo do grau ultrassecreto."
+   ]
+  },
+  {
+   "n": "L30",
+   "cap": 5,
+   "s": "A comissão de avaliação de um órgão federal analisou um aparelho de ar-condicionado com vinte anos de uso. O aparelho funciona, mas seu consumo de energia é tão elevado que sua utilização gera custos superiores à sua utilidade. Segundo o Decreto nº 12.785/2025, o bem deve ser classificado como",
+   "o": [
+    "antieconômico.",
+    "irrecuperável.",
+    "recuperável.",
+    "ocioso.",
+    "em uso regular."
+   ],
+   "a": 0,
+   "e": "O decreto de desfazimento separa os bens inservíveis conforme o motivo. Ocioso é o bom que não está sendo usado. Recuperável é o que compensa consertar. Antieconômico é o que custa caro demais para o que entrega. Irrecuperável é o que não serve mais à finalidade. O aparelho funciona, mas gasta mais do que vale a pena, logo é antieconômico.",
+   "x": [
+    "Correta: ele funciona, porém sua utilização gera custo maior que a utilidade.",
+    "Errada: irrecuperável é o bem que não pode mais cumprir sua finalidade ou cujo conserto não compensa. O aparelho ainda funciona.",
+    "Errada: recuperável é o bem sem condição de uso que vale a pena consertar.",
+    "Errada: ocioso é o bem em boas condições que não está sendo aproveitado, sem problema de custo excessivo.",
+    "Errada: o custo superior à utilidade impede classificá-lo como bem em uso regular."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "id": "t6",
+ "n": "Gestão Pública",
+ "c": [
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Qual a diferença entre Estado, governo e administração pública?",
+   "a": "Estado é a organização soberana sobre um povo em um território; governo é a cúpula transitória que o dirige; administração são os órgãos, entidades e agentes que executam. Macete: Estado fica, governo passa."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Soberania e autonomia: quem tem cada uma na federação brasileira?",
+   "a": "Soberana é só a República Federativa do Brasil; União, Estados, DF e Municípios são autônomos (CF, art. 18). Pegadinha: dizer que Estados-membros e Municípios são soberanos."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Como Hobbes, Locke e Rousseau justificam a origem do Estado?",
+   "a": "Hobbes: o medo leva a um soberano forte (absolutismo); Locke: proteger vida, liberdade e propriedade (liberalismo); Rousseau: vontade geral e soberania popular. Pegadinha: Maquiavel não é contratualista."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "O que distingue o Estado liberal, o social e o regulador?",
+   "a": "O liberal garante igualdade formal e é guarda-noturno; o social busca igualdade material (México 1917, Weimar 1919); o regulador reduz a produção direta e passa a regular. Pegadinha: regulador não é Estado mínimo."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Na formação do Estado brasileiro, o que marcam 1938, 1967 e 1995?",
+   "a": "1938: DASP, modelo burocrático. 1967: Decreto-Lei 200, descentralização e primeiro ensaio gerencial. 1995: PDRAE, modelo gerencial; a eficiência entrou na CF pela EC 19/1998."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Como diferenciar os modelos patrimonialista, burocrático e gerencial?",
+   "a": "Patrimonialista confunde público e privado; burocrático controla processos antes (a priori); gerencial controla resultados depois (a posteriori). Pegadinha: os modelos coexistem e o gerencial não aboliu mérito nem impessoalidade."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Qual a forma de Estado, forma de governo, sistema e regime do Brasil?",
+   "a": "Federação (forma de Estado), República (forma de governo), Presidencialismo (sistema) e Democracia semidireta (regime). No art. 60, § 4º, é cláusula pétrea a forma federativa; pegadinha: República e presidencialismo não estão no rol."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Qual a classificação das formas de governo em Aristóteles?",
+   "a": "Puras: monarquia, aristocracia e politeia; degeneradas: tirania, oligarquia e democracia (governo de um, poucos e muitos). Pegadinha: para Aristóteles, a democracia é a forma degenerada."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "O que diferencia presidencialismo de parlamentarismo?",
+   "a": "No presidencialismo, um só exerce as chefias de Estado e de governo, com mandato fixo e impeachment por crime de responsabilidade. No parlamentarismo, as chefias são separadas e há voto de desconfiança (político) e dissolução do Parlamento."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "Diferença entre missão, visão e valores?",
+   "a": "Missão é a razão de ser hoje; visão é o futuro desejado; valores orientam como a organização age. Pegadinha: chamar de visão a razão de ser atual."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "Na análise SWOT, o que é interno e o que é externo?",
+   "a": "Forças e fraquezas são internas; oportunidades e ameaças são externas. Pegadinha: problema interno grave continua sendo fraqueza, pois a origem decide, não a gravidade."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "Diferença entre eficiência, eficácia e efetividade?",
+   "a": "Eficiência é o bom uso dos recursos; eficácia é alcançar a meta; efetividade é o impacto na realidade. Pegadinha: reduzir custo por atendimento é eficiência, não eficácia."
+  },
+  {
+   "cap": 2,
+   "item": "2",
+   "q": "Quais são as perspectivas do BSC e o que muda no setor público?",
+   "a": "De baixo para cima: aprendizado, processos, clientes e financeira (Kaplan e Norton). No setor público o topo é a missão ou o valor público, e o orçamento é meio; pegadinha: manter o lucro no topo."
+  },
+  {
+   "cap": 2,
+   "item": "3",
+   "q": "Lei específica cria ou autoriza as entidades da Administração indireta (CF, art. 37, XIX)?",
+   "a": "A lei específica cria a autarquia e autoriza a instituição de empresa pública, sociedade de economia mista e fundação; lei complementar define as áreas de atuação da fundação. Pegadinha: dizer que a lei cria a empresa pública."
+  },
+  {
+   "cap": 2,
+   "item": "3",
+   "q": "Qual a natureza jurídica do Banco Central (LC 179/2021, art. 6º)?",
+   "a": "Autarquia de natureza especial, sem vinculação a Ministério, sem tutela e sem subordinação hierárquica, com autonomia técnica, operacional, administrativa e financeira. Pegadinha: dizer que é vinculado ao Ministério da Fazenda."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Diferença entre desconcentração e descentralização?",
+   "a": "Desconcentração distribui competências na mesma pessoa jurídica, com órgãos e hierarquia; descentralização transfere a outra pessoa, sem hierarquia, mas com controle. Pegadinha: criar uma secretaria é desconcentração."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Diferença entre descentralização por outorga e por delegação?",
+   "a": "Outorga é feita por lei e transfere titularidade e execução; delegação é feita por contrato ou ato e transfere só a execução. Pegadinha: concessão de serviço público é delegação, não outorga."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Pela Lei 9.784/1999, o que não se delega e quando cabe avocação?",
+   "a": "Não se delegam atos normativos, decisão de recursos administrativos e competência exclusiva (art. 13). A avocação é excepcional, temporária, motivada e só sobre órgão inferior (art. 15); pegadinha: a delegação não exige subordinação."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Quais os critérios de departamentalização funcional, por processo e matricial?",
+   "a": "Funcional agrupa por especialidade; processo, por etapas do fluxo; matricial cruza dois critérios e gera dupla subordinação. Pegadinha: etapas como protocolo, análise e decisão indicam processo, não funcional."
+  },
+  {
+   "cap": 3,
+   "item": "5",
+   "q": "Quem é agente público?",
+   "a": "Quem exerce cargo, emprego ou função pública, civil ou militar, ainda que transitoriamente ou sem remuneração (Lei 13.460, art. 2º, IV). É o gênero: todo servidor é agente público, mas o inverso não vale."
+  },
+  {
+   "cap": 3,
+   "item": "5",
+   "q": "Diferença entre função de confiança e cargo em comissão (CF, art. 37, V)?",
+   "a": "Função de confiança é só para servidor efetivo; cargo em comissão pode ser ocupado por qualquer pessoa, com percentual mínimo de servidores de carreira. Ambos são só para direção, chefia e assessoramento."
+  },
+  {
+   "cap": 3,
+   "item": "5",
+   "q": "Qual o prazo de validade do concurso público (CF, art. 37, III)?",
+   "a": "Até 2 anos, prorrogável uma única vez, por igual período. Pegadinha: afirmar que a validade é sempre de 2 anos, omitindo o 'até'."
+  },
+  {
+   "cap": 3,
+   "item": "5",
+   "q": "Em quais casos a Constituição permite acumular cargos públicos?",
+   "a": "Com compatibilidade de horários e respeito ao teto: dois de professor; um de professor com outro de qualquer natureza (EC 138/2025); ou dois privativos da saúde. A vedação alcança empregos e funções na indireta."
+  },
+  {
+   "cap": 3,
+   "item": "5",
+   "q": "Servidor eleito para mandato eletivo pode acumular (CF, art. 38)?",
+   "a": "Só o vereador, se houver compatibilidade de horários; prefeito é afastado e opta pela remuneração; mandato federal, estadual ou distrital gera afastamento. O tempo conta, exceto para promoção por merecimento."
+  },
+  {
+   "cap": 3,
+   "item": "5",
+   "q": "Como se adquire a estabilidade e como o estável pode perder o cargo?",
+   "a": "Concurso, 3 anos de efetivo exercício e avaliação especial (art. 41). Perde por sentença transitada em julgado, processo administrativo com ampla defesa, avaliação periódica (lei complementar) ou excesso de despesa (art. 169)."
+  },
+  {
+   "cap": 3,
+   "item": "5",
+   "q": "Quais são as penalidades da Lei 8.112/1990 (art. 127)?",
+   "a": "Advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada. Pegadinha: exoneração não é penalidade."
+  },
+  {
+   "cap": 3,
+   "item": "6",
+   "q": "Quais os oito princípios do serviço adequado na Lei 13.460/2017 (art. 4º)?",
+   "a": "Regularidade, continuidade, efetividade, segurança, atualidade, generalidade, transparência e cortesia. Pegadinha: modicidade das tarifas é da Lei 8.987/1995, não desta."
+  },
+  {
+   "cap": 3,
+   "item": "6",
+   "q": "Como o usuário pode apresentar manifestação à ouvidoria (art. 10)?",
+   "a": "Por meio eletrônico, carta ou verbalmente (reduzida a termo), sem exigir os motivos e nunca podendo ser recusada. O formulário é facultativo."
+  },
+  {
+   "cap": 3,
+   "item": "6",
+   "q": "Quais os prazos da ouvidoria na Lei 13.460/2017?",
+   "a": "Decisão ao usuário em 30 dias, prorrogável uma vez, justificadamente, por igual período; agentes respondem à ouvidoria em 20 dias, também prorrogável uma vez. Macete: usuário trinta, colega vinte."
+  },
+  {
+   "cap": 3,
+   "item": "6",
+   "q": "Qual a natureza do conselho de usuários (Lei 13.460, arts. 18 a 21)?",
+   "a": "É consultivo; pode apenas ser consultado sobre a escolha do ouvidor, e a participação é sem remuneração. Pegadinha: dizer que é deliberativo ou que indica o ouvidor."
+  },
+  {
+   "cap": 4,
+   "item": "7",
+   "q": "Filtragem e percepção seletiva: quem distorce a mensagem?",
+   "a": "Na filtragem é o emissor, que manipula a informação; na percepção seletiva é o receptor, que capta conforme seus interesses. A filtragem é risco típico da comunicação ascendente."
+  },
+  {
+   "cap": 4,
+   "item": "7",
+   "q": "Qual a diferença entre comunicação horizontal e diagonal?",
+   "a": "Horizontal liga áreas ou pessoas do mesmo nível; diagonal cruza área e nível ao mesmo tempo. Pegadinha: horizontal não é sinônimo de informal."
+  },
+  {
+   "cap": 4,
+   "item": "7",
+   "q": "Na Janela de Johari, como reduzir a área cega e a oculta?",
+   "a": "A área cega (os outros sabem, eu não) diminui com feedback; a oculta (eu sei, os outros não) diminui com autoexposição."
+  },
+  {
+   "cap": 4,
+   "item": "7",
+   "q": "Quais são os estágios de Tuckman?",
+   "a": "Formação, tormenta, normatização, desempenho e interrupção. Pegadinha: disputa e resistência indicam tormenta; regras aceitas e coesão indicam normatização."
+  },
+  {
+   "cap": 4,
+   "item": "8",
+   "q": "Quais as três visões sobre o conflito?",
+   "a": "Tradicional: conflito é ruim; relações humanas: é natural; interacionista: nível adequado de conflito funcional é útil. Pegadinha: a interacionista não diz que todo conflito é positivo."
+  },
+  {
+   "cap": 4,
+   "item": "8",
+   "q": "Quais os cinco estilos de Thomas-Kilmann e o que distingue compromisso de colaboração?",
+   "a": "Competição, colaboração, compromisso, evitação e acomodação. No compromisso cada lado abre mão de algo; na colaboração ambos saem plenamente atendidos."
+  },
+  {
+   "cap": 4,
+   "item": "8",
+   "q": "Qual a diferença entre mediação, conciliação e arbitragem?",
+   "a": "O mediador é imparcial, sem poder decisório, e facilita; o conciliador sugere soluções; o árbitro decide. Pegadinha: mediador não decide (Lei 13.140/2015, art. 1º, parágrafo único)."
+  },
+  {
+   "cap": 4,
+   "item": "9",
+   "q": "Quais os três mecanismos e os seis princípios de governança do Decreto 9.203/2017?",
+   "a": "Mecanismos: liderança, estratégia e controle. Princípios (art. 3º): capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência; equidade e participação são do TCU."
+  },
+  {
+   "cap": 4,
+   "item": "9",
+   "q": "Qual a diferença entre governança e gestão?",
+   "a": "Governança avalia, direciona e monitora; gestão planeja, executa e controla. Pegadinha: a banca troca os dois trios de verbos."
+  },
+  {
+   "cap": 4,
+   "item": "9",
+   "q": "A quem se aplica o Decreto 9.203/2017 e como define a gestão de riscos?",
+   "a": "À administração federal direta, autárquica e fundacional, o que inclui o Banco Central. A gestão de riscos é processo permanente, conduzido pela alta administração, que dá segurança razoável, não absoluta."
+  }
+ ]
+}

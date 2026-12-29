@@ -1,0 +1,306 @@
+{
+ "id": "t8",
+ "n": "Gestão Logística e Patrimonial",
+ "c": [
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Quando um material é permanente e não de consumo?",
+   "a": "Permanente é o de duração superior a 2 anos (Lei 4.320/1964, art. 15, § 2º). Pegadinha: preço não decide; um item caro pode ser de consumo."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Quais critérios da Portaria STN 448/2002 levam um item a ser material de consumo?",
+   "a": "Durabilidade, fragilidade, perecibilidade, incorporabilidade e transformabilidade. Basta atender a um deles para ser de consumo."
+  },
+  {
+   "cap": 1,
+   "item": "1",
+   "q": "Qual é o objetivo da administração de materiais quanto aos seis certos?",
+   "a": "Prover o material certo, na quantidade, qualidade, momento e local certos, ao menor custo total. Pegadinha: menor custo total não é o mesmo que menor preço de compra."
+  },
+  {
+   "cap": 1,
+   "item": "2",
+   "q": "Quais são as três dimensões do nível de serviço no edital?",
+   "a": "Atendimento (o quê e quanto), pontualidade (quando) e flexibilidade (como se adapta a urgências e mudanças). Pegadinha: atender pedido urgente é flexibilidade, não pontualidade."
+  },
+  {
+   "cap": 1,
+   "item": "2",
+   "q": "Pontualidade é o mesmo que rapidez? Como se calcula o OTIF?",
+   "a": "Não: pontualidade é cumprir o prazo prometido. OTIF = entregas no prazo E completas / total de entregas. Pegadinha: não se usa a média nem o produto dos índices."
+  },
+  {
+   "cap": 1,
+   "item": "2",
+   "q": "O nível de serviço ideal é sempre 100%?",
+   "a": "Não. A relação entre serviço e custo não é linear, e perto de 100% o custo dispara. Itens críticos merecem nível maior, mesmo que sejam baratos."
+  },
+  {
+   "cap": 1,
+   "item": "3",
+   "q": "Qual o prazo para entregar ao patrimônio um presente que não pode ser devolvido?",
+   "a": "7 dias (Decreto 10.889/2021), contados do retorno se o agente estava ausente. Brinde exige baixo valor (menos de 1% do teto) e distribuição generalizada."
+  },
+  {
+   "cap": 1,
+   "item": "3",
+   "q": "No Código de Conduta do BC, o conflito de interesses exige ganho?",
+   "a": "Não. Pode ser real, potencial ou aparente e independe de ganho (art. 6º). Pegadinha: a banca diz que só o conflito real conta."
+  },
+  {
+   "cap": 1,
+   "item": "3",
+   "q": "Qual a pena aplicada pela Comissão de Ética do Decreto 1.171/1994?",
+   "a": "Censura. Pegadinha: demissão não é aplicada pela Comissão de Ética; vem da Lei 8.112/1990."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Quais são as três famílias de técnicas de previsão da demanda?",
+   "a": "Projeção (o passado se repete), explicação (regressão e correlação com outras variáveis) e predileção (experiência das pessoas). Pegadinha: predileção é qualitativa."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Na suavização exponencial, o que faz um alfa alto?",
+   "a": "Reage mais rápido e suaviza menos. Fórmula: nova previsão = anterior + alfa x (real - anterior). Pegadinha: a banca diz que alfa alto suaviza mais."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "A média móvel simples acompanha bem uma demanda com tendência de alta?",
+   "a": "Não: ela se atrasa e subestima a demanda. Quanto maior o número de períodos, mais suaviza e mais atrasa; tendência pede mínimos quadrados."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Qual a fórmula do ponto de pedido?",
+   "a": "PP = consumo x tempo de reposição + estoque de segurança, com as unidades compatíveis. Pegadinha: esquecer a segurança ou não somar todas as etapas do prazo."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Como se calculam o estoque máximo e o estoque médio?",
+   "a": "Máximo = segurança + lote; médio = segurança + lote / 2. Pegadinha: só o lote é dividido por 2, nunca a segurança."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Na IN SEDAP 205/1988, quais as fórmulas do estoque mínimo, ponto de pedido e quantidade a ressuprir?",
+   "a": "Em = c x f; Pp = Em + c x T; Q = c x I, com c = consumo anual / 12. T é o tempo de aquisição; I é o intervalo de aquisição, usado também no máximo (EM = Em + c x I)."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Qual a diferença entre ponto de pedido e revisão periódica?",
+   "a": "Ponto de pedido: quantidade fixa e data variável. Revisão periódica: data fixa e quantidade variável, exigindo mais estoque de segurança."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Qual a fórmula do lote econômico de compra (LEC)?",
+   "a": "LEC = raiz de (2 x D x Cp / Cm), com D = demanda, Cp = custo por pedido e Cm = custo de manter por unidade. No ponto ótimo, custo de pedir = custo de manter."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Giro e cobertura de estoque: como se calculam?",
+   "a": "Giro = consumo / estoque médio; cobertura = estoque / consumo. O giro mostra quantas voltas o estoque dá; a cobertura, por quanto tempo ele dura."
+  },
+  {
+   "cap": 2,
+   "item": "4",
+   "q": "Economicidade na função suprimento significa comprar pelo menor preço?",
+   "a": "Não: é minimizar o custo sem comprometer a qualidade, no tempo e na quantidade certos. Está no art. 70 da CF e no art. 5º da Lei 14.133. Pegadinha: não está no art. 37."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Quais são as cinco modalidades de licitação da Lei 14.133/2021?",
+   "a": "Pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28). Pegadinha: convite, tomada de preços e RDC não existem mais; SRP não é modalidade."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Quando o pregão é usado e quais critérios admite?",
+   "a": "É obrigatório para bens e serviços comuns, inclusive serviço comum de engenharia, por menor preço ou maior desconto. Não se aplica a obras nem a serviços especiais."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Quais são os critérios de julgamento (tipos de licitação) do art. 33?",
+   "a": "Menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço (técnica até 70%), maior lance e maior retorno econômico."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Qual a ordem regular das fases da licitação?",
+   "a": "Preparatória, divulgação, propostas e lances, julgamento, habilitação, recursal e homologação (art. 17). A habilitação só vem antes do julgamento se motivada e prevista no edital."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Dispensa e inexigibilidade: qual a diferença?",
+   "a": "Inexigibilidade: competição inviável (art. 74). Dispensa: competição viável, mas a lei permite não licitar (art. 75). Pegadinha: publicidade não admite inexigibilidade."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Quais os limites de dispensa por valor em 2026 e como se somam as despesas?",
+   "a": "Abaixo de R$ 130.984,20 (obras, engenharia e manutenção de veículos) e de R$ 65.492,11 (demais compras e serviços). Somam-se as despesas do exercício, da unidade gestora e de mesma natureza (art. 75, § 1º)."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Qual a vigência da ata de registro de preços e ela obriga a comprar?",
+   "a": "1 ano, prorrogável por igual período se o preço continuar vantajoso (art. 84). Obriga o fornecedor, mas a Administração não é obrigada a contratar (art. 83)."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Quais os limites de adesão (carona) a uma ata de registro de preços?",
+   "a": "Até 50% por aderente e, somadas as adesões, até o dobro do quantitativo, com aceite do gerenciador e do fornecedor (art. 86). Órgão federal não adere a ata estadual, distrital ou municipal."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Como funciona o modo de disputa aberto no pregão eletrônico (IN 73/2022)?",
+   "a": "Etapa de 10 minutos, com prorrogações automáticas de 2 minutos. No aberto e fechado: 15 minutos, mais tempo aleatório de até 10, e lance final fechado em 5 minutos."
+  },
+  {
+   "cap": 3,
+   "item": "4",
+   "q": "Qual a margem de empate ficto para ME/EPP?",
+   "a": "Até 10% nas demais modalidades e até 5% no pregão. Pegadinha: não confundir com o desempate entre propostas, que começa pela disputa final (art. 60)."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Qual a ordem das etapas da classificação de materiais?",
+   "a": "Catalogação, simplificação, especificação, normalização, padronização e codificação. Pegadinha: simplificar é reduzir variedades; padronizar é uniformizar medidas e características."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Na IN 205/1988, qual método de especificação tem prioridade?",
+   "a": "O descritivo, com absoluta prioridade. O referencial (nome mais referência do fabricante) não representa necessariamente preferência de marca."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Como se monta a curva ABC e quais as proporções aproximadas?",
+   "a": "Ordena-se por quantidade x preço, com percentual acumulado: A cerca de 20% dos itens e 70-80% do valor; B 30% e 15-20%; C 50% e 5-10%. Pegadinha: não mede criticidade (XYZ) nem frequência (PQR)."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Segundo a IN 205, quais as distâncias das pilhas e o que se faz com materiais pesados?",
+   "a": "70 cm do teto e 50 cm das paredes; pesados embaixo e material jamais no piso. Pegadinha: a banca inverte 70 e 50."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Drive-in, drive-through e flow rack: qual permite PEPS?",
+   "a": "Drive-through e flow rack permitem PEPS. O drive-in, com acesso por um só lado, segue em regra o UEPS."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "O recebimento de material implica aceitação?",
+   "a": "Não (IN 205, item 3): transfere só a guarda e a conservação, e o registro de entrada é sempre no Almoxarifado. A aceitação declara que o material está conforme."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Embalagens de proteção: o que são primária, secundária e terciária?",
+   "a": "Primária toca o produto; secundária agrupa as primárias; terciária protege no transporte. Funções: conter, proteger, facilitar e identificar."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Quais são os tipos de inventário físico da IN 205?",
+   "a": "Anual (31/12), inicial, de transferência de responsabilidade, de extinção ou transformação e eventual. Pegadinha: o de transferência ocorre na troca de dirigente, não na mudança de setor do bem."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Como se calcula a acurácia dos estoques?",
+   "a": "Acurácia = itens corretos / itens contados. Pegadinha: sobras e faltas não se compensam; cada divergência conta como erro."
+  },
+  {
+   "cap": 4,
+   "item": "5",
+   "q": "Que método de avaliação de estoques se usa no setor público?",
+   "a": "Lei 4.320, art. 106, III: preço médio ponderado das compras. A NBC TSP 04 admite PEPS ou custo médio. Pegadinha: UEPS não é admitido; com preços em alta, o PEPS dá o maior estoque final."
+  },
+  {
+   "cap": 5,
+   "item": "6",
+   "q": "O que é ativo imobilizado segundo o MCASP?",
+   "a": "Item tangível, mantido para uso e utilizado por mais de um exercício. Pegadinha: não é sinônimo de material permanente."
+  },
+  {
+   "cap": 5,
+   "item": "6",
+   "q": "Como se calcula a depreciação linear e quando ela começa?",
+   "a": "(Custo - valor residual) / vida útil, com frete e instalação no custo. Começa quando o bem está disponível para uso e não para com a ociosidade; terreno, em regra, não deprecia."
+  },
+  {
+   "cap": 5,
+   "item": "6",
+   "q": "O que são tombamento patrimonial e carga?",
+   "a": "Tombamento é o registro do bem com número e plaqueta ou etiqueta (IN 205, 7.13). Carga é a responsabilidade pela guarda, formalizada em termo. Pegadinha: não confundir com tombamento cultural."
+  },
+  {
+   "cap": 5,
+   "item": "6",
+   "q": "No Decreto 12.785/2025, quais classes de bens móveis são inservíveis?",
+   "a": "Ocioso, recuperável (conserto até 50% do valor de mercado), antieconômico e irrecuperável (acima de 50% ou sem suas características). Só o bem em uso regular fica fora; ocioso perfeito é inservível."
+  },
+  {
+   "cap": 5,
+   "item": "6",
+   "q": "Cessão e transferência de bens móveis: qual a diferença?",
+   "a": "Cessão passa só a posse, com prazo e a título precário. Transferência passa posse e propriedade, em caráter permanente; a interna tem preferência sobre a externa."
+  },
+  {
+   "cap": 5,
+   "item": "6",
+   "q": "O que a alienação de imóvel público exige além do exigido para móvel?",
+   "a": "Móvel: interesse público, avaliação e leilão. Imóvel: também autorização legislativa (Lei 14.133, art. 76), salvo hipóteses como dação em pagamento ou processo judicial."
+  },
+  {
+   "cap": 5,
+   "item": "6",
+   "q": "Manutenção corretiva, preventiva e preditiva: como diferenciar?",
+   "a": "Corretiva: depois da falha, mesmo que programada. Preventiva: por calendário ou uso. Preditiva: decidida pela medição da condição do equipamento."
+  },
+  {
+   "cap": 5,
+   "item": "7",
+   "q": "Quais são as três idades dos documentos?",
+   "a": "Corrente (uso frequente), intermediário (aguarda eliminação ou recolhimento) e permanente (preservação definitiva) (Lei 8.159, art. 8º). Transferência vai ao intermediário; recolhimento, ao permanente."
+  },
+  {
+   "cap": 5,
+   "item": "7",
+   "q": "No protocolo, o que é distribuição e expedição, e a correspondência sigilosa é aberta?",
+   "a": "Distribuição é a remessa interna; expedição, a externa. O protocolo não abre correspondência sigilosa nem particular."
+  },
+  {
+   "cap": 5,
+   "item": "7",
+   "q": "Quais os prazos de sigilo da LAI e de quando são contados?",
+   "a": "Reservada 5, secreta 15 e ultrassecreta 25 anos, contados da produção; informação pessoal, 100 anos, sem classificação. Pegadinha: não há mais o grau confidencial."
+  },
+  {
+   "cap": 5,
+   "item": "7",
+   "q": "O que define a tabela de temporalidade e quem a elabora?",
+   "a": "Os prazos de guarda nas fases corrente e intermediária e a destinação final (eliminação ou guarda permanente). É elaborada pela CPAD. Pegadinha: documento permanente não se elimina, mesmo digitalizado."
+  }
+ ]
+}

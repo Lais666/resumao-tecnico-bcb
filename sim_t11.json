@@ -1,0 +1,636 @@
+{
+ "id": "t11",
+ "n": "Revisão integrada de legislação",
+ "q": [
+  {
+   "n": "LEG1",
+   "cap": 1,
+   "s": "Considerando o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, aprovado pelo Decreto nº 1.171/1994, avalie se são deveres fundamentais do servidor público:<br>I. ser probo, reto, leal e justo.<br>II. jamais retardar qualquer prestação de contas.<br>III. ter consciência de que seu trabalho é regido por princípios éticos que não se materializam na adequada prestação dos serviços públicos.<br>Está correto o que se afirma em",
+   "o": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 1,
+   "e": "A questão pede os deveres do servidor no Código de Ética (Decreto 1.171/1994), inciso XIV. Os itens I e II copiam o texto: ser probo, reto, leal e justo, e não atrasar a prestação de contas. O item III enfia um \"não\" na frase: o certo é que os princípios éticos se materializam na boa prestação do serviço. A FGV adora inverter uma frase com uma única palavra, então leia devagar.",
+   "x": [
+    "Errada: deixa de fora o item II, que também é dever escrito no Código.",
+    "Correta: I e II reproduzem deveres do inciso XIV, e o III está invertido pela palavra \"não\".",
+    "Errada: inclui o item III, que nega o que o Código afirma.",
+    "Errada: exclui o item I, que é verdadeiro, e inclui o III, que é falso.",
+    "Errada: o item III é falso, porque o certo é que os princípios éticos se materializam na adequada prestação dos serviços."
+   ]
+  },
+  {
+   "n": "LEG2",
+   "cap": 1,
+   "s": "As seguintes ações são vedadas ao servidor público pelo Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, à exceção de uma. Assinale-a.",
+   "o": [
+    "O uso do cargo ou função, facilidades, amizades, tempo, posição e influências, para obter qualquer favorecimento, para si ou para outrem.",
+    "Prejudicar deliberadamente a reputação de outros servidores ou de cidadãos que deles dependam.",
+    "Usar de artifícios para procrastinar ou dificultar o exercício regular de direito por qualquer pessoa, causando-lhe dano moral ou material.",
+    "Utilizar os avanços técnicos e científicos ao seu alcance ou do seu conhecimento para atendimento do seu mister.",
+    "Desviar servidor público para atendimento a interesse particular."
+   ],
+   "a": 3,
+   "e": "Atenção ao pedido: a questão quer a única ação que NÃO é proibida. O Código proíbe \"deixar de utilizar\" os avanços técnicos e científicos. A alternativa retirou o \"deixar de\", e assim virou uma boa conduta. As outras quatro são vedações copiadas do inciso XV.",
+   "x": [
+    "Errada: é vedação verdadeira (inciso XV, \"a\"): usar o cargo ou a influência para obter favor.",
+    "Errada: é vedação verdadeira (inciso XV, \"b\"): prejudicar de propósito a reputação de colegas ou cidadãos.",
+    "Errada: é vedação verdadeira (inciso XV, \"d\"): enrolar ou dificultar o direito de alguém.",
+    "Correta: usar os avanços técnicos para cumprir a tarefa é o que se espera do servidor. A proibição é deixar de usá-los.",
+    "Errada: é vedação verdadeira (inciso XV, \"j\"): desviar servidor para interesse particular."
+   ]
+  },
+  {
+   "n": "LEG3",
+   "cap": 1,
+   "s": "Mário, servidor público federal, foi demitido após processo administrativo disciplinar. Posteriormente, foi absolvido na esfera penal, pelos mesmos fatos, por insuficiência de provas. À luz da Lei nº 8.112/1990, é correto afirmar que a absolvição criminal",
+   "o": [
+    "não afasta a responsabilidade administrativa, que somente é afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria.",
+    "anula automaticamente a penalidade disciplinar, em razão da prevalência da esfera penal.",
+    "afasta a responsabilidade administrativa, por força do princípio da presunção de inocência.",
+    "converte a demissão em suspensão, por se tratar de fato não comprovado.",
+    "obriga a Administração a instaurar novo processo administrativo disciplinar."
+   ],
+   "a": 0,
+   "e": "A regra geral é que as esferas penal e administrativa são independentes. A absolvição criminal só derruba a punição do servidor quando o juiz declara que o fato não existiu ou que o servidor não foi o autor (art. 126 da Lei 8.112). Absolver por falta de provas não é nenhuma dessas duas coisas. Por isso a demissão continua valendo.",
+   "x": [
+    "Correta: só a negativa do fato ou da autoria afasta a responsabilidade administrativa, e falta de provas não é isso.",
+    "Errada: não há anulação automática, porque a esfera penal só vincula a administrativa nos casos do art. 126.",
+    "Errada: a presunção de inocência não transforma falta de prova penal em apagamento da punição disciplinar.",
+    "Errada: a lei não prevê troca de demissão por suspensão por esse motivo.",
+    "Errada: não há obrigação de abrir novo processo. Existe a revisão, quando surgem fatos novos (art. 174)."
+   ]
+  },
+  {
+   "n": "LEG4",
+   "cap": 1,
+   "s": "José, servidor público federal estável, retirou documentos da repartição sem prévia anuência da autoridade competente e, após sindicância, recebeu advertência. Meses depois, praticou a mesma conduta e, após nova sindicância, foi suspenso por 30 dias. José pretende anular as penalidades ou, subsidiariamente, obter a conversão da suspensão em multa. À luz da Lei nº 8.112/1990, é correto afirmar que",
+   "o": [
+    "a sindicância não é meio apto à aplicação da penalidade de suspensão.",
+    "José tem direito subjetivo à conversão da suspensão em multa.",
+    "a primeira falta exigia a instauração de processo administrativo disciplinar.",
+    "a reincidência impunha a aplicação da penalidade de demissão.",
+    "a sindicância era cabível para as duas penalidades, e a conversão da suspensão em multa depende da conveniência do serviço."
+   ],
+   "a": 4,
+   "e": "Retirar documento da repartição sem autorização é falta punida com advertência na primeira vez (art. 117, II, e art. 129). Repetiu, a pena sobe para suspensão (art. 130). A sindicância pode aplicar advertência ou suspensão de até 30 dias (art. 145, II), então serviu nas duas vezes. Transformar a suspensão em multa depende do interesse do serviço, não da vontade do servidor.",
+   "x": [
+    "Errada: a sindicância pode aplicar suspensão de até 30 dias, exatamente o caso.",
+    "Errada: a conversão em multa não é direito do servidor; só ocorre se houver conveniência para o serviço (art. 130, § 2º).",
+    "Errada: advertência pode sair de sindicância. O processo disciplinar completo é obrigatório para suspensão acima de 30 dias e penas mais graves.",
+    "Errada: reincidir em falta de advertência leva à suspensão, não à demissão.",
+    "Correta: as duas penas cabiam em sindicância, e a multa no lugar da suspensão depende da conveniência do serviço."
+   ]
+  },
+  {
+   "n": "LEG5",
+   "cap": 1,
+   "s": "Renato e Jorge, servidores públicos federais, recusaram-se a apresentar a declaração de bens no prazo determinado. Renato não desejava explicar a origem de uma herança recebida; Jorge sabia que não conseguiria comprovar a origem lícita de patrimônio que triplicara durante o exercício do cargo. À luz da Lei nº 8.429/1992, é correto afirmar que",
+   "o": [
+    "apenas Jorge pode ser demitido, pois somente ele teve acréscimo patrimonial.",
+    "nenhum deles pode ser demitido sem prévia sentença judicial transitada em julgado.",
+    "ambos podem ser demitidos pela recusa, e o acréscimo desproporcional de Jorge pode configurar enriquecimento ilícito, assegurada a demonstração da licitude da origem dessa evolução.",
+    "o acréscimo patrimonial de Jorge somente pode configurar ato que atenta contra os princípios da administração pública.",
+    "a recusa em apresentar a declaração de bens sujeita o servidor apenas à penalidade de advertência."
+   ],
+   "a": 2,
+   "e": "A Lei de Improbidade (art. 13, § 3º) manda demitir o agente que se recusa a entregar a declaração de bens no prazo ou que declara falsamente. O motivo da recusa não interessa, por isso os dois podem ser demitidos. Além disso, patrimônio que cresce sem explicação pela renda pode ser enriquecimento ilícito (art. 9º, VII), e Jorge pode demonstrar a origem lícita.",
+   "x": [
+    "Errada: a pena pela recusa vale para os dois, com ou sem aumento de patrimônio.",
+    "Errada: a demissão é aplicada pela própria Administração, sem esperar sentença.",
+    "Correta: a recusa permite demitir os dois, e o crescimento desproporcional de Jorge pode ser enriquecimento ilícito, com direito de provar a origem lícita.",
+    "Errada: patrimônio desproporcional à renda está no art. 9º, VII (enriquecimento ilícito), e não apenas nos princípios.",
+    "Errada: a lei prevê demissão, não advertência."
+   ]
+  },
+  {
+   "n": "LEG6",
+   "cap": 1,
+   "s": "Lucas, empregado público de empresa pública federal, por negligência, permitiu que um particular utilizasse veículos da estatal em serviços particulares. À luz da Lei nº 8.429/1992, é correto afirmar que",
+   "o": [
+    "Lucas não pode ser responsabilizado por ato de improbidade administrativa, pois não agiu com dolo.",
+    "Lucas não se sujeita à Lei de Improbidade, por não ser servidor estatutário.",
+    "Lucas responderá por ato de improbidade que importa enriquecimento ilícito.",
+    "Lucas responderá por ato de improbidade que causa prejuízo ao erário, na modalidade culposa.",
+    "Lucas responderá por ato de improbidade que atenta contra os princípios da administração pública."
+   ],
+   "a": 0,
+   "e": "O ponto central é a palavra \"negligência\", que significa culpa, ou seja, descuido. Depois da Lei 14.230/2021, só existe improbidade com dolo, que é a vontade de fazer o errado. Sem dolo, Lucas não responde por improbidade, mesmo que o particular tenha usado os veículos. Outras responsabilidades podem existir, mas não essa.",
+   "x": [
+    "Correta: a improbidade exige dolo, e Lucas agiu apenas com negligência.",
+    "Errada: empregado de empresa pública é agente público para a Lei 8.429 (art. 2º).",
+    "Errada: enriquecimento ilícito exige que o próprio agente ganhe vantagem, e com dolo.",
+    "Errada: a improbidade culposa que causava prejuízo ao erário acabou em 2021.",
+    "Errada: o art. 11 (princípios) também exige dolo."
+   ]
+  },
+  {
+   "n": "LEG7",
+   "cap": 1,
+   "s": "Rafaela, empregada concursada de empresa pública federal, inseriu culposamente dados equivocados em sistema informatizado, causando prejuízo a um cidadão, sem qualquer lesão ao erário. À luz da Lei nº 8.429/1992, a conduta",
+   "o": [
+    "não configura improbidade, pois esta sempre exige lesão ao erário.",
+    "não configura improbidade, pois empregados públicos não se sujeitam à lei.",
+    "configuraria improbidade se houvesse enriquecimento, dispensado o elemento subjetivo.",
+    "configura improbidade que atenta contra os princípios da administração pública, pois o rol do art. 11 é exemplificativo.",
+    "não configura improbidade, por ausência do elemento subjetivo exigido, vedada a responsabilização objetiva."
+   ],
+   "a": 4,
+   "e": "Rafaela errou por culpa, sem intenção. A Lei de Improbidade exige dolo em todos os tipos de ato e não admite punir alguém só porque exercia a função (art. 1º, § 3º). Logo, não há improbidade, mesmo que um cidadão tenha sido prejudicado. O prejuízo dele pode ser discutido em outra esfera.",
+   "x": [
+    "Errada: a conclusão até parece certa, mas o motivo está errado, pois os arts. 9º e 11 não dependem de lesão ao erário.",
+    "Errada: empregados públicos são agentes públicos e se sujeitam à lei.",
+    "Errada: o elemento subjetivo (dolo) nunca é dispensado, nem quando há enriquecimento.",
+    "Errada: o rol do art. 11 é taxativo (só o que está listado) e exige dolo.",
+    "Correta: houve apenas culpa, e não existe responsabilidade objetiva (sem dolo) por improbidade."
+   ]
+  },
+  {
+   "n": "LEG8",
+   "cap": 1,
+   "s": "Caio, Técnico de uma autarquia federal, recebeu de empresa fornecedora quantia em dinheiro para agilizar o pagamento de uma fatura. Apurados os fatos, é correto afirmar que",
+   "o": [
+    "a Comissão de Ética poderá aplicar a Caio a penalidade de demissão, desde que o parecer seja unânime.",
+    "a eventual punição ética impede a punição disciplinar pelo mesmo fato, para evitar dupla sanção.",
+    "a demissão de Caio pela via administrativa depende de prévia condenação judicial por improbidade.",
+    "Caio pode sofrer censura ética, demissão após processo disciplinar e, em juízo, as sanções da improbidade por enriquecimento ilícito.",
+    "a conduta somente configurará improbidade se houver comprovado prejuízo ao erário."
+   ],
+   "a": 3,
+   "e": "Uma mesma conduta pode ser olhada por três lentes: ética, disciplinar e improbidade. Receber propina fere o Código de Ética (censura), a Lei 8.112 (demissão após processo disciplinar) e a Lei 8.429 (enriquecimento ilícito, com sanções aplicadas pelo juiz). As esferas são independentes e as punições podem se somar.",
+   "x": [
+    "Errada: a Comissão de Ética só aplica censura, nunca demissão, ainda que o parecer seja unânime.",
+    "Errada: a punição ética não impede a disciplinar, porque as esferas são diferentes.",
+    "Errada: a Administração pode demitir sem condenação judicial prévia (Súmula 651 do STJ).",
+    "Correta: cabem censura ética, demissão disciplinar e, na Justiça, as sanções por enriquecimento ilícito.",
+    "Errada: prejuízo ao erário é exigência do art. 10. Receber vantagem indevida é art. 9º e dispensa o prejuízo."
+   ]
+  },
+  {
+   "n": "LEG9",
+   "cap": 1,
+   "s": "Paula é empregada pública de sociedade de economia mista federal. Considerando o Decreto nº 1.171/1994, a Lei nº 8.112/1990 e a Lei nº 8.429/1992, é correto afirmar que Paula",
+   "o": [
+    "pode ter sua conduta examinada à luz do Código de Ética e responder por improbidade administrativa, mas não se submete ao regime disciplinar da Lei nº 8.112/1990.",
+    "submete-se ao regime disciplinar da Lei nº 8.112/1990 e à Lei nº 8.429/1992, mas não ao Código de Ética.",
+    "não se submete a nenhuma das três normas, por ser regida pela CLT.",
+    "submete-se apenas ao Código de Ética aprovado pelo Decreto nº 1.171/1994.",
+    "responde por improbidade administrativa somente se ocupar cargo efetivo."
+   ],
+   "a": 0,
+   "e": "Paula tem emprego público em sociedade de economia mista, regido pela CLT. A Lei 8.112 só alcança quem ocupa cargo público na União, em autarquias e em fundações públicas. Já o Código de Ética alcança empregados de estatais, e a Lei de Improbidade alcança quem exerce emprego nessas entidades. Grave: cargo é 8.112, emprego não.",
+   "x": [
+    "Correta: ela se sujeita ao Código de Ética e à Lei de Improbidade, mas não ao regime disciplinar da Lei 8.112.",
+    "Errada: inverte os papéis, pois o Código de Ética a alcança e a Lei 8.112 não.",
+    "Errada: a CLT afasta só a Lei 8.112; o Código de Ética e a Lei 8.429 continuam valendo.",
+    "Errada: esquece a Lei de Improbidade, que também alcança quem tem emprego público.",
+    "Errada: a Lei 8.429 não exige cargo efetivo; vale mandato, cargo, emprego ou função, mesmo temporário."
+   ]
+  },
+  {
+   "n": "LEG10",
+   "cap": 1,
+   "s": "Marcos, servidor público federal, mantém sob sua chefia imediata, em função de confiança, um sobrinho e, em outra unidade sob sua chefia imediata, também em função de confiança, sua irmã. Considerando exclusivamente o texto do art. 117, VIII, da Lei nº 8.112/1990, é correto afirmar que",
+   "o": [
+    "nenhuma das situações está alcançada pela proibição.",
+    "ambas as situações estão alcançadas, sendo a falta punível com demissão.",
+    "apenas a situação do sobrinho está alcançada, sendo a falta punível com suspensão.",
+    "a proibição alcança parentes até o quarto grau civil.",
+    "apenas a situação da irmã está dentro do limite de parentesco do dispositivo, sendo a falta punível com advertência."
+   ],
+   "a": 4,
+   "e": "O art. 117, VIII, proíbe manter sob sua chefia, em cargo ou função de confiança, cônjuge, companheiro ou parente até o segundo grau. Irmã é parente de 2º grau e sobrinho é de 3º grau. Assim, pelo texto desse inciso, só a irmã é alcançada, e a pena é advertência. O enunciado pediu só esse dispositivo, porque outras normas podem alcançar o sobrinho.",
+   "x": [
+    "Errada: a situação da irmã (2º grau) está proibida.",
+    "Errada: o sobrinho é de 3º grau, fora do limite, e a falta não é punida com demissão.",
+    "Errada: inverte quem é alcançado (é a irmã) e a pena, que é advertência.",
+    "Errada: o limite do art. 117, VIII, é o 2º grau, e não o 4º.",
+    "Correta: só a irmã está dentro do 2º grau, e a falta é punida com advertência."
+   ]
+  },
+  {
+   "n": "LEG11",
+   "cap": 1,
+   "s": "Sandra, servidora pública federal, por descuido e sem qualquer intenção, danificou equipamento de propriedade da repartição em que trabalha. Considerando a Lei nº 8.112/1990 e a Lei nº 8.429/1992, é correto afirmar que",
+   "o": [
+    "há ato de improbidade administrativa que causa prejuízo ao erário.",
+    "pode haver responsabilidade civil, pois a Lei nº 8.112/1990 a admite por ato culposo, mas não há improbidade administrativa.",
+    "não há nenhuma espécie de responsabilidade, pois não houve dolo.",
+    "há ato de improbidade administrativa que atenta contra os princípios da administração pública.",
+    "a única consequência jurídica possível é a aplicação de censura pela Comissão de Ética."
+   ],
+   "a": 1,
+   "e": "Descuido sem intenção é culpa. A Lei 8.112 (art. 122) permite cobrar o prejuízo do servidor que agiu com dolo ou com culpa. Já a Lei de Improbidade só pune conduta dolosa. Por isso Sandra pode ter de ressarcir o dano, mas não comete improbidade.",
+   "x": [
+    "Errada: a improbidade com prejuízo ao erário (art. 10) exige dolo.",
+    "Correta: a responsabilidade civil aceita culpa, enquanto a improbidade exige dolo.",
+    "Errada: falta de dolo afasta a improbidade, mas não a responsabilidade civil por culpa.",
+    "Errada: o art. 11 (princípios) também exige dolo.",
+    "Errada: não é a única consequência, pois existe o dever de reparar o dano."
+   ]
+  },
+  {
+   "n": "LEG12",
+   "cap": 1,
+   "s": "Em 2026, a autoridade competente tomou conhecimento de infração funcional praticada em 2024 por servidor federal, punível com demissão e que também configura ato de improbidade administrativa. Desconsiderando a hipótese de a infração ser também crime e eventuais causas de interrupção, os prazos prescricionais são:",
+   "o": [
+    "5 anos, contados de 2024, para as duas esferas.",
+    "8 anos, contados da data do conhecimento, para as duas esferas.",
+    "na via disciplinar, 8 anos; na improbidade, 5 anos, ambos contados do fato.",
+    "na via disciplinar, 5 anos contados da data em que o fato se tornou conhecido; na improbidade, 8 anos contados da ocorrência do fato.",
+    "imprescritíveis nas duas esferas, por envolverem dano ao patrimônio público."
+   ],
+   "a": 3,
+   "e": "Cada esfera tem seu relógio. Na via disciplinar, falta punível com demissão prescreve em 5 anos, contados de quando o fato ficou conhecido (art. 142 da Lei 8.112). Na improbidade, são 8 anos contados de quando o fato aconteceu (art. 23 da Lei 8.429). Grave a dupla: 5 do conhecimento e 8 do fato.",
+   "x": [
+    "Errada: usa 5 anos contados do fato nas duas esferas, misturando as regras.",
+    "Errada: usa os 8 anos nas duas e conta do conhecimento, o que não vale para a improbidade.",
+    "Errada: troca os números, pois são 5 na disciplina e 8 na improbidade, e o disciplinar conta do conhecimento.",
+    "Correta: 5 anos do conhecimento na via disciplinar e 8 anos da ocorrência do fato na improbidade.",
+    "Errada: essas sanções prescrevem; não são imprescritíveis."
+   ]
+  },
+  {
+   "n": "LEG13",
+   "cap": 1,
+   "s": "A Comissão de Ética de um órgão federal concluiu que uma servidora usou de artifícios para dificultar o exercício regular de um direito por um cidadão. Nos termos do Decreto nº 1.171/1994, a Comissão de Ética poderá aplicar à servidora",
+   "o": [
+    "advertência escrita, assinada pelo presidente da Comissão.",
+    "suspensão de até 30 dias.",
+    "censura, cuja fundamentação constará do respectivo parecer, assinado por todos os seus integrantes, com ciência da faltosa.",
+    "multa correspondente a um vencimento.",
+    "destituição de função comissionada."
+   ],
+   "a": 2,
+   "e": "No Código de Ética existe uma única pena: a censura (inciso XXII). A justificativa fica no parecer, assinado por todos os integrantes da Comissão, e o servidor toma ciência. Advertência, suspensão e destituição são penas da Lei 8.112, aplicadas por outras autoridades.",
+   "x": [
+    "Errada: advertência é pena da Lei 8.112, e o parecer é assinado por todos, não só pelo presidente.",
+    "Errada: suspensão é pena disciplinar da Lei 8.112.",
+    "Correta: a Comissão de Ética aplica censura, fundamentada em parecer assinado por todos, com ciência do faltoso.",
+    "Errada: o Código de Ética não prevê multa.",
+    "Errada: destituição de função comissionada é pena da Lei 8.112, não da Comissão de Ética."
+   ]
+  },
+  {
+   "n": "LEG14",
+   "cap": 1,
+   "s": "Helena, servidora pública federal, sem receber qualquer vantagem, dolosamente e com o fim de beneficiar a empresa de um amigo, dispensou indevidamente processo licitatório, o que acarretou perda patrimonial efetiva e comprovada. À luz da Lei nº 8.429/1992, a conduta enquadra-se",
+   "o": [
+    "no art. 10, sujeitando-se Helena, entre outras sanções, à suspensão dos direitos políticos até 12 anos.",
+    "no art. 9º, sujeitando-se Helena à suspensão dos direitos políticos até 14 anos.",
+    "no art. 11, sujeitando-se Helena apenas a multa civil de até 24 vezes a remuneração.",
+    "no art. 11, sujeitando-se Helena à suspensão dos direitos políticos até 4 anos.",
+    "apenas na Lei nº 8.112/1990, pois não houve enriquecimento ilícito."
+   ],
+   "a": 0,
+   "e": "Pergunte: a agente ganhou, o erário perdeu ou só os princípios foram feridos? Helena não ganhou nada, mas houve perda patrimonial comprovada, com dolo. Isso é o art. 10 (inciso VIII, dispensa indevida de licitação). Entre as sanções está a suspensão dos direitos políticos por até 12 anos.",
+   "x": [
+    "Correta: houve dolo e perda efetiva sem vantagem própria, o que é art. 10, com suspensão de direitos políticos de até 12 anos.",
+    "Errada: o art. 9º exige que a própria agente receba vantagem; o limite de 14 anos é desse artigo.",
+    "Errada: havendo perda patrimonial efetiva, aplica-se o art. 10, que é mais específico e mais grave.",
+    "Errada: não é art. 11, e esse artigo nem prevê suspensão de direitos políticos.",
+    "Errada: improbidade não exige enriquecimento; o dano doloso ao erário basta para o art. 10."
+   ]
+  },
+  {
+   "n": "LEG15",
+   "cap": 1,
+   "s": "Assinale a opção que apresenta conduta punível, nos termos da Lei nº 8.112/1990, com a penalidade de advertência, considerada a primeira falta e ausente circunstância que justifique penalidade mais grave.",
+   "o": [
+    "Praticar usura sob qualquer de suas formas.",
+    "Proceder de forma desidiosa.",
+    "Aceitar comissão, emprego ou pensão de estado estrangeiro.",
+    "Cometer a outro servidor atribuições estranhas ao cargo que ocupa, fora de situações de emergência e transitórias.",
+    "Opor resistência injustificada ao andamento de documento e processo ou execução de serviço."
+   ],
+   "a": 4,
+   "e": "As proibições dos incisos I a VIII do art. 117 são as mais leves e levam à advertência. Opor resistência injustificada ao andamento de processo ou serviço é o inciso IV. Usura, desídia e pensão estrangeira levam à demissão, e passar a colega tarefa estranha ao cargo leva à suspensão.",
+   "x": [
+    "Errada: usura (emprestar a juros abusivos) é punida com demissão.",
+    "Errada: proceder de forma desidiosa (com desleixo) é punido com demissão.",
+    "Errada: aceitar comissão, emprego ou pensão de estado estrangeiro é punido com demissão.",
+    "Errada: cometer a outro servidor atribuições estranhas ao cargo é punido com suspensão.",
+    "Correta: é o art. 117, IV, punido com advertência na primeira falta."
+   ]
+  },
+  {
+   "n": "LEG16",
+   "cap": 1,
+   "s": "Em processo administrativo disciplinar, a autoridade instauradora afastou preventivamente um servidor do exercício do cargo. Em ação de improbidade administrativa, o juiz afastou outro agente público do exercício da função. Os prazos máximos iniciais desses afastamentos são, respectivamente,",
+   "o": [
+    "90 dias e 60 dias, ambos improrrogáveis.",
+    "60 dias e 90 dias, cada qual prorrogável por igual período, ambos sem prejuízo da remuneração.",
+    "30 dias e 60 dias, com suspensão da remuneração.",
+    "120 dias e 180 dias, sem remuneração.",
+    "60 dias e 180 dias, improrrogáveis."
+   ],
+   "a": 1,
+   "e": "Há dois afastamentos diferentes. No processo disciplinar, a própria autoridade afasta por até 60 dias, prorrogáveis por igual prazo (art. 147 da Lei 8.112). Na ação de improbidade, o juiz afasta por até 90 dias, prorrogáveis uma vez (art. 20 da Lei 8.429). Nos dois casos o agente continua recebendo. Macete: 60 na repartição, 90 no fórum.",
+   "x": [
+    "Errada: inverte os prazos e nega a prorrogação.",
+    "Correta: são 60 dias no processo disciplinar e 90 na Justiça, ambos prorrogáveis por igual período e com remuneração.",
+    "Errada: os prazos estão errados e não há corte da remuneração.",
+    "Errada: os prazos estão errados e o afastamento é remunerado.",
+    "Errada: o prazo judicial é de 90 dias, e os dois podem ser prorrogados."
+   ]
+  },
+  {
+   "n": "LEG17",
+   "cap": 1,
+   "s": "Avalie as afirmativas a seguir.<br>I. A censura é a penalidade aplicável pela Comissão de Ética, nos termos do Decreto nº 1.171/1994.<br>II. A penalidade de suspensão prevista na Lei nº 8.112/1990 não pode exceder 90 dias.<br>III. O rol de condutas do art. 11 da Lei nº 8.429/1992 é exemplificativo.<br>Está correto o que se afirma em",
+   "o": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 2,
+   "e": "O item I está certo: a Comissão de Ética só aplica censura. O item II está certo: a suspensão não passa de 90 dias (art. 130). O item III está errado: desde 2021, o rol do art. 11 é taxativo, ou seja, só vale a conduta que está na lista. Nos arts. 9º e 10 a lista é que é exemplificativa.",
+   "x": [
+    "Errada: esquece o item II, que é verdadeiro.",
+    "Errada: esquece o item I, que é verdadeiro.",
+    "Correta: I e II estão certos, e o III está errado porque o rol do art. 11 é taxativo.",
+    "Errada: inclui o item III, falso, e deixa o I, verdadeiro, de fora.",
+    "Errada: o item III é falso, pois o rol do art. 11 não é exemplificativo."
+   ]
+  },
+  {
+   "n": "LEG18",
+   "cap": 1,
+   "s": "Rui, servidor público, deixou de prestar contas quando estava obrigado a fazê-lo e dispunha das condições para isso, com vistas a ocultar irregularidades. Não houve enriquecimento ilícito. Considerando o art. 12 da Lei nº 8.429/1992, as consequências jurídicas da condenação de Rui por esse ato NÃO podem incluir",
+   "o": [
+    "pagamento de multa civil.",
+    "proibição de contratar com o poder público.",
+    "ressarcimento integral do dano patrimonial, se efetivo.",
+    "suspensão dos direitos políticos.",
+    "proibição de receber benefícios ou incentivos fiscais ou creditícios."
+   ],
+   "a": 3,
+   "e": "Deixar de prestar contas para esconder irregularidades é ato contra os princípios (art. 11, VI). Para o art. 11, as sanções são multa civil e proibição de contratar ou de receber benefícios, além do ressarcimento se houver dano efetivo. Não existe suspensão dos direitos políticos nesse grupo. Cuidado com o \"NÃO\" do enunciado.",
+   "x": [
+    "Errada: a multa civil pode ser aplicada (art. 12, III).",
+    "Errada: a proibição de contratar com o poder público pode ser aplicada (art. 12, III).",
+    "Errada: o ressarcimento integral é devido se houver dano efetivo.",
+    "Correta: é a única que não cabe, pois o art. 11 não prevê suspensão dos direitos políticos.",
+    "Errada: a proibição de receber benefícios ou incentivos fiscais ou creditícios pode ser aplicada."
+   ]
+  },
+  {
+   "n": "LEG19",
+   "cap": 1,
+   "s": "Um cidadão encaminhou carta anônima relatando irregularidade cometida por servidor federal. A autoridade competente realizou investigação preliminar, que confirmou indícios da infração, e instaurou, de forma motivada, processo administrativo disciplinar. Segundo a jurisprudência sumulada do Superior Tribunal de Justiça, a instauração é",
+   "o": [
+    "admitida, por estar devidamente motivada e amparada em investigação, em face do poder-dever de autotutela.",
+    "nula, pois é vedado qualquer uso de denúncia anônima na esfera disciplinar.",
+    "válida somente se o servidor estiver assistido por advogado desde o início.",
+    "válida somente após autorização judicial.",
+    "nula, se a portaria de instauração não expuser detalhadamente os fatos a serem apurados."
+   ],
+   "a": 0,
+   "e": "A Súmula 611 do STJ permite abrir processo disciplinar a partir de denúncia anônima, desde que a decisão seja motivada e apoiada em investigação ou sindicância. O caso cumpre os dois requisitos. A base é o poder-dever de autotutela, que é a obrigação da Administração de vigiar e corrigir os próprios atos.",
+   "x": [
+    "Correta: houve motivação e investigação preliminar, como exige a Súmula 611.",
+    "Errada: a denúncia anônima pode ser usada, desde que confirmada por investigação e com instauração motivada.",
+    "Errada: a falta de advogado no processo disciplinar não ofende a Constituição (Súmula Vinculante 5).",
+    "Errada: não se exige autorização de juiz para abrir processo disciplinar.",
+    "Errada: a portaria de instauração dispensa a descrição detalhada dos fatos (Súmula 641)."
+   ]
+  },
+  {
+   "n": "LEG20",
+   "cap": 1,
+   "s": "Luana ocupa cargo efetivo de Técnico do Banco Central e foi aprovada em concurso para o cargo de professora de universidade estadual. À luz da Constituição Federal vigente, é correto afirmar que a acumulação",
+   "o": [
+    "é vedada, pois o cargo de Técnico é de nível médio.",
+    "é vedada, pois os cargos pertencem a entes federativos distintos.",
+    "é permitida, independentemente da compatibilidade de horários.",
+    "é permitida somente se Luana renunciar à remuneração de um dos cargos.",
+    "é permitida, pois se admite a de um cargo de professor com outro de qualquer natureza, desde que haja compatibilidade de horários e observado o teto remuneratório."
+   ],
+   "a": 4,
+   "e": "A Constituição proíbe acumular cargos como regra, mas abre exceções. Pela redação da EC 138/2025 ao art. 37, XVI, \"b\", pode-se juntar um cargo de professor com outro de qualquer natureza. Continuam exigidos a compatibilidade de horários e o respeito ao teto.",
+   "x": [
+    "Errada: o nível de escolaridade do outro cargo não impede a acumulação com cargo de professor.",
+    "Errada: o fato de um cargo ser federal e o outro estadual não impede a exceção constitucional.",
+    "Errada: a compatibilidade de horários é sempre exigida.",
+    "Errada: não há exigência de abrir mão de remuneração na acumulação permitida.",
+    "Correta: professor mais outro cargo de qualquer natureza é permitido, com horários compatíveis e dentro do teto."
+   ]
+  },
+  {
+   "n": "LEG21",
+   "cap": 1,
+   "s": "Assinale a opção que descreve corretamente uma vedação prevista no Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal.",
+   "o": [
+    "Apresentar-se embriagado fora do serviço, ainda que uma única vez.",
+    "Ser, em função de seu espírito de solidariedade, conivente com erro ou infração ao Código de Ética ou ao Código de Ética de sua profissão.",
+    "Retirar da repartição pública bem pertencente ao patrimônio público, ainda que legalmente autorizado.",
+    "Participar dos movimentos e estudos que se relacionem com a melhoria do exercício de suas funções.",
+    "Representar contra qualquer comprometimento indevido da estrutura em que se funda o Poder Estatal."
+   ],
+   "a": 1,
+   "e": "A banca mistura vedações, deveres e frases adulteradas. A vedação copiada corretamente é a do inciso XV, \"c\": acobertar erro de colega por solidariedade. Nas outras, ou falta um detalhe que muda o sentido, ou a conduta é na verdade um dever.",
+   "x": [
+    "Errada: fora do serviço, a vedação exige embriaguez habitual, e não uma única vez.",
+    "Correta: é o texto do inciso XV, \"c\", que proíbe ser conivente com infrações por solidariedade.",
+    "Errada: só é vedado retirar bem público sem autorização legal; com autorização é permitido.",
+    "Errada: participar de estudos para melhorar o trabalho é dever do servidor, não proibição.",
+    "Errada: representar contra comprometimento indevido da estrutura do Poder Estatal é dever, não vedação."
+   ]
+  },
+  {
+   "n": "LEG22",
+   "cap": 1,
+   "s": "Após processo administrativo disciplinar, um servidor federal foi demitido por valer-se do cargo para lograr proveito pessoal, em detrimento da dignidade da função pública (art. 117, IX, da Lei nº 8.112/1990). Nos termos do caput do art. 137 da mesma lei, é correto afirmar que o ex-servidor",
+   "o": [
+    "fica impedido, para sempre, de retornar ao serviço público federal.",
+    "tem os direitos políticos suspensos pela própria autoridade administrativa que aplicou a demissão.",
+    "fica incompatibilizado para nova investidura em cargo público federal pelo prazo de 5 anos.",
+    "pode ter a demissão substituída por suspensão, a critério da autoridade julgadora.",
+    "somente poderia ter sido demitido após sentença condenatória por improbidade administrativa."
+   ],
+   "a": 2,
+   "e": "O art. 137 da Lei 8.112 diz que a demissão por valer-se do cargo em proveito próprio (art. 117, IX) ou por atuar como procurador ou intermediário (inciso XI) impede nova investidura em cargo federal por 5 anos. Não é um impedimento para sempre. A demissão é aplicada pela própria Administração.",
+   "x": [
+    "Errada: o impedimento do caput é temporário, de 5 anos, e não perpétuo.",
+    "Errada: a autoridade administrativa não suspende direitos políticos; isso é sanção aplicada pelo juiz.",
+    "Correta: o ex-servidor fica incompatibilizado para novo cargo público federal por 5 anos.",
+    "Errada: quando o caso é de demissão, a autoridade não pode trocar por pena mais leve (Súmula 650 do STJ).",
+    "Errada: a demissão administrativa não depende de sentença de improbidade."
+   ]
+  },
+  {
+   "n": "LEG23",
+   "cap": 1,
+   "s": "Sobre a relação entre a atuação dos órgãos de controle e a responsabilização por improbidade administrativa, nos termos da Lei nº 8.429/1992, assinale a afirmativa correta.",
+   "o": [
+    "A aprovação das contas pelo Tribunal de Contas impede a propositura da ação de improbidade.",
+    "Toda sanção de improbidade exige a efetiva ocorrência de dano ao erário.",
+    "A autoridade administrativa que constata indícios de improbidade deve aplicar diretamente as sanções do art. 12.",
+    "A aplicação das sanções independe da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal de Contas.",
+    "A ação decorrente de divergência interpretativa da lei, baseada em jurisprudência ainda não pacificada, configura, em regra, improbidade."
+   ],
+   "a": 3,
+   "e": "Os controles são independentes. O art. 21, II, da Lei de Improbidade diz que as sanções podem ser aplicadas mesmo que o Tribunal de Contas ou o controle interno tenham aprovado as contas. Quem aplica as sanções do art. 12 é o juiz, e a autoridade administrativa comunica os indícios ao Ministério Público.",
+   "x": [
+    "Errada: a aprovação das contas não impede a ação de improbidade.",
+    "Errada: nem toda sanção exige dano; o dano é exigido no art. 10 e para o ressarcimento.",
+    "Errada: a autoridade representa ao Ministério Público; quem aplica as sanções do art. 12 é o juiz.",
+    "Correta: é a regra do art. 21, II, sobre a independência em relação ao controle de contas.",
+    "Errada: pelo texto do art. 1º, § 8º, divergência de interpretação baseada em jurisprudência não configura improbidade."
+   ]
+  },
+  {
+   "n": "LEG24",
+   "cap": 1,
+   "s": "Um servidor público federal, em sua vida privada, pratica reiteradamente condutas desonrosas em locais públicos, sem relação direta com suas atribuições. Segundo as regras deontológicas do Decreto nº 1.171/1994, é correto afirmar que",
+   "o": [
+    "os fatos e atos verificados na conduta do dia a dia em sua vida privada poderão acrescer ou diminuir o seu bom conceito na vida funcional.",
+    "a vida privada do servidor é irrelevante para a ética no serviço público.",
+    "a conduta só terá relevância ética se houver condenação criminal transitada em julgado.",
+    "a conduta caracteriza, automaticamente, ato de improbidade administrativa.",
+    "a Comissão de Ética deverá aplicar ao servidor a penalidade de demissão."
+   ],
+   "a": 0,
+   "e": "O Código de Ética (inciso VI) diz que a conduta na vida privada pode aumentar ou diminuir o bom conceito do servidor na vida funcional. Ou seja, a ética não termina quando o expediente acaba. Isso não significa que todo comportamento ruim seja improbidade ou leve à demissão.",
+   "x": [
+    "Correta: é o texto do inciso VI sobre o reflexo da vida privada no conceito funcional.",
+    "Errada: o Código diz expressamente que a vida privada pode afetar o conceito funcional.",
+    "Errada: o Código não exige condenação criminal para a conduta ter relevância ética.",
+    "Errada: improbidade exige ato doloso previsto na lei e ligado à função; não é automática.",
+    "Errada: a Comissão de Ética só aplica censura, nunca demissão."
+   ]
+  },
+  {
+   "n": "LEG25",
+   "cap": 1,
+   "s": "Concluída a apuração de infração praticada por servidor de autarquia federal, verificou-se que a conduta justifica a aplicação de suspensão por 45 dias. À luz da Lei nº 8.112/1990, é correto afirmar que",
+   "o": [
+    "a sindicância é suficiente, e a penalidade será aplicada pelo chefe da repartição.",
+    "é obrigatório o processo administrativo disciplinar, e a penalidade será aplicada pelo Presidente da República.",
+    "a penalidade será aplicada pela Comissão de Ética do órgão, após parecer unânime.",
+    "a sindicância é suficiente, e a penalidade será aplicada pela autoridade que houver feito a nomeação.",
+    "é obrigatório o processo administrativo disciplinar, e a penalidade será aplicada pela autoridade administrativa de hierarquia imediatamente inferior às mencionadas no inciso I do art. 141."
+   ],
+   "a": 4,
+   "e": "Suspensão de 45 dias passa do limite da sindicância, que vai até 30 dias. Então o processo administrativo disciplinar é obrigatório (art. 146). Quem aplica suspensão acima de 30 dias é a autoridade logo abaixo das do topo, citadas no inciso I do art. 141.",
+   "x": [
+    "Errada: sindicância e chefe da repartição só servem para penas até 30 dias de suspensão.",
+    "Errada: o processo é obrigatório, mas as autoridades do topo aplicam demissão e cassação, não essa suspensão.",
+    "Errada: a Comissão de Ética só aplica censura.",
+    "Errada: a sindicância não basta para 45 dias, e a autoridade que nomeou cuida da destituição de cargo em comissão.",
+    "Correta: acima de 30 dias exige processo disciplinar e a autoridade imediatamente inferior às do inciso I."
+   ]
+  },
+  {
+   "n": "LEG26",
+   "cap": 1,
+   "s": "Avalie as afirmativas a seguir, à luz da Lei nº 8.112/1990.<br>I. Configura abandono de cargo a ausência intencional do servidor ao serviço por 35 dias consecutivos, infração punível com demissão.<br>II. Configura inassiduidade habitual a falta ao serviço, sem causa justificada, por 45 dias, interpoladamente, durante o período de 12 meses.<br>III. Na apuração de abandono de cargo ou de inassiduidade habitual, adota-se o procedimento sumário previsto para a apuração de acumulação ilegal de cargos.<br>Está correto o que se afirma em",
+   "o": [
+    "I, apenas.",
+    "I e III, apenas.",
+    "II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 1,
+   "e": "Abandono de cargo é a falta intencional por mais de 30 dias seguidos, então 35 dias bastam (item I certo). Inassiduidade habitual são 60 dias de falta sem justificativa, não seguidos, em 12 meses, e não 45 (item II errado). Os dois casos seguem o procedimento sumário, o mesmo da acumulação ilegal (item III certo).",
+   "x": [
+    "Errada: esquece o item III, que é verdadeiro.",
+    "Correta: I e III estão certos, e o II erra o número de dias, que é 60.",
+    "Errada: o item II é justamente o falso.",
+    "Errada: inclui o II, falso, e deixa o I, verdadeiro, de fora.",
+    "Errada: o item II é falso, pois a inassiduidade habitual exige 60 dias, e não 45."
+   ]
+  },
+  {
+   "n": "LEG27",
+   "cap": 1,
+   "s": "Considerando as disposições gerais da Lei nº 8.429/1992, assinale a afirmativa correta.",
+   "o": [
+    "O herdeiro daquele que se enriqueceu ilicitamente sujeita-se a todas as sanções previstas na lei, inclusive à multa civil, sem limite de valor.",
+    "Os sócios e cotistas de pessoa jurídica de direito privado respondem automaticamente pelo ato de improbidade imputado à pessoa jurídica.",
+    "As disposições da lei são aplicáveis, no que couber, àquele que, mesmo não sendo agente público, induza ou concorra dolosamente para a prática do ato de improbidade.",
+    "Havendo indícios de ato de improbidade, a autoridade que conhecer dos fatos representará ao Tribunal de Contas da União, a quem compete propor a ação.",
+    "Não estão sujeitos às sanções da lei os atos praticados contra o patrimônio de entidade privada que receba subvenção ou incentivo de entes públicos."
+   ],
+   "a": 2,
+   "e": "A Lei de Improbidade alcança também o particular que induz ou ajuda, com dolo, o agente a praticar o ato (art. 3º). Herdeiro só responde pela reparação, até o limite da herança. Sócio não responde automaticamente, e a comunicação dos indícios vai ao Ministério Público.",
+   "x": [
+    "Errada: o herdeiro só fica obrigado a reparar, até o limite da herança ou do patrimônio recebido, sem multa.",
+    "Errada: não há responsabilidade automática dos sócios; é preciso participação comprovada.",
+    "Correta: é o art. 3º, que estende a lei, no que couber, a quem induz ou concorre dolosamente.",
+    "Errada: a representação vai ao Ministério Público, que propõe a ação, e não ao Tribunal de Contas.",
+    "Errada: atos contra entidade privada que recebe subvenção ou incentivo público também são punidos."
+   ]
+  },
+  {
+   "n": "LEG28",
+   "cap": 1,
+   "s": "Carla, servidora pública federal, recebeu advertência por escrito. Considerando o regime disciplinar da Lei nº 8.112/1990, é correto afirmar que",
+   "o": [
+    "o registro da advertência será cancelado após 5 anos de efetivo exercício, se Carla não praticar nova infração disciplinar.",
+    "o registro da advertência será cancelado após 3 anos de efetivo exercício, e o cancelamento produzirá efeitos retroativos.",
+    "o cancelamento do registro equivale à prescrição e impede a apuração de qualquer fato anterior.",
+    "o registro da advertência será cancelado após 3 anos de efetivo exercício, se Carla não praticar nova infração disciplinar nesse período, e o cancelamento não surtirá efeitos retroativos.",
+    "o registro da advertência é permanente, pois somente o da suspensão pode ser cancelado."
+   ],
+   "a": 3,
+   "e": "O registro da advertência é cancelado depois de 3 anos de efetivo exercício, e o da suspensão depois de 5, desde que não haja nova infração (art. 131). O cancelamento limpa o registro dali para frente, sem efeito retroativo. Macete: advertência 3, suspensão 5.",
+   "x": [
+    "Errada: 5 anos é o prazo da suspensão; o da advertência é de 3.",
+    "Errada: o cancelamento não tem efeito retroativo.",
+    "Errada: cancelar registro não é prescrição e não impede apurar outros fatos.",
+    "Correta: são 3 anos de efetivo exercício sem nova infração, sem efeitos retroativos.",
+    "Errada: o registro da advertência também pode ser cancelado."
+   ]
+  },
+  {
+   "n": "LEG29",
+   "cap": 1,
+   "s": "Durante a análise de processos, um Técnico do Banco Central tomou conhecimento de fortes indícios de ato de improbidade administrativa, com suspeita de envolvimento de seu próprio chefe imediato. Considerando a Lei nº 8.112/1990, é correto afirmar que o Técnico",
+   "o": [
+    "deve comunicar os fatos exclusivamente ao chefe imediato, pela via hierárquica, sob pena de insubordinação grave.",
+    "deve levar as irregularidades ao conhecimento de outra autoridade competente para apuração e não poderá ser responsabilizado civil, penal ou administrativamente por dar essa ciência.",
+    "deve abster-se de comunicar os fatos até reunir provas definitivas, sob pena de responder civil e penalmente.",
+    "somente pode comunicar os fatos se obtiver autorização prévia do chefe imediato.",
+    "deve requerer diretamente à Comissão de Ética a demissão do chefe envolvido."
+   ],
+   "a": 1,
+   "e": "O servidor tem o dever de comunicar irregularidades. Se suspeitar que o chefe está envolvido, deve procurar outra autoridade competente (art. 116, VI). A lei ainda o protege: ele não pode ser responsabilizado civil, penal ou administrativamente por dar essa ciência (art. 126-A).",
+   "x": [
+    "Errada: quando o chefe é o suspeito, o servidor deve procurar outra autoridade, e isso não é insubordinação.",
+    "Correta: deve comunicar a outra autoridade competente e é protegido por fazer isso.",
+    "Errada: não se exige prova definitiva para comunicar; a apuração é que vai produzir as provas.",
+    "Errada: não há necessidade de autorização do chefe.",
+    "Errada: a Comissão de Ética não demite, e o servidor comunica fatos, não pede pena."
+   ]
+  },
+  {
+   "n": "LEG30",
+   "cap": 1,
+   "s": "Um servidor do Banco Central que participou de reunião preparatória revelou a um amigo operador do mercado financeiro, na véspera da divulgação oficial, o teor da decisão do Comitê de Política Monetária sobre a taxa básica de juros, para que o amigo pudesse lucrar com a informação. O servidor não recebeu qualquer vantagem, e não houve comprovação de prejuízo ao erário. Considerando a Lei nº 8.429/1992 e a Lei nº 8.112/1990, é correto afirmar que",
+   "o": [
+    "a conduta configura enriquecimento ilícito, pois o amigo lucrou, sujeitando o servidor à suspensão dos direitos políticos até 14 anos.",
+    "não há improbidade, pois não houve enriquecimento do servidor nem dano ao erário.",
+    "a conduta pode configurar ato que atenta contra os princípios da administração pública (art. 11, VII), sujeito a multa civil de até 24 vezes a remuneração e proibição de contratar com o poder público por até 4 anos, sem prejuízo da demissão pela via disciplinar.",
+    "a conduta configura ato que atenta contra os princípios da administração pública, sujeitando o servidor à suspensão dos direitos políticos até 12 anos.",
+    "a conduta configura apenas falta ética, punível com censura, pois não houve vantagem para o servidor."
+   ],
+   "a": 2,
+   "e": "O servidor não ganhou nada e não se provou prejuízo ao erário, o que afasta os arts. 9º e 10. Mas revelar, antes da hora, uma medida econômica capaz de afetar preços é conduta listada no art. 11, VII, praticada com dolo para beneficiar um amigo. As sanções são multa e proibição de contratar, sem suspensão de direitos políticos, e ainda pode haver demissão na via disciplinar.",
+   "x": [
+    "Errada: enriquecimento ilícito exige que o próprio agente receba vantagem; o lucro do amigo não basta.",
+    "Errada: o art. 11 não depende de enriquecimento nem de dano ao erário.",
+    "Correta: é o art. 11, VII, com multa de até 24 vezes a remuneração e proibição de contratar por até 4 anos, além da demissão disciplinar.",
+    "Errada: o art. 11 não prevê suspensão dos direitos políticos.",
+    "Errada: não é só falta ética, pois há também improbidade e infração disciplinar."
+   ]
+  }
+ ]
+}
